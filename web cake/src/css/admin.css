@@ -1,0 +1,66 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+button{
+    border: none;
+    background-color: transparent;
+}
+.img_container{
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+
+}
+
+.img_container img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+
+.cake{
+
+    display: flex;
+    width: 14rem;
+    height: 16rem;
+    flex-direction: column;
+    align-items: center;
+}
+.delete{
+    display: none;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    background-color:rgba(0, 0, 0, 0.521);
+    font-size: 1.5rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.img_container:hover .delete{
+    display: block;
+}
+.delete:hover{
+    color: red;
+    font-size: 1.6rem;
+}
+.cake_price:hover{
+    color: red;
+}
+.cake_price{
+    transition: all 0.2s ease-in-out;
+}
+.cake_list{
+    display: flex;
+    margin: 1rem;
+}
+.cake_name{
+    color: #3494e0;
+    transition: all 0.2s ease-in-out;
+}
+.cake_name:hover{
+    color: #66a55f;
+}
