@@ -1,0 +1,160 @@
+.cc{
+    background-color: #653332;
+    color: white ;
+    text-align: center;
+    padding: 0.4rem;
+    border-top-left-radius: 12px;
+}
+.cc p{
+    margin: 0;
+    
+}
+.tim{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    margin: 40px;
+    align-items: center;
+    font-size: 20px;
+}
+.timkim{
+    padding: 10px;
+    margin: 0;
+    gap: 0;
+}
+.timkim-input{
+    width: 30rem;
+    border-top-left-radius:5px ;
+    border-bottom-left-radius: 5px;
+
+}
+.kiem{
+    display: flex;
+}
+.timkim-btn{
+    border: none;
+    background-color: #653332;
+    color: white ;
+    width: 3rem;
+    border-top-right-radius:5px ;
+    border-bottom-right-radius: 5px;
+}
+.dk a{
+color: rgb(40, 39, 39);
+}
+.menu{
+    display: flex;
+    width: 1200px;
+    margin: 0 auto;
+    justify-content: center;
+}
+p{
+    margin: 0;
+}
+.cake{
+    position: relative;
+}
+.cake:hover .cake_more{
+    display: block;
+    position: absolute;
+    top: 50px;
+    left: 0;
+    background-color: #fff;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.cake_more{
+    display: none ;
+}
+.menu_item{
+    padding: 10px;
+}
+.menu_item a, .menu_item p{
+    color: black;
+    font-size: 25px;
+}
+a{
+    text-decoration: none ;
+}
+.cake-more-more{
+    display: none;
+}
+.cake-bd:hover .cake-more-more{
+    display: block;
+    position: absolute;
+    top: 16px;
+    right: -100%;
+    left: 100%;
+    background-color: #fff;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    
+}
+.menu_item:hover{
+    border-bottom: 1px solid;
+}
+.bb{
+    border-bottom: 1px solid #ccc;
+    padding: 5px 10px;
+}
+.cake_more,.cake-more-more{
+    width: max-content;
+}
+i{
+    font-size: 15px;
+}
+.bb:hover > a:first-child,.menu_item:hover > a:first-child,.menu_item:hover > p:first-child{
+    color: #77af71;
+}
+
+.signup{
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 20px;
+    display: none;
+}
+h3{
+    margin: 0;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 20px;
+}
+.signup_wrap p{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+input{
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    outline: 0;
+}
+.foot_login p{
+    margin: 0;
+    font-size: 16px;
+}
+input[type="submit"]{
+    background-color: #653332;
+    color: #fff;
+    cursor: pointer;
+    position: relative;
+    cursor: pointer;
+    border: 2px solid #252525;
+    overflow: hidden;
+    border-radius: 30px;
+    transition: all 0.5s ease-in-out;
+}
+input[type="submit"]:hover {
+    background-color: #935d5c;
+  }
+.banhkem{
+    font-family: 'Quicksand', sans-serif!important;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+
+ 
