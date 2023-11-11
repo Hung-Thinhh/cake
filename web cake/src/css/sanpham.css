@@ -86,7 +86,8 @@ hr{
 }
 
 .painted_sanpham_content{
-    font-size: 30px;
+    font-size: 20px;
+    text-align: justify;
 }
 
 
@@ -140,4 +141,60 @@ hr{
     display: flex;
     justify-content: left;
     align-items: center;
+}
+.splienquan_wrap{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-around;
+    padding: 0 20px;
+
+}
+.splienquan_item{
+    width:18% ;
+}
+.pic_container img{
+    width:100% ;
+}
+.pic_container img:hover{
+    animation: menu 0.5s ease-in-out;
+}
+.namecake a{
+    text-transform: capitalize;
+    text-decoration: none ;
+    color: #3494e0;
+ font-family: sans-serif;
+ font-size: 20px;
+}
+.namecake{
+    margin-top: 20px;
+
+}
+.splienquan_head{
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Quicksand', sans-serif!important;
+
+}
+.splienquan_container{
+    
+    margin-top: 100px;
+}
+.splienquan_head:hover,.namecake a:hover{
+    color: #66a55f;
+}
+.pic_container img:hover{
+    animation: menu 0.5s ease-in-out;
+}
+@keyframes menu{
+    from{
+        opacity: 0.4;
+    }
+    to{
+        opacity: 1;
+    }
+}
+.sizecake{
+    display: flex;
 }
