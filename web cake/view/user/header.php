@@ -11,7 +11,7 @@
   </head>
 
   <body>
-    <div class="banhkem">
+    <div class="banhkem fix">
       <div class="cc">
         <p>CAKE&CREAM - Hotline: 0332949096</p>
       </div>

@@ -13,7 +13,7 @@
             <div class="newsanpham_wrap">
                 <div class="newsanpham_item">
                     <div class="hinh_container">
-                        <img src="src/pk1.jpg" alt="">
+                        <img src="../../src/pk1.jpg" alt="">
                     </div>
                     <div class="content">
                         <a href="###">tên bánh</a>
@@ -22,7 +22,7 @@
                 </div>
                 <div class="newsanpham_item">
                     <div class="hinh_container">
-                        <img src="src/pk1.jpg" alt="">
+                        <img src="../../src/pk1.jpg" alt="">
                     </div>
                     <div class="content">
                         <a href="###">tên bánh</a>
@@ -31,7 +31,7 @@
                 </div>
                 <div class="newsanpham_item">
                     <div class="hinh_container">
-                        <img src="src/pk1.jpg" alt="">
+                        <img src="../../src/pk1.jpg" alt="">
                     </div>
                     <div class="content">
                         <a href="###">tên bánh</a>
@@ -40,7 +40,7 @@
                 </div>
                 <div class="newsanpham_item">
                     <div class="hinh_container">
-                        <img src="src/pk1.jpg" alt="">
+                        <img src="../../src/pk1.jpg" alt="">
                     </div>
                     <div class="content">
                         <a href="###">tên bánh</a>
@@ -48,7 +48,7 @@
                     </div>
                 </div><div class="newsanpham_item">
                     <div class="hinh_container">
-                        <img src="src/pk1.jpg" alt="">
+                        <img src="../../src/pk1.jpg" alt="">
                     </div>
                     <div class="content">
                         <a href="###">tên bánh</a>
@@ -57,7 +57,7 @@
                 </div>
                 <div class="newsanpham_item">
                     <div class="hinh_container">
-                        <img src="src/pk1.jpg" alt="">
+                        <img src="../../src/pk1.jpg" alt="">
                     </div>
                     <div class="content">
                         <a href="###">tên bánh</a>

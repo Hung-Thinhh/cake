@@ -9,7 +9,7 @@
   <body>
     <div class="big_story">
       <div class="story_item">
-        <div class="pic_story"><img src="src/logo.jpg" alt="" /></div>
+        <div class="pic_story"><img src="../../src/logo.jpg" alt="" /></div>
        
       </div>
       <div class="small_story">

@@ -4,6 +4,8 @@ const login_form = document.querySelector('.login');
 const signup_form = document.querySelector('.signup');
 const cart_container = document.querySelector('.cart_container')
 const show_cart_btn = document.querySelector('.show_cart');
+const header_element= document.querySelector('.banhkem');
+const slider = document.getElementById("sider_container")
 function fadeIn(element) {
     element.style.display = 'block';
     element.style.animationName = 'fadeIn';
@@ -40,3 +42,21 @@ document.addEventListener('click', (event) => {
 });
 
 
+
+// header scroll 
+window.addEventListener("scroll", () => {
+    const scrollY = window.scrollY;
+    const scrollDelta = scrollY - window.scrollYOld;
+    if (scrollDelta > 0) {
+        header_element.style.top="-215px"
+    }
+    else if(scrollY<=215) {
+        header_element.style.top="0"
+    }
+     else {
+      header_element.style.top="0"
+    }
+    window.scrollYOld = scrollY;
+});
+
+console.log(slider)
