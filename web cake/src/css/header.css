@@ -216,6 +216,7 @@ body{
 
 }
 
+
 .cart_container::after{
     content: "";
     padding: 20px 180px;

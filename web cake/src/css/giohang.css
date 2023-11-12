@@ -1,0 +1,176 @@
+.cart_container{
+    
+    font-family: 'Quicksand', sans-serif!important;
+}
+.cart_container{
+    text-align: center;
+}
+.menu_cart{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 100px;
+    margin-top: 40px;
+    gap:20px
+}
+.cart_two{
+    width:70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.cart_three{
+    width: 30%;
+    border: 1px solid #dfdede;
+    padding: 10px;
+    height: 380px;
+}
+.cart_ghichu p{
+    font-size: 18px;
+    text-align: start;
+}
+
+.cart_three h1{
+    text-align: start;
+    font-size: 20px;
+    font-weight: bold;
+}
+.tongtien{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.tongtien p{
+    font-weight: bold;
+}
+.money{
+    font-size: 25px;
+    color: #ff0000;
+    font-weight: bold;
+}
+.abate{
+    padding: 10px;
+    background-color: #653332;
+    color: #fff;
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+    padding: 15px 0;
+    text-transform: uppercase;
+    margin: 20px auto;
+
+}
+.back a{ 
+    font-size: 20px;
+    color: #000;
+    text-decoration: none;
+}
+.cart_namecake{
+    border-bottom: 1px solid rgba(0, 0, 0, 0.379);
+    padding-bottom: 10px;
+}
+.pic_cart_namecake{
+    display: flex;
+    width: 100%;
+    gap: 20px;
+}
+.name_price_cake{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+.pic_cart_img{
+    width: 10%;
+}
+.pic_cart_img img{
+    width: 100%;
+    object-fit: cover;
+}
+.name_price_cake button{
+    display: flex;
+    gap: 20px;
+    background: transparent;
+    text-align: center;
+    outline: 0;
+    border: 0;
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.name_price_cake button:hover{
+    background-color: #d2d1d1;
+}
+.add_cart_cake_menu{
+    display: flex;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+  
+}
+.add_cart_cake_menu input{
+    border: 0;
+    background: #ccc;
+    text-align: center;
+    width: 30px;
+}
+.add_item{
+    width: 100%;
+}
+.name_price_cake_child1{
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.name_price_cake_child1 p{
+    margin: 0;
+    margin-bottom: 5px;
+    font-size: 20px;
+    font-weight: 600;
+}
+.name_price_cake_child2{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    font-weight: 800;
+}
+.name_price_cake_child2 
+.name_price_cake_child2 button i{
+    font-size: 20px;
+}
+.price_cake{
+    display: flex;
+    justify-content: space-between;
+}
+.ghichu_big{
+    width:50%;
+    font-size: 18px;
+    text-align: initial;
+}
+.ghichu_big_head{
+    margin: 10px 0;
+    font-weight: bold;
+}
+.ghichu_big_child{
+    width: 100%;
+    height:100%;
+}
+.ghichu_small textarea{
+    resize: none;
+    width: 90%;
+    height: 140px;
+    padding:1rem;
+    border: n;
+}
+.ghichu_small{
+    width:100%;
+    height: 100%;
+}
+.ghichudon{
+    margin:10px;
+    font-weight: bold;
+}
+.cake_cart_name{
+    color: #3494e0;
+}
+.drop_item{
+    font-size: 30px;
+}
