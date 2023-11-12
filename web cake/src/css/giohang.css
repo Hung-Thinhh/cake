@@ -158,7 +158,8 @@
     width: 90%;
     height: 140px;
     padding:1rem;
-    border: n;
+    border: none;
+    background-color: #cdcdcd;
 }
 .ghichu_small{
     width:100%;
