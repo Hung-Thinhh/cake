@@ -39,7 +39,7 @@ function check($conn)
         $password = $_POST['password'];
 
 
-        $query = "SELECT * FROM taiKhoan WHERE user = ? AND pass = ?";
+        $query = "SELECT * FROM user WHERE user = ? AND pass = ?";
         $stmt = mysqli_prepare($conn, $query);
         mysqli_stmt_bind_param($stmt, 'ss', $username, $password);
         mysqli_stmt_execute($stmt);
@@ -48,9 +48,9 @@ function check($conn)
         if (mysqli_num_rows($result) == 1) {
 
             $_SESSION['user'] = $username;
-            header("Location: admin.php");
+            header("Location: index.php");
             $row = mysqli_fetch_assoc($result);
-            $hovaten = $row['ho'] . ' ' . $row['ten'];
+            $hovaten = $row['ten'];
             $_SESSION['hovaten'] = $hovaten;
             exit;
         } else {
@@ -60,12 +60,13 @@ function check($conn)
 }
 
 if (isset($_POST['register'])) {
+    $username = $_POST['username'];
     $password = $_POST['password'];
     $email = $_POST['email'];
 
-    $sql = "INSERT INTO taiKhoan (pass, email) VALUES (?, ?, ?, ?, ?)";
+    $sql = "INSERT INTO user (id, pass, ten, email) VALUES (?, ?, ?, ?)";
     $stmt = mysqli_prepare($conn, $sql);
-    mysqli_stmt_bind_param($stmt, 'sssss', $username, $password, $hovaten, $email);
+    mysqli_stmt_bind_param($stmt, 'sssss', 1, $password, $hovaten, $email);
     mysqli_stmt_execute($stmt);
 
     if (mysqli_affected_rows($conn) == 1) {

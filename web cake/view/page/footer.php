@@ -1,13 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <script src="https://kit.fontawesome.com/2f8f4ab12a.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="../../src/css/footer.css">
-</head>
-<body>
+
+    <link rel="stylesheet" href="../web cake//src//css/footer.css">
+
     <div class="footer">
         <div class="gt footer-item">
             <div class="head-footer">
@@ -43,5 +36,3 @@
             </div>
         </div>
     </div>
-</body>
-</html>

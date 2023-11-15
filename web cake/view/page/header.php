@@ -1,16 +1,7 @@
-<?php include('/conn.php') ?>
-<!DOCTYPE html>
-<html lang="en">
+<!-- <?php include('/function.php') ?> -->
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=, initial-scale=1.0" />
-  <title>Document</title>
-  <script src="https://kit.fontawesome.com/2f8f4ab12a.js" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="../../src/css/header.css" />
-</head>
+<link rel="stylesheet" href="../web cake//src//css//header.css">
 
-<body>
   <div class="banhkem fix">
     <div class="cc">
       <p>CAKE&CREAM - Hotline: 0332949096</p>
@@ -32,12 +23,10 @@
             <div class="signup_wrap">
               <h3>Đăng nhập tài khoản</h3>
               <p>Nhập email và mật khẩu của bạn:</p>
-              <form action="" method="post">
+              <form action="index.php" method="post">
                 <input type="text" name="username" placeholder="Tên đăng nhập">
-                <input type="password" name="password" placeholder="Mật khẩu">
-                <input type="text" name="hovaten" placeholder="Họ và tên">
-                <input type="email" name="email" placeholder="Email">
-                <input class="login_btn" type="submit" name="register" value="Đăng ký">
+                <input name='password' type="text" placeholder="Mật khẩu" require />
+                <input class="login_btn" type="submit" name="register" value="Đăng nhập">
               </form>
               <div class="foot_login">
                 <p>Khách hàng mới? <a href="">Tạo tài khoản</a></p>
@@ -49,8 +38,8 @@
             <div class="signup_wrap">
               <h3>Đăng ký tài khoản</h3>
               <p>Nhập email và mật khẩu của bạn:</p>
-              <form action="" method="post">
-                <input type="text" placeholder="tên tài khoản">
+              <form action="index.php" method="post">
+                <input name='username' type="text" placeholder="tên tài khoản">
                 <input name='email' type="email" placeholder="Email" require />
                 <input name='password' type="text" placeholder="Mật khẩu" require />
                 <input class="signup_btn" type="submit" value="Đăng Ký" />
@@ -143,7 +132,6 @@
       </div>
     </div>
   </div>
-</body>
-<script src="../../src/js/header.js"></script>
 
-</html>
+<script src="../web cake//src//js//header.js"></script>
+
