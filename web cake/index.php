@@ -15,7 +15,23 @@ $ok = lay();
 ?>
 
 
+<?php
+    require_once '../web cake/function.php';
+    
+    $message = ""; 
 
+    if ($_SERVER["REQUEST_METHOD"] == "POST") {
+        $username = $_POST["username"];
+        $email = $_POST["email"];
+        $password = $_POST["password"];
+  
+        if (create_func($username, $password, $email)) {
+            $message = "Tạo tài khoản thành công!";
+        } else {
+            $message = "Không thể tạo tài khoản!";
+        }
+    }
+?>
 <body>
     
     <?php

@@ -39,7 +39,7 @@ function check($conn)
         $password = $_POST['password'];
 
 
-        $query = "SELECT * FROM user WHERE user = ? AND pass = ?";
+        $query = "SELECT * FROM user WHERE ten = ? AND pass = ?";
         $stmt = mysqli_prepare($conn, $query);
         mysqli_stmt_bind_param($stmt, 'ss', $username, $password);
         mysqli_stmt_execute($stmt);
@@ -50,29 +50,26 @@ function check($conn)
             $_SESSION['user'] = $username;
             header("Location: index.php");
             $row = mysqli_fetch_assoc($result);
-            $hovaten = $row['ten'];
-            $_SESSION['hovaten'] = $hovaten;
+            $ten = $row['ten'];
+            $_SESSION['ten'] = $ten;
             exit;
         } else {
             echo "Thông tin đăng nhập không chính xác.";
         }
     }
 }
+function create_func($username, $password, $email) {
+    
+    $sql = "INSERT INTO taikhoan (id,ten, pass, email) VALUES (2,'$username', '$password', '$email')";
+    $result = _query($sql);
 
-if (isset($_POST['register'])) {
-    $username = $_POST['username'];
-    $password = $_POST['password'];
-    $email = $_POST['email'];
+    if ($result) {
+        return true; 
 
-    $sql = "INSERT INTO user (id, pass, ten, email) VALUES (?, ?, ?, ?)";
-    $stmt = mysqli_prepare($conn, $sql);
-    mysqli_stmt_bind_param($stmt, 'sssss', 1, $password, $hovaten, $email);
-    mysqli_stmt_execute($stmt);
+    }else{
 
-    if (mysqli_affected_rows($conn) == 1) {
-        echo "Đăng ký thành công.";
-    } else {
-        echo "Đăng ký thất bại.";
+        return false;
     }
 }
+
 ?>
