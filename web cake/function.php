@@ -19,56 +19,95 @@ function _query($sql)
 
 function check_login()
 {
-    if (isset($_SESSION['user'])) {
-        return;
+    if (isset($_COOKIE['user'])) {
+        return true;
     } else {
-        header("Location: login.php");
+       return false;
     }
 }
 
-function lay()
+
+function layHetSp()
 {
     $sql = "SELECT * FROM sanpham";
     return _query($sql);
 }
 
-function check($conn)
+
+function laySp($n)
 {
-    if (isset($_POST['username']) && isset($_POST['password'])) {
-        $username = $_POST['username'];
-        $password = $_POST['password'];
+    $sql = "SELECT * FROM sanpham LIMIT $n";
+    return _query($sql);
+}
 
 
-        $query = "SELECT * FROM user WHERE ten = ? AND pass = ?";
-        $stmt = mysqli_prepare($conn, $query);
-        mysqli_stmt_bind_param($stmt, 'ss', $username, $password);
-        mysqli_stmt_execute($stmt);
-        $result = mysqli_stmt_get_result($stmt);
+function layhetnguoidung($n)
+{
+    $sql = "SELECT * FROM sanpham LIMIT $n";
+    return _query($sql);
+}
 
-        if (mysqli_num_rows($result) == 1) {
 
-            $_SESSION['user'] = $username;
-            header("Location: index.php");
-            $row = mysqli_fetch_assoc($result);
-            $ten = $row['ten'];
-            $_SESSION['ten'] = $ten;
+
+function login($conn)
+{
+    $username = $_POST['username'];
+    $password = $_POST['password'];
+
+    $query = "SELECT * FROM user WHERE ten = ?";
+    $stmt = mysqli_prepare($conn, $query);
+    mysqli_stmt_bind_param($stmt, 's', $username);
+    mysqli_stmt_execute($stmt);
+    $result = mysqli_stmt_get_result($stmt);
+
+    if (mysqli_num_rows($result) == 1) {
+        $row = mysqli_fetch_assoc($result);
+
+        echo "Mật khẩu đã mã hóa: " . $row['pass'] . "<h1>";
+
+        if (password_verify($password, $row['pass'])) {
+            // Tạo cookie với tên người dùng
+            setcookie('user', $username, time() + (86400 * 30), "/"); // Cookie tồn tại trong 30 ngày
             exit;
         } else {
             echo "Thông tin đăng nhập không chính xác.";
         }
+    } else {
+        echo "Thông tin đăng nhập không chính xác.";
     }
 }
-function create_func($username, $password, $email) {
-    
-    $sql = "INSERT INTO taikhoan (id,ten, pass, email) VALUES (2,'$username', '$password', '$email')";
-    $result = _query($sql);
 
-    if ($result) {
-        return true; 
 
-    }else{
 
-        return false;
+
+function register($conn)
+{
+    $username = $_POST['username'];
+    $email = $_POST['email'];
+    $password = $_POST['password'];
+
+    $check_query = "SELECT * FROM user WHERE ten = ?";
+    $check_stmt = mysqli_prepare($conn, $check_query);
+    mysqli_stmt_bind_param($check_stmt, 's', $username);
+    mysqli_stmt_execute($check_stmt);
+    $check_result = mysqli_stmt_get_result($check_stmt);
+
+    if (mysqli_num_rows($check_result) > 0) {
+        echo "Tên người dùng đã tồn tại. Vui lòng chọn một tên khác.";
+    } else {
+        $hashed_password = password_hash($password, PASSWORD_DEFAULT);
+
+        $insert_query = "INSERT INTO user (ten, email, pass) VALUES (?, ?, ?)";
+        $insert_stmt = mysqli_prepare($conn, $insert_query);
+        mysqli_stmt_bind_param($insert_stmt, 'sss', $username, $email, $hashed_password);
+
+        if (mysqli_stmt_execute($insert_stmt)) {
+            // Tạo cookie với tên người dùng
+            setcookie('user', $username, time() + (86400 * 30), "/"); // Cookie tồn tại trong 30 ngày
+            echo "Đăng ký thành công. Bạn có thể đăng nhập ngay bây giờ.";
+        } else {
+            echo "Đã xảy ra lỗi trong quá trình đăng ký. Vui lòng thử lại.";
+        }
     }
 }
 

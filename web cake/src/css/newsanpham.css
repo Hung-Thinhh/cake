@@ -1,5 +1,6 @@
 .newsanpham{
     font-family: 'Quicksand', sans-serif!important;
+    padding-top: 50px;
 }
 @font-face {
     font-family: 'clara';
@@ -36,8 +37,10 @@
 .newsanpham_head{
     text-align: center;
     color: #3494e0;
-    font-size: 35px;
+    font-size: 50px;
     font-family: 'clara';
+    margin-bottom: 40px;
+
 }
 .newsanpham_head:hover,.content a:hover{
     color: #66a55f;

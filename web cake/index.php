@@ -10,40 +10,17 @@
     <title>home</title>
 
 </head>
-<?php
-$ok = lay();
-?>
 
 
-<?php
-    require_once '../web cake/function.php';
-    
-    $message = ""; 
-
-    if ($_SERVER["REQUEST_METHOD"] == "POST") {
-        $username = $_POST["username"];
-        $email = $_POST["email"];
-        $password = $_POST["password"];
-  
-        if (create_func($username, $password, $email)) {
-            $message = "Tạo tài khoản thành công!";
-        } else {
-            $message = "Không thể tạo tài khoản!";
-        }
-    }
-?>
 <body>
     
     <?php
-    include('../web cake//view//page//header.php');
+    include('./view//page//header.php');
     include('../web cake//view//user//slider.php');
     include('../web cake//view//user//newsanpham.php');
     include('../web cake//view//page//footer.php');
-    
-    while ($row = mysqli_fetch_assoc($ok)) {
     ?>
-        <div><?php echo  $row['mota'] ?></div>
-    <?php } ?>
+
 </body>
 
 

@@ -1,4 +1,17 @@
-<!-- <?php include('/function.php') ?> -->
+<?php
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+  $action = isset($_POST['action']) ? $_POST['action'] : '';
+
+  if ($action === 'login') {
+      // Xử lý đăng nhập
+      login($conn);
+  } elseif ($action === 'register') {
+      // Xử lý đăng ký
+      register($conn);
+  }
+}
+?>
 
 <link rel="stylesheet" href="../web cake//src//css//header.css">
 
@@ -14,7 +27,15 @@
             <i class="fa-solid fa-magnifying-glass"></i>
           </button>
         </div>
-        <div class="dk">
+        <?php 
+          if(true){
+            echo '
+              Thằng chó rách
+            ';
+          }
+          else{
+            echo '
+            <div class="dk">
           <p>
             <i class="fa-solid fa-user"></i>
             <a href="" class="dangnhap"> Đăng nhập</a>/<a href="" class="dangky">Đăng ký</a>
@@ -25,8 +46,10 @@
               <p>Nhập email và mật khẩu của bạn:</p>
               <form action="index.php" method="post">
                 <input type="text" name="username" placeholder="Tên đăng nhập">
-                <input name='password' type="text" placeholder="Mật khẩu" require />
+                <input name="password" type="text" placeholder="Mật khẩu" require />
+                <input type="hidden" name="action" value="login">
                 <input class="login_btn" type="submit" name="register" value="Đăng nhập">
+          
               </form>
               <div class="foot_login">
                 <p>Khách hàng mới? <a href="">Tạo tài khoản</a></p>
@@ -39,10 +62,13 @@
               <h3>Đăng ký tài khoản</h3>
               <p>Nhập email và mật khẩu của bạn:</p>
               <form action="index.php" method="post">
-                <input name='username' type="text" placeholder="tên tài khoản">
-                <input name='email' type="email" placeholder="Email" require />
-                <input name='password' type="text" placeholder="Mật khẩu" require />
+                <input name="username" type="text" placeholder="tên tài khoản">
+                <input name="email" type="email" placeholder="Email" require />
+                <input name="password" type="text" placeholder="Mật khẩu" require />
+                <input type="hidden" name="action" value="register">
+
                 <input class="signup_btn" type="submit" value="Đăng Ký" />
+
               </form>
               <div class="foot_login">
                 <p>Khách hàng mới? <a href="">Tạo tài khoản</a></p>
@@ -51,6 +77,9 @@
             </div>
           </div>
         </div>
+            ';
+          }
+        ?>
         <div class="cart">
           <a href="" class="show_cart"><i class="fa-solid fa-cart-plus"></i> Giỏ hàng</a>
           <div class="cart_container">
