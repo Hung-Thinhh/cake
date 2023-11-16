@@ -5,7 +5,9 @@ define('DBHOST', 'localhost');
 define('DBUSER', 'root');
 define('DBPW', '');
 define('DBNAME', 'cake');
+
 $conn = mysqli_connect(DBHOST, DBUSER, DBPW, DBNAME);
+
 if (!$conn) {
     echo "Kết nối thất bại";
     die();
@@ -38,38 +40,37 @@ function check($conn)
         $username = $_POST['username'];
         $password = $_POST['password'];
 
-
-        $query = "SELECT * FROM user WHERE ten = ? AND pass = ?";
+        $query = "SELECT * FROM user WHERE ten = ?";
         $stmt = mysqli_prepare($conn, $query);
-        mysqli_stmt_bind_param($stmt, 'ss', $username, $password);
+        mysqli_stmt_bind_param($stmt, 's', $username);
         mysqli_stmt_execute($stmt);
         $result = mysqli_stmt_get_result($stmt);
 
         if (mysqli_num_rows($result) == 1) {
-
-            $_SESSION['user'] = $username;
-            header("Location: index.php");
             $row = mysqli_fetch_assoc($result);
-            $ten = $row['ten'];
-            $_SESSION['ten'] = $ten;
-            exit;
+            if (password_verify($password, $row['pass'])) {
+                $_SESSION['user'] = $username;
+                $_SESSION['ten'] = $row['ten'];
+                header("Location: index.php");
+                exit;
+            } else {
+                echo "Thông tin đăng nhập không chính xác.";
+            }
         } else {
             echo "Thông tin đăng nhập không chính xác.";
         }
     }
 }
+
 function create_func($username, $password, $email) {
-    
-    $sql = "INSERT INTO taikhoan (id,ten, pass, email) VALUES (2,'$username', '$password', '$email')";
+    $hashed_password = password_hash($password, PASSWORD_DEFAULT);
+    $sql = "INSERT INTO taikhoan (id, ten, pass, email) VALUES (2, '$username', '$hashed_password', '$email')";
     $result = _query($sql);
 
     if ($result) {
-        return true; 
-
-    }else{
-
+        return true;
+    } else {
         return false;
     }
 }
-
 ?>
