@@ -3,7 +3,9 @@
     padding: 0 50px;
 
 }
-
+.sanpham_info{
+    margin-top: 215px;
+}
 .info_top_image {
     width: 40%;
     display: flex;

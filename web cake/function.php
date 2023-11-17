@@ -41,6 +41,11 @@ function laySp($n)
     $sql = "SELECT * FROM sanpham LIMIT $n";
     return _query($sql);
 }
+function lay1Sp($id)
+{
+    $sql = "SELECT anh,gia,id,mota,ten_sp,ten_size FROM sanpham WHERE id=$id;";
+    return _query($sql);
+}
 
 
 

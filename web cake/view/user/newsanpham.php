@@ -1,7 +1,6 @@
 <link rel="stylesheet" href="../web cake//src//css//newsanpham.css">
 
-<?php $sps = laySp(2); ?>
-
+<?php $sps = laySp(6); ?>
 <div class="newsanpham">
     <div class="newsanpham_container">
         <p class="newsanpham_head">Sản phẩm mới</p>
@@ -20,15 +19,15 @@
                         <img src="../web cake//src/img/<?php echo $producTen?>" alt="">
                     </div>
                     <div class="content">
-                        <a href="###"><?php echo $productName?></a>
-                        <p>Giá bánh</p>
+                        <a href="view/user/sanpham.php?id_sp=<?php echo $productId?>"><?php echo $productName?></a>
+                        <p><?php echo $productGia?>đ</p>
                     </div>
+                    <input type="hidden" value="<?php echo $productId?>">
                 </div>
 
                 <?php
             }
         ?>
-
         </div>
     </div>
 </div>

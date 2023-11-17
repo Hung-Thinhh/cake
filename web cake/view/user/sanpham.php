@@ -1,3 +1,4 @@
+<?php include('../../../web cake/function.php') ?>
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -6,31 +7,57 @@
     <title>Document</title>
     <link href='https://fonts.googleapis.com/css?family=Quicksand' rel='stylesheet'>
     <link rel="stylesheet" href="../../src/css/sanpham.css" />
+    <link rel="stylesheet" href="../../src/css/footer.css" />
+    <link rel="stylesheet" href="../../src/css/header.css" />
     <script
       src="https://kit.fontawesome.com/2f8f4ab12a.js"
       crossorigin="anonymous"></script>
   </head>
   <body>
+    <?php include('..//page//header.php');?>
+
+    
+    <?php 
+    if (isset($_GET['idsanpham'])) {
+        $id = $_GET['idsanpham'];
+        $sps = lay1Sp($_GET['idsanpham']); 
+    } else {
+        header("Location:index.php");
+    }
+?>
+
+    
     <div class="sanpham_info">
-      <div class="sanpham_info_top">
+    <?php foreach ($sps as $sp) {
+                $productId = $sp['id'];
+                $productName = $sp['ten_sp'];
+                $productGia = $sp['gia'];
+                $producTen = $sp['anh'];
+                $mota = $sp['mota'];
+                $size = $sp['ten_size'];
+            ?>
+
+               <!-- html space -->
+
+              
+               <div class="sanpham_info_top">
         <div class="info_top_image">
           <div class="info_top_image_list">
-            <img src="../../src/banh10.png" alt="" />
+            <img src="../../src/img/<?php echo $producTen?>" alt="" />
           </div>
           <div class="info_top_image_full">
-            <img src="../../src/banh10.png" alt="" />
+            <img src="../../src/img/<?php echo $producTen?>" alt="" />
 
             <i class="fa-solid fa-expand"></i>
           </div>
         </div>
         <div class="info_top_right">
-          <h2 class="name_sanpham">Bánh kem tẩy trắng da</h2>
+          <h2 class="name_sanpham"><?php echo $productName?></h2>
           <hr />
-          <p class="price_sanpham">20.000.000 $</p>
+          <p class="price_sanpham"><?php echo $productGia?>đ</p>
           <hr />
           <div class="sizecake">
-            <div>size bánh</div>
-            <div>size bánh</div>
+            <div><?php echo $size?></div>
           </div>
           <div class="count_sanpham">
             <button><i class="fa-solid fa-minus"></i></button>
@@ -43,34 +70,16 @@
           <div class="painted_sanpham">
             <p class="painted_sanpham_head">Mô tả</p>
             <div class="painted_sanpham_content">
-              Nguyễn Hưng Thịnh đã tạo ra chiếc bánh thần kì này. Ăn vô một
-              miếng quất liền 3 tô. Những chiếc bánh Donut vốn đã quá quen thuộc
-              với những người yêu thích bánh ngọt. Ngày nay, những chiếc bánh
-              Donut đã được biến tấu thêm rất nhiều hình dạng để phù hợp hơn với
-              thị hiếu người tiêu dùng, trong đó có Bánh donut chocolate trắng.
-              Tìm hiểu chi tiết sản phẩm qua bài viết dưới đây của Nguyễn Sơn
-              Bakery. Đặc điểm của bánh Donut chocolate trắng Có nguồn gốc từ
-              các nước phương Tây nhưng với hương vị thơm ngon và hình thức bắt
-              mắt, Donut hiện có mặt trên khắp thế giới và được nhiều người yêu
-              thích. Bánh donut chocolate trắng là một trong những loại bánh
-              được biến tấu từ những chiếc bánh Donut truyền thống. Đặc điểm
-              nhận dạng của Bánh donut chocolate trắng là bánh có hình dáng như
-              một bông hoa, có một lỗ nhỏ ở giữa. Bánh thường được phủ nhiều
-              loại kem, socola và những hạt cốm nhiều màu sắc bên ngoài để trang
-              trí. Nguyên liệu làm Bánh donut chocolate trắng bao gồm: bột mì,
-              bơ sữa, đường và socola. Bánh donut chocolate trắng được sử dụng
-              rất phổ biến trong các buổi trà chiều hoặc các bữa ăn xế cũng rất
-              thích hợp. Hương vị bánh Donut chocolate trắng Cũng giống như các
-              loại bánh Donut khác, bánh Donut hình hoa có hương vị thơm ngậy
-              của bơ sữa, hòa với đó là vị đắng nhẹ thiên ngọt của lớp socola
-              bên trên. Tất cả hòa quyện tạo nên một chiếc bánh thơm ngon khó
-              cưỡng. Tại sao nên mua bánh tại Nguyễn Sơn Bakery? Bánh có hương
-              vị thơm ngon, trang trí đẹp mắt Đa dạng mẫu bánh, kích thước, mùi
-              vị cho bạn chọn lựa giá thành hợp lý, chất lượng đảm bảo
+            <?php echo $mota?>
             </div>
           </div>
         </div>
       </div>
+               <!-- html space -->
+
+            <?php
+            }
+        ?>
       <div class="splienquan_info_bot">
         <div class="splienquan_container">
           <p class="splienquan_head">Sản Phẩm Liên Quan</p>
@@ -169,5 +178,6 @@
         </div>
       </div>
     </div>
+    <?php include('..//page//footer.php');?>
   </body>
 </html>
