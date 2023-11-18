@@ -18,15 +18,15 @@
 
     
     <?php 
-    if (isset($_GET['idsanpham'])) {
-        $id = $_GET['idsanpham'];
-        $sps = lay1Sp($_GET['idsanpham']); 
+    if (isset($_GET['id_sp'])) {
+        $id = $_GET['id_sp'];
+        $sps = lay1Sp($_GET['id_sp']); 
     } else {
         header("Location:index.php");
     }
 ?>
 
-    
+
     <div class="sanpham_info">
     <?php foreach ($sps as $sp) {
                 $productId = $sp['id'];
@@ -86,7 +86,7 @@
           <div class="splienquan_wrap">
             <div class="splienquan_item">
               <div class="pic_container">
-                <img src="../../src/banh10.png" alt="" />
+                <img src="../../src/img/banh10.png" alt="" />
               </div>
               <div class="namecake">
                 <a href="###">tên bánh</a>
@@ -95,7 +95,7 @@
             </div>
             <div class="splienquan_item">
               <div class="pic_container">
-                <img src="../../src/banh10.png" alt="" />
+                <img src="../../src/img/banh10.png" alt="" />
               </div>
               <div class="namecake">
                 <a href="###">tên bánh</a>
@@ -104,7 +104,7 @@
             </div>
             <div class="splienquan_item">
               <div class="pic_container">
-                <img src="../../src/banh10.png" alt="" />
+                <img src="../../src/img/banh10.png" alt="" />
               </div>
               <div class="namecake">
                 <a href="###">tên bánh</a>
@@ -113,7 +113,7 @@
             </div>
             <div class="splienquan_item">
               <div class="pic_container">
-                <img src="../../src/banh10.png" alt="" />
+                <img src="../../src/img/banh10.png" alt="" />
               </div>
               <div class="namecake">
                 <a href="###">tên bánh</a>
@@ -122,7 +122,7 @@
             </div>
             <div class="splienquan_item">
               <div class="pic_container">
-                <img src="../../src/banh10.png" alt="" />
+                <img src="../../src/img/banh10.png" alt="" />
               </div>
               <div class="namecake">
                 <a href="###">tên bánh</a>
@@ -131,7 +131,7 @@
             </div>
             <div class="splienquan_item">
               <div class="pic_container">
-                <img src="../../src/banh10.png" alt="" />
+                <img src="../../src/img/banh10.png" alt="" />
               </div>
               <div class="namecake">
                 <a href="###">tên bánh</a>
@@ -140,7 +140,7 @@
             </div>
             <div class="splienquan_item">
               <div class="pic_container">
-                <img src="../../src/banh10.png" alt="" />
+                <img src="../../src/img/banh10.png" alt="" />
               </div>
               <div class="namecake">
                 <a href="###">tên bánh</a>
@@ -149,7 +149,7 @@
             </div>
             <div class="splienquan_item">
               <div class="pic_container">
-                <img src="../../src/banh10.png" alt="" />
+                <img src="../../src/img/banh10.png" alt="" />
               </div>
               <div class="namecake">
                 <a href="###">tên bánh</a>
@@ -158,7 +158,7 @@
             </div>
             <div class="splienquan_item">
               <div class="pic_container">
-                <img src="../../src/banh10.png" alt="" />
+                <img src="../../src/img/banh10.png" alt="" />
               </div>
               <div class="namecake">
                 <a href="###">tên bánh</a>
@@ -167,7 +167,7 @@
             </div>
             <div class="splienquan_item">
               <div class="pic_container">
-                <img src="../../src/banh10.png" alt="" />
+                <img src="../../src/img/banh10.png" alt="" />
               </div>
               <div class="namecake">
                 <a href="###">tên bánh</a>

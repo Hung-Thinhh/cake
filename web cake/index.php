@@ -12,12 +12,14 @@
 
 
 <body>
+    
 
     <?php
-    include('./view//page//header.php');
-    include('../web cake//view//user//slider.php');
-    include('../web cake//view//user//newsanpham.php');
-    include('../web cake//view//page//footer.php');
+    include('./view/page/header.php');
+    include('./view/user/slider.php');
+    include('./view/user/newsanpham.php');
+    include('./view/user/story.php');
+    include('./view/page/footer.php');
     ?>
 
 </body>

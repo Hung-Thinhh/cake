@@ -4,12 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="../../src/css/story.css" />
+    <link rel="stylesheet" href="./src/css/story.css" />
   </head>
   <body>
     <div class="big_story">
       <div class="story_item">
-        <div class="pic_story"><img src="../../src/logo.jpg" alt="" /></div>
+        <div class="pic_story"><img src="./src/img/logo.jpg" alt="" /></div>
        
       </div>
       <div class="small_story">

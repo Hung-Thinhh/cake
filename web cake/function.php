@@ -43,7 +43,7 @@ function laySp($n)
 }
 function lay1Sp($id)
 {
-    $sql = "SELECT anh,gia,id,mota,ten_sp,ten_size FROM sanpham WHERE id=$id;";
+    $sql = "SELECT anh,gia,sanpham.id,mota,ten_sp,ten_size FROM sanpham JOIN size ON sanpham.id = size.id_sp WHERE sanpham.id = $id;";
     return _query($sql);
 }
 
@@ -70,15 +70,9 @@ function login($conn)
 
     if (mysqli_num_rows($result) == 1) {
         $row = mysqli_fetch_assoc($result);
-
-        echo "Mật khẩu đã mã hóa: " . $row['pass'] . "<h1>";
-
         if (password_verify($password, $row['pass'])) {
             // Tạo cookie với tên người dùng
             setcookie('user', $username, time() + (86400 * 30), "/"); // Cookie tồn tại trong 30 ngày
-            exit;
-
-
         } else {
             echo "Thông tin đăng nhập không chính xác.";
         }

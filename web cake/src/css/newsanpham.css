@@ -4,8 +4,8 @@
 }
 @font-face {
     font-family: 'clara';
-    src: url('./src/font/HLTAnnaClara.ttf');
-  }
+    src: url('../font/HLTAnnaClara.ttf');
+}
 .newsanpham_wrap{
     display: flex;
     flex-wrap: wrap;
@@ -16,6 +16,14 @@
 }
 .newsanpham_item{
     width:30% ;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    padding: 10px;
+}
+.hinh_container{
+    width: 350px;
+    height: 350px;
+    text-align: center;
+    margin: 0 auto;
 }
 .hinh_container img{
     width:100% ;

@@ -13,7 +13,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 }
 ?>
 
-<link rel="stylesheet" href="../web cake//src//css//header.css">
+<link rel="stylesheet" href="./src/css/header.css">
 
   <div class="banhkem fix">
     <div class="cc">
@@ -21,6 +21,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     </div>
     <div>
       <div class="tim">
+        <div class="logo">
+          <a href="">
+          <img src="./src/img/logo.jpg" alt="">
+          </a>
+        </div>
         <div class="kiem">
           <input class="timkim timkim-input" type="text" placeholder="Tìm kiếm sản phẩm..." />
           <button class="timkim timkim-btn">
@@ -28,7 +33,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
           </button>
         </div>
         <?php 
-          if(true){
+          if(check_login()){
             echo '
               Thằng chó rách
             ';
@@ -92,7 +97,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             </div>
             <div class="have_cart">
               <div class="cart_img_container">
-                <img src="../../Xieen.jpg" alt="" />
+                <img src="./src/img/banh8.png" alt="" />
               </div>
               <div class="current_cake">
                 <div class="current_cake_info">
@@ -162,5 +167,5 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     </div>
   </div>
 
-<script src="../web cake//src//js//header.js"></script>
+<script src="./src/js/header.js"></script>
 

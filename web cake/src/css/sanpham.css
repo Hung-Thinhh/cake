@@ -6,6 +6,9 @@
 .sanpham_info{
     margin-top: 215px;
 }
+.name_sanpham{
+    margin: 20px 0;
+}
 .info_top_image {
     width: 40%;
     display: flex;
@@ -151,13 +154,17 @@ hr{
     gap: 20px;
     justify-content: space-around;
     padding: 0 20px;
-
+margin-top: 40px;
 }
 .splienquan_item{
-    width:18% ;
+    width:17% ;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    padding: 10px;
 }
 .pic_container img{
-    width:100% ;
+    width:80% ;
+    display: block;
+    margin: 0 auto;
 }
 .pic_container img:hover{
     animation: menu 0.5s ease-in-out;
