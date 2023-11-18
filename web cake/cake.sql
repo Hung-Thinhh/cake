@@ -1,0 +1,333 @@
+-- phpMyAdmin SQL Dump
+-- version 5.2.1
+-- https://www.phpmyadmin.net/
+--
+-- Máy chủ: 127.0.0.1
+-- Thời gian đã tạo: Th10 18, 2023 lúc 06:42 PM
+-- Phiên bản máy phục vụ: 10.4.28-MariaDB
+-- Phiên bản PHP: 8.0.28
+
+SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+START TRANSACTION;
+SET time_zone = "+00:00";
+
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8mb4 */;
+
+--
+-- Cơ sở dữ liệu: `cake`
+--
+
+-- --------------------------------------------------------
+
+--
+-- Cấu trúc bảng cho bảng `cart`
+--
+
+CREATE TABLE `cart` (
+  `id` int(11) NOT NULL,
+  `id_sp` int(11) NOT NULL,
+  `soluong` int(11) NOT NULL,
+  `id_Size` int(11) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_vietnamese_ci;
+
+-- --------------------------------------------------------
+
+--
+-- Cấu trúc bảng cho bảng `cthd`
+--
+
+CREATE TABLE `cthd` (
+  `id_hd` int(11) NOT NULL,
+  `id_sp` int(11) NOT NULL,
+  `soluong` int(11) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_vietnamese_ci;
+
+-- --------------------------------------------------------
+
+--
+-- Cấu trúc bảng cho bảng `dondathang`
+--
+
+CREATE TABLE `dondathang` (
+  `id` int(11) NOT NULL,
+  `id_kh` int(11) NOT NULL,
+  `Tongtien` varchar(100) NOT NULL,
+  `Ngaydathang` datetime NOT NULL,
+  `diachi` varchar(255) NOT NULL,
+  `SDT` int(12) NOT NULL,
+  `tinhtrang` varchar(100) NOT NULL,
+  `id_sp` int(11) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_vietnamese_ci;
+
+-- --------------------------------------------------------
+
+--
+-- Cấu trúc bảng cho bảng `loai`
+--
+
+CREATE TABLE `loai` (
+  `id` int(11) NOT NULL,
+  `ten_loai` varchar(255) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_vietnamese_ci;
+
+--
+-- Đang đổ dữ liệu cho bảng `loai`
+--
+
+INSERT INTO `loai` (`id`, `ten_loai`) VALUES
+(1, 'Bánh sinh nhật'),
+(2, 'Phụ kiện ');
+
+-- --------------------------------------------------------
+
+--
+-- Cấu trúc bảng cho bảng `sanpham`
+--
+
+CREATE TABLE `sanpham` (
+  `id` int(12) NOT NULL,
+  `ten_sp` varchar(255) NOT NULL,
+  `gia` varchar(255) NOT NULL,
+  `anh` varchar(255) NOT NULL,
+  `mota` varchar(255) NOT NULL,
+  `trangthai` int(1) NOT NULL,
+  `id_loai` int(11) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_vietnamese_ci;
+
+--
+-- Đang đổ dữ liệu cho bảng `sanpham`
+--
+
+INSERT INTO `sanpham` (`id`, `ten_sp`, `gia`, `anh`, `mota`, `trangthai`, `id_loai`) VALUES
+(1, 'banh1', '100.000', 'banh1.png', 'Chiếc bánh kem hương vani ngọt ngào: Một lớp kem vani mịn màng bao bọc bên ngoài chiếc bánh kem này, tạo nên một hương vị thơm ngon và ngọt ngào. Khi cắn vào, vị kem vani êm dịu tràn ngập khẩu vị, kết hợp với độ ẩm và mềm mịn của bánh, tạo nên một trải ng', 0, 1),
+(6, 'banh2', '100.000', 'banh2.png', 'Bánh kem hương dâu tây tươi mát: Với lớp kem tươi phủ trên bề mặt và những lát dâu tươi thơm ngon, chiếc bánh kem này mang đến hương vị tươi mát và hấp dẫn. Màu đỏ tươi sặc sỡ của dâu tươi tạo nên một cảm giác tươi mới và hứng thú khi nhìn vào bánh, và hư', 0, 1),
+(7, 'banh3', '100.000', 'banh3.png', 'Bánh kem sô-cô-la đắng nồng: Với lớp phủ sô-cô-la đắng bóng loáng, chiếc bánh kem này mang đến hương vị sô-cô-la đậm đà và nồng nàn. Vị đắng của sô-cô-la cùng với độ mềm mịn của kem tạo nên một trải nghiệm thưởng thức tinh tế và gợi cảm.', 0, 1),
+(8, 'banh4', '100.000', 'banh4.png', 'Bánh trang trí hoạ tiết hoa văn tinh tế: Chiếc bánh này được phủ bởi những hoa văn tinh xảo và chi tiết, tạo nên một tác phẩm nghệ thuật trên bề mặt bánh. Hoa văn được thiết kế tỉ mỉ và tinh tế, tạo nên một trải nghiệm thị giác đẹp mắt và lôi cuốn. Mỗi bô', 0, 1),
+(9, 'banh5', '100.000', 'banh5.png', 'Bánh trang trí hoạ tiết hoa văn nổi bật: Với những hoa văn sắc nét và màu sắc tươi sáng, chiếc bánh này thu hút mọi ánh nhìn. Hoa văn được làm nổi bật trên bề mặt bánh, tạo nên một hiệu ứng 3D và tạo độ sâu cho bánh. Màu sắc tươi sáng của hoa văn kết hợp ', 0, 1),
+(10, 'banh6', '1000.000', 'banh6.png', 'Bánh trang trí hoạ tiết hoa văn tinh tế và sang trọng: Chiếc bánh này mang đến một cảm giác sang trọng và thanh lịch. Hoa văn được thiết kế với những đường nét mềm mại và tinh tế, tạo ra một bức tranh hoa văn lộng lẫy trên bề mặt bánh. Màu sắc và sự kết h', 0, 1),
+(11, 'banh7', '100.000', 'banh7.png', 'Bánh trang trí hoạ tiết hoa văn ngọt ngào: Với những hoa văn nhẹ nhàng và màu sắc pastel, chiếc bánh này mang đến một cảm giác ngọt ngào và dễ thương. Hoa văn được thiết kế với những đường cong mềm mại, tạo nên một không gian mộng mơ và đáng yêu trên bề m', 0, 1),
+(12, 'banh8', '100.000', 'banh8.png', 'Bánh trang trí hoạ tiết hoa văn hiện đại: Chiếc bánh này mang đến một cái nhìn đương đại và sành điệu. Hoa văn được thiết kế với những đường nét sắc sảo và hình học, tạo nên một cảm giác hiện đại và phóng khoáng trên bề mặt bánh. Màu sắc táo bạo và sự kết', 0, 1),
+(13, 'banh9', '100.000', 'banh9.png', '6. Bánh trang trí hoạ tiết hoa văn tinh tế và sang trọng: Chiếc bánh này mang đến một cảm giác sang trọng và thanh lịch. Hoa văn được thiết kế với những đường nét mềm mại và tinh tế, tạo ra một bức tranh hoa văn lộng lẫy trên bề mặt bánh. Màu sắc và sự kế', 0, 1),
+(14, 'banh10', '100,000 VNĐ', 'banh10.png', '8. Bánh trang trí hoạ tiết hoa văn hiện đại: Chiếc bánh này mang đến một cái nhìn đương đại và sành điệu. Hoa văn được thiết kế với những đường nét sắc sảo và hình học, tạo nên một cảm giác hiện đại và phóng khoáng trên bề mặt bánh. Màu sắc táo bạo và sự ', 0, 1),
+(15, 'banh11', '100,000 VNĐ', 'banh11.png', '4. Bánh trang trí hoạ tiết hoa văn tinh tế: Chiếc bánh này được phủ bởi những hoa văn tinh xảo và chi tiết, tạo nên một tác phẩm nghệ thuật trên bề mặt bánh. Hoa văn được thiết kế tỉ mỉ và tinh tế, tạo nên một trải nghiệm thị giác đẹp mắt và lôi cuốn. Mỗi', 0, 1),
+(16, 'banh12', '100,000 VNĐ', 'banh12.png', '8. Bánh trang trí hoạ tiết hoa văn hiện đại: Chiếc bánh này mang đến một cái nhìn đương đại và sành điệu. Hoa văn được thiết kế với những đường nét sắc sảo và hình học, tạo nên một cảm giác hiện đại và phóng khoáng trên bề mặt bánh. Màu sắc táo bạo và sự ', 0, 1),
+(17, 'banh13', '100,000 VNĐ', 'banh13.png', '2. Bánh kem hương dâu tây tươi mát: Với lớp kem tươi phủ trên bề mặt và những lát dâu tươi thơm ngon, chiếc bánh kem này mang đến hương vị tươi mát và hấp dẫn. Màu đỏ tươi sặc sỡ của dâu tươi tạo nên một cảm giác tươi mới và hứng thú khi nhìn vào bánh, và', 0, 1),
+(18, 'banh14', '100,000 VNĐ', 'banh14.png', '4. Bánh trang trí hoạ tiết hoa văn tinh tế: Chiếc bánh này được phủ bởi những hoa văn tinh xảo và chi tiết, tạo nên một tác phẩm nghệ thuật trên bề mặt bánh. Hoa văn được thiết kế tỉ mỉ và tinh tế, tạo nên một trải nghiệm thị giác đẹp mắt và lôi cuốn. Mỗi', 0, 1),
+(19, 'banh15', '100,000 VNĐ', 'banh15.png', '3. Bánh kem sô-cô-la đắng nồng: Với lớp phủ sô-cô-la đắng bóng loáng, chiếc bánh kem này mang đến hương vị sô-cô-la đậm đà và nồng nàn. Vị đắng của sô-cô-la cùng với độ mềm mịn của kem tạo nên một trải nghiệm thưởng thức tinh tế và gợi cảm.', 0, 1),
+(20, 'banh16', '100,000 VNĐ', 'banh16.png', '4. Bánh trang trí hoạ tiết hoa văn tinh tế: Chiếc bánh này được phủ bởi những hoa văn tinh xảo và chi tiết, tạo nên một tác phẩm nghệ thuật trên bề mặt bánh. Hoa văn được thiết kế tỉ mỉ và tinh tế, tạo nên một trải nghiệm thị giác đẹp mắt và lôi cuốn. Mỗi', 0, 1),
+(21, 'banh17', '100,000 VNĐ', 'banh17.png', '5. Bánh trang trí hoạ tiết hoa văn nổi bật: Với những hoa văn sắc nét và màu sắc tươi sáng, chiếc bánh này thu hút mọi ánh nhìn. Hoa văn được làm nổi bật trên bề mặt bánh, tạo nên một hiệu ứng 3D và tạo độ sâu cho bánh. Màu sắc tươi sáng của hoa văn kết h', 0, 1),
+(22, 'banh18', '100,000 VNĐ', 'banh18.png', '8. Bánh trang trí hoạ tiết hoa văn hiện đại: Chiếc bánh này mang đến một cái nhìn đương đại và sành điệu. Hoa văn được thiết kế với những đường nét sắc sảo và hình học, tạo nên một cảm giác hiện đại và phóng khoáng trên bề mặt bánh. Màu sắc táo bạo và sự ', 0, 1),
+(23, 'banh19', '100,000 VNĐ', 'banh19.png', '8. Bánh trang trí hoạ tiết hoa văn hiện đại: Chiếc bánh này mang đến một cái nhìn đương đại và sành điệu. Hoa văn được thiết kế với những đường nét sắc sảo và hình học, tạo nên một cảm giác hiện đại và phóng khoáng trên bề mặt bánh. Màu sắc táo bạo và sự ', 0, 1),
+(24, 'banh20', '100,000 VNĐ', 'banh20.png', '6. Bánh trang trí hoạ tiết hoa văn tinh tế và sang trọng: Chiếc bánh này mang đến một cảm giác sang trọng và thanh lịch. Hoa văn được thiết kế với những đường nét mềm mại và tinh tế, tạo ra một bức tranh hoa văn lộng lẫy trên bề mặt bánh. Màu sắc và sự kế', 0, 1),
+(25, 'banh21', '100,000 VNĐ', 'banh21.png', '8. Bánh trang trí hoạ tiết hoa văn hiện đại: Chiếc bánh này mang đến một cái nhìn đương đại và sành điệu. Hoa văn được thiết kế với những đường nét sắc sảo và hình học, tạo nên một cảm giác hiện đại và phóng khoáng trên bề mặt bánh. Màu sắc táo bạo và sự ', 0, 1),
+(26, 'banh22', '100,000 VNĐ', 'banh22.png', '4. Bánh trang trí hoạ tiết hoa văn tinh tế: Chiếc bánh này được phủ bởi những hoa văn tinh xảo và chi tiết, tạo nên một tác phẩm nghệ thuật trên bề mặt bánh. Hoa văn được thiết kế tỉ mỉ và tinh tế, tạo nên một trải nghiệm thị giác đẹp mắt và lôi cuốn. Mỗi', 0, 1),
+(27, 'banh23', '100,000 VNĐ', 'banh23.png', '5. Bánh trang trí hoạ tiết hoa văn nổi bật: Với những hoa văn sắc nét và màu sắc tươi sáng, chiếc bánh này thu hút mọi ánh nhìn. Hoa văn được làm nổi bật trên bề mặt bánh, tạo nên một hiệu ứng 3D và tạo độ sâu cho bánh. Màu sắc tươi sáng của hoa văn kết h', 0, 1),
+(28, 'banh24', '100,000 VNĐ', 'banh24.png', '7. Bánh trang trí hoạ tiết hoa văn ngọt ngào: Với những hoa văn nhẹ nhàng và màu sắc pastel, chiếc bánh này mang đến một cảm giác ngọt ngào và dễ thương. Hoa văn được thiết kế với những đường cong mềm mại, tạo nên một không gian mộng mơ và đáng yêu trên b', 0, 1),
+(29, 'banh25', '100,000 VNĐ', 'banh25.png', '4. Bánh trang trí hoạ tiết hoa văn tinh tế: Chiếc bánh này được phủ bởi những hoa văn tinh xảo và chi tiết, tạo nên một tác phẩm nghệ thuật trên bề mặt bánh. Hoa văn được thiết kế tỉ mỉ và tinh tế, tạo nên một trải nghiệm thị giác đẹp mắt và lôi cuốn. Mỗi', 0, 1),
+(30, 'banh26', '100,000 VNĐ', 'banh26.png', '3. Bánh kem sô-cô-la đắng nồng: Với lớp phủ sô-cô-la đắng bóng loáng, chiếc bánh kem này mang đến hương vị sô-cô-la đậm đà và nồng nàn. Vị đắng của sô-cô-la cùng với độ mềm mịn của kem tạo nên một trải nghiệm thưởng thức tinh tế và gợi cảm.', 0, 1),
+(31, 'banh27', '100,000 VNĐ', 'banh27.png', '5. Bánh trang trí hoạ tiết hoa văn nổi bật: Với những hoa văn sắc nét và màu sắc tươi sáng, chiếc bánh này thu hút mọi ánh nhìn. Hoa văn được làm nổi bật trên bề mặt bánh, tạo nên một hiệu ứng 3D và tạo độ sâu cho bánh. Màu sắc tươi sáng của hoa văn kết h', 0, 1),
+(34, 'banh28', '100,000 VNĐ', 'banh28.png', '6. Bánh trang trí hoạ tiết hoa văn tinh tế và sang trọng: Chiếc bánh này mang đến một cảm giác sang trọng và thanh lịch. Hoa văn được thiết kế với những đường nét mềm mại và tinh tế, tạo ra một bức tranh hoa văn lộng lẫy trên bề mặt bánh. Màu sắc và sự kế', 0, 1);
+
+-- --------------------------------------------------------
+
+--
+-- Cấu trúc bảng cho bảng `size`
+--
+
+CREATE TABLE `size` (
+  `id` int(11) NOT NULL,
+  `id_sp` int(11) NOT NULL,
+  `ten_size` varchar(255) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_vietnamese_ci;
+
+--
+-- Đang đổ dữ liệu cho bảng `size`
+--
+
+INSERT INTO `size` (`id`, `id_sp`, `ten_size`) VALUES
+(1, 1, '20'),
+(4, 6, '20'),
+(5, 7, '20'),
+(6, 8, '20'),
+(7, 9, '20'),
+(8, 10, '20'),
+(9, 11, '50'),
+(10, 12, '20'),
+(11, 13, '20'),
+(12, 14, '20'),
+(13, 15, '50'),
+(14, 16, '20'),
+(15, 17, '20'),
+(16, 18, '20'),
+(17, 19, '20'),
+(18, 20, '50'),
+(19, 21, '20'),
+(20, 22, '20'),
+(21, 23, '20'),
+(22, 24, '50'),
+(23, 25, '20'),
+(24, 26, '20'),
+(25, 27, '20'),
+(26, 28, '50'),
+(27, 29, '20');
+
+-- --------------------------------------------------------
+
+--
+-- Cấu trúc bảng cho bảng `user`
+--
+
+CREATE TABLE `user` (
+  `id` int(11) NOT NULL,
+  `ten` varchar(255) NOT NULL,
+  `pass` varchar(255) NOT NULL,
+  `email` varchar(255) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_vietnamese_ci;
+
+--
+-- Đang đổ dữ liệu cho bảng `user`
+--
+
+INSERT INTO `user` (`id`, `ten`, `pass`, `email`) VALUES
+(1, 'long', '111', 'long'),
+(3, 'dog', '$2y$10$qp6SGjXF91d6mll8/1iqueNW3GTy0lxikcopUil8l5gek8P9FmnpO', 'long@gmail.com'),
+(4, 'h', '$2y$10$GyucNAC1tN8NeldkRaL7NuuJ3Xq/9rKTaZ9O1bEXoyGDG0CUbX0hm', 'h@gmail.com'),
+(5, 'cho', '$2y$10$PcI7qs3i9nGrV3X2enNzMepeA0yeQfcGu83AR9Blbs0ACqbL5PVT2', 'cho@gmail.com'),
+(6, 'nht', '$2y$10$w4JKr4QoEayhToQS4wN.bu4VDBKWQIkQFl2DutG2FZcSN/4ZRYBLi', 'hungthinhh2003@gmail.com');
+
+--
+-- Chỉ mục cho các bảng đã đổ
+--
+
+--
+-- Chỉ mục cho bảng `cart`
+--
+ALTER TABLE `cart`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `id_Size` (`id_Size`),
+  ADD KEY `id_sp` (`id_sp`);
+
+--
+-- Chỉ mục cho bảng `cthd`
+--
+ALTER TABLE `cthd`
+  ADD KEY `id_hd` (`id_hd`);
+
+--
+-- Chỉ mục cho bảng `dondathang`
+--
+ALTER TABLE `dondathang`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `id_kh` (`id_kh`),
+  ADD KEY `id_sp` (`id_sp`);
+
+--
+-- Chỉ mục cho bảng `loai`
+--
+ALTER TABLE `loai`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Chỉ mục cho bảng `sanpham`
+--
+ALTER TABLE `sanpham`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `fk_ten_khoa_ngoai` (`id_loai`);
+
+--
+-- Chỉ mục cho bảng `size`
+--
+ALTER TABLE `size`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `id_sp` (`id_sp`);
+
+--
+-- Chỉ mục cho bảng `user`
+--
+ALTER TABLE `user`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- AUTO_INCREMENT cho các bảng đã đổ
+--
+
+--
+-- AUTO_INCREMENT cho bảng `cart`
+--
+ALTER TABLE `cart`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT cho bảng `dondathang`
+--
+ALTER TABLE `dondathang`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT cho bảng `loai`
+--
+ALTER TABLE `loai`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+
+--
+-- AUTO_INCREMENT cho bảng `sanpham`
+--
+ALTER TABLE `sanpham`
+  MODIFY `id` int(12) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=35;
+
+--
+-- AUTO_INCREMENT cho bảng `size`
+--
+ALTER TABLE `size`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=28;
+
+--
+-- AUTO_INCREMENT cho bảng `user`
+--
+ALTER TABLE `user`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
+
+--
+-- Các ràng buộc cho các bảng đã đổ
+--
+
+--
+-- Các ràng buộc cho bảng `cart`
+--
+ALTER TABLE `cart`
+  ADD CONSTRAINT `cart_ibfk_1` FOREIGN KEY (`id_Size`) REFERENCES `size` (`id`),
+  ADD CONSTRAINT `cart_ibfk_2` FOREIGN KEY (`id_sp`) REFERENCES `sanpham` (`id`);
+
+--
+-- Các ràng buộc cho bảng `cthd`
+--
+ALTER TABLE `cthd`
+  ADD CONSTRAINT `cthd_ibfk_1` FOREIGN KEY (`id_hd`) REFERENCES `dondathang` (`id`);
+
+--
+-- Các ràng buộc cho bảng `dondathang`
+--
+ALTER TABLE `dondathang`
+  ADD CONSTRAINT `dondathang_ibfk_1` FOREIGN KEY (`id_kh`) REFERENCES `user` (`id`),
+  ADD CONSTRAINT `dondathang_ibfk_2` FOREIGN KEY (`id_sp`) REFERENCES `sanpham` (`id`);
+
+--
+-- Các ràng buộc cho bảng `sanpham`
+--
+ALTER TABLE `sanpham`
+  ADD CONSTRAINT `fk_ten_khoa_ngoai` FOREIGN KEY (`id_loai`) REFERENCES `loai` (`id`);
+
+--
+-- Các ràng buộc cho bảng `size`
+--
+ALTER TABLE `size`
+  ADD CONSTRAINT `size_ibfk_1` FOREIGN KEY (`id_sp`) REFERENCES `sanpham` (`id`);
+COMMIT;
+
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
