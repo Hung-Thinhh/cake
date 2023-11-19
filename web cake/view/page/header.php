@@ -95,28 +95,34 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
               <i class="fa-solid fa-cart-shopping"></i>
               <p>Hiện chưa có sản phẩm</p>
             </div>
+            <?php $cart=laysptronggiohang(1)?>
+            <?php while($row=$cart->fetch_assoc()){?>
+            <!-- item -->
             <div class="have_cart">
               <div class="cart_img_container">
-                <img src="./src/img/banh8.png" alt="" />
+                <img src="./src/img/<?php echo $row['anh']?>" alt="" />
               </div>
               <div class="current_cake">
                 <div class="current_cake_info">
-                  <p class="current_cake_name">Tên Bánh</p>
+                  <p class="current_cake_name"><?php echo $row['ten_sp']?></p>
                   <button class="current_cake_delete"><i class="fa-solid fa-xmark"></i></button>
                 </div>
                 <div>
                   <div class="current_cake_weight">
-                    <p>Khối lượng</p>
+                    <p><?php echo $row['ten_size']?>g</p>
                   </div>
                   <div class="current_cake_count">
-                    <p class="cake_count">1</p>
-                    <p class="current_cake_price">Giá bánh</p>
+                    <p class="cake_count"><?php echo $row['soluong']?></p>
+                    <p class="current_cake_price"><?php echo $row['gia']?></p>
                   </div>
 
                 </div>
 
               </div>
             </div>
+            <!-- item -->
+            <?php
+          }?>
             <hr>
             <div class="cart_container_bot">
               <div class="Tong_pay">

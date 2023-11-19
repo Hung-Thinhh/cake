@@ -60,12 +60,12 @@
             <div><?php echo $size?></div>
           </div>
           <div class="count_sanpham">
-            <button><i class="fa-solid fa-minus"></i></button>
-            <input type="text" value="1" />
-            <button><i class="fa-solid fa-plus"></i></button>
+            <button class="_plus"><i class="fa-solid fa-minus"></i></button>
+            <input class="count_input" type="text" value="1" />
+            <button class="plus"><i class="fa-solid fa-plus"></i></button>
           </div>
           <div class="add_cart">
-            <span class="add_cart_title">Thêm vào giỏ</span>
+            <a href="sanpham.php?id_sp=<?php echo $productId?>&ad_to_cart=1" class="add_cart_title">Thêm vào giỏ</a>
           </div>
           <div class="painted_sanpham">
             <p class="painted_sanpham_head">Mô tả</p>
@@ -84,100 +84,32 @@
         <div class="splienquan_container">
           <p class="splienquan_head">Sản Phẩm Liên Quan</p>
           <div class="splienquan_wrap">
+
+            <?php $all= laysptheoloai(1,10)?>
+            <?php while ($row = $all->fetch_assoc()){?>
+
+              <!-- item -->
             <div class="splienquan_item">
               <div class="pic_container">
-                <img src="../../src/img/banh10.png" alt="" />
+                <img src="../../src/img/<?php echo $row['anh']?>" alt="" />
               </div>
               <div class="namecake">
-                <a href="###">tên bánh</a>
-                <p>Giá bánh</p>
+                <a href="sanpham.php?id_sp=<?php echo $row['id']?>"><?php echo $row['ten_sp']?></a>
+                <p><?php echo $row['gia']?></p>
               </div>
             </div>
-            <div class="splienquan_item">
-              <div class="pic_container">
-                <img src="../../src/img/banh10.png" alt="" />
-              </div>
-              <div class="namecake">
-                <a href="###">tên bánh</a>
-                <p>Giá bánh</p>
-              </div>
-            </div>
-            <div class="splienquan_item">
-              <div class="pic_container">
-                <img src="../../src/img/banh10.png" alt="" />
-              </div>
-              <div class="namecake">
-                <a href="###">tên bánh</a>
-                <p>Giá bánh</p>
-              </div>
-            </div>
-            <div class="splienquan_item">
-              <div class="pic_container">
-                <img src="../../src/img/banh10.png" alt="" />
-              </div>
-              <div class="namecake">
-                <a href="###">tên bánh</a>
-                <p>Giá bánh</p>
-              </div>
-            </div>
-            <div class="splienquan_item">
-              <div class="pic_container">
-                <img src="../../src/img/banh10.png" alt="" />
-              </div>
-              <div class="namecake">
-                <a href="###">tên bánh</a>
-                <p>Giá bánh</p>
-              </div>
-            </div>
-            <div class="splienquan_item">
-              <div class="pic_container">
-                <img src="../../src/img/banh10.png" alt="" />
-              </div>
-              <div class="namecake">
-                <a href="###">tên bánh</a>
-                <p>Giá bánh</p>
-              </div>
-            </div>
-            <div class="splienquan_item">
-              <div class="pic_container">
-                <img src="../../src/img/banh10.png" alt="" />
-              </div>
-              <div class="namecake">
-                <a href="###">tên bánh</a>
-                <p>Giá bánh</p>
-              </div>
-            </div>
-            <div class="splienquan_item">
-              <div class="pic_container">
-                <img src="../../src/img/banh10.png" alt="" />
-              </div>
-              <div class="namecake">
-                <a href="###">tên bánh</a>
-                <p>Giá bánh</p>
-              </div>
-            </div>
-            <div class="splienquan_item">
-              <div class="pic_container">
-                <img src="../../src/img/banh10.png" alt="" />
-              </div>
-              <div class="namecake">
-                <a href="###">tên bánh</a>
-                <p>Giá bánh</p>
-              </div>
-            </div>
-            <div class="splienquan_item">
-              <div class="pic_container">
-                <img src="../../src/img/banh10.png" alt="" />
-              </div>
-              <div class="namecake">
-                <a href="###">tên bánh</a>
-                <p>Giá bánh</p>
-              </div>
-            </div>
+            <!-- item -->
+
+            <?php
+            }
+            ?>
+            
+
           </div>
         </div>
       </div>
     </div>
     <?php include('..//page//footer.php');?>
+    <script src="../../src/js/sanpham.js"></script>
   </body>
 </html>

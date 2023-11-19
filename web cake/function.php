@@ -55,8 +55,16 @@ function layhetnguoidung($n)
     return _query($sql);
 }
 
+function laysptheoloai($id_loai,$n){
+    $sql = "SELECT sanpham.id,ten_sp,anh,gia,id_loai FROM sanpham,loai WHERE id_loai=$id_loai AND id_loai=loai.id LIMIT $n;";
+    return _query($sql);
+}
 
-
+function laysptronggiohang()
+{
+    $sql = "SELECT soluong,sanpham.anh,sanpham.id,sanpham.gia,size.ten_size,sanpham.ten_sp  FROM cart,sanpham,size WHERE sanpham.id=size.id_sp AND cart.id_sp=sanpham.id";
+    return _query($sql);
+}
 function login($conn)
 {
     $username = $_POST['username'];
