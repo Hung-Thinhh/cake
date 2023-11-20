@@ -11,7 +11,7 @@ $conn = mysqli_connect(DBHOST, DBUSER, DBPW, DBNAME);
 if (!$conn) {
     echo "Kết nối thất bại";
     die();
-}
+};
 
 function _query($sql)
 {
@@ -78,7 +78,7 @@ function themvaogiohang($id,$count)
     $get_id = "SELECT id FROM user where user.ten = '$user'";
     $haha = _query($get_id);
     $iduser = mysqli_fetch_assoc($haha)['id'];
-    $sql = "INSERT INTO cart(id_sp,soluong,id_Size,id_user) VALUES ($id  ,'$count'  ,'1' , '$iduser'";
+    $sql = "INSERT INTO cart(id_sp,soluong,id_Size,id_user) VALUES ($id  ,'$count'  ,'1' , '$iduser')";
     return _query($sql);
 }
 function login($conn)

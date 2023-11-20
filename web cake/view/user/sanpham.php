@@ -1,17 +1,14 @@
 
 <?php include('../../../web cake/function.php') ;
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
-  $user = $_COOKIE['user'];
-    $get_id = "SELECT id FROM user where user.ten = '$user'";
-    $haha = _query($get_id);
-    $iduser = mysqli_fetch_assoc($haha)['id'];
+ 
   $id = $_POST['id'];
   $count = $_POST['count'];
   $result = themvaogiohang($id, $count);
   if($result && mysqli_affected_rows($conn) > 0){
     echo 'hahaha';
   }else{
-    echo $iduser;
+    echo 'huhuhu';
   }
 };
 ?>
@@ -136,31 +133,38 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <script>
   $(document).ready(function() {
-    $('#myForm').submit(function(event) {
-      event.preventDefault(); // Ngăn chặn hành vi mặc định của form
+  $('#myForm').submit(function(event) {
+    event.preventDefault(); // Ngăn chặn hành vi mặc định của form
 
-      var formData = $(this).serialize(); // Lấy dữ liệu từ form
+    var formData = $(this).serialize(); // Lấy dữ liệu từ form
 
-      $.ajax({
-        type: 'POST',
-        url: 'sanpham.php?id_sp=31', // Đường dẫn đến tệp PHP xử lý yêu cầu
-        data: formData,
-        success: function(response) {
-          console.log(response); // In nội dung phản hồi từ server
-    if (response === 'hahaha') {
-      // Xử lý khi thành công
-    } else if (response === 'huhuhu') {
-      // Xử lý khi không thành công
-    } else {
-      // Xử lý khi phản hồi không rõ ràng
-    }
-        },
-        error: function() {
-          // Xử lý lỗi (nếu có)
-          $('#result').html('Có lỗi xảy ra trong quá trình gửi yêu cầu.');
+    $.ajax({
+      type: 'POST',
+      url: 'sanpham.php', // Đường dẫn đến tệp PHP xử lý yêu cầu
+      data: formData,
+      success: function(response, textStatus, jqXHR) {
+        console.log(response); // In nội dung phản hồi từ server
+        console.log(jqXHR.status); // In mã trạng thái
+
+        if (jqXHR.status === 200) {
+          
+            alert('Thêm vào giỏ hàng thành công');
+         
+        } else {
+          alert('Thêm vào giỏ hàng thất bại');
+          // Xử lý khi có lỗi server (mã trạng thái không phải 200)
         }
-      });
+      },
+      error: function(jqXHR, textStatus, errorThrown) {
+        // Xử lý lỗi (nếu có)
+        console.log(jqXHR.status); // In mã trạng thái lỗi
+        console.log(textStatus); // In thông báo lỗi
+        console.log(errorThrown); // In thông báo lỗi chi tiết
+
+        $('#result').html('Có lỗi xảy ra trong quá trình gửi yêu cầu.');
+      }
     });
   });
+});
 </script>
 </html>
