@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Máy chủ: 127.0.0.1
--- Thời gian đã tạo: Th10 18, 2023 lúc 06:42 PM
+-- Thời gian đã tạo: Th10 20, 2023 lúc 04:35 PM
 -- Phiên bản máy phục vụ: 10.4.28-MariaDB
 -- Phiên bản PHP: 8.0.28
 
@@ -31,8 +31,21 @@ CREATE TABLE `cart` (
   `id` int(11) NOT NULL,
   `id_sp` int(11) NOT NULL,
   `soluong` int(11) NOT NULL,
-  `id_Size` int(11) NOT NULL
+  `id_Size` int(11) NOT NULL,
+  `id_user` int(11) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_vietnamese_ci;
+
+--
+-- Đang đổ dữ liệu cho bảng `cart`
+--
+
+INSERT INTO `cart` (`id`, `id_sp`, `soluong`, `id_Size`, `id_user`) VALUES
+(1, 1, 3, 1, 7),
+(2, 6, 8, 1, 2),
+(3, 7, 8, 1, 7),
+(4, 7, 8, 1, 7),
+(5, 7, 8, 1, 2),
+(6, 7, 8, 1, 2);
 
 -- --------------------------------------------------------
 
@@ -197,7 +210,8 @@ INSERT INTO `user` (`id`, `ten`, `pass`, `email`) VALUES
 (3, 'dog', '$2y$10$qp6SGjXF91d6mll8/1iqueNW3GTy0lxikcopUil8l5gek8P9FmnpO', 'long@gmail.com'),
 (4, 'h', '$2y$10$GyucNAC1tN8NeldkRaL7NuuJ3Xq/9rKTaZ9O1bEXoyGDG0CUbX0hm', 'h@gmail.com'),
 (5, 'cho', '$2y$10$PcI7qs3i9nGrV3X2enNzMepeA0yeQfcGu83AR9Blbs0ACqbL5PVT2', 'cho@gmail.com'),
-(6, 'nht', '$2y$10$w4JKr4QoEayhToQS4wN.bu4VDBKWQIkQFl2DutG2FZcSN/4ZRYBLi', 'hungthinhh2003@gmail.com');
+(6, 'nht', '$2y$10$w4JKr4QoEayhToQS4wN.bu4VDBKWQIkQFl2DutG2FZcSN/4ZRYBLi', 'hungthinhh2003@gmail.com'),
+(7, 'longdaide', '$2y$10$rx//D/MsVd8cuVUax53H4e1.zn2hwdpTx9eGYHruafPMVfU0E2T.a', 'long@gmail.com');
 
 --
 -- Chỉ mục cho các bảng đã đổ
@@ -208,6 +222,7 @@ INSERT INTO `user` (`id`, `ten`, `pass`, `email`) VALUES
 --
 ALTER TABLE `cart`
   ADD PRIMARY KEY (`id`),
+  ADD UNIQUE KEY `id_user` (`id`),
   ADD KEY `id_Size` (`id_Size`),
   ADD KEY `id_sp` (`id_sp`);
 
@@ -259,7 +274,7 @@ ALTER TABLE `user`
 -- AUTO_INCREMENT cho bảng `cart`
 --
 ALTER TABLE `cart`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
 
 --
 -- AUTO_INCREMENT cho bảng `dondathang`
@@ -289,7 +304,7 @@ ALTER TABLE `size`
 -- AUTO_INCREMENT cho bảng `user`
 --
 ALTER TABLE `user`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
 
 --
 -- Các ràng buộc cho các bảng đã đổ

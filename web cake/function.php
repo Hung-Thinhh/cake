@@ -62,7 +62,8 @@ function laysptheoloai($id_loai,$n){
 
 function laysptronggiohang()
 {
-    $sql = "SELECT soluong,sanpham.anh,sanpham.id,sanpham.gia,size.ten_size,sanpham.ten_sp  FROM cart,sanpham,size WHERE sanpham.id=size.id_sp AND cart.id_sp=sanpham.id";
+    $user = $_COOKIE['user'];
+    $sql = "SELECT soluong,sanpham.anh,sanpham.id,sanpham.gia,size.ten_size,sanpham.ten_sp  FROM cart,sanpham,size,user WHERE sanpham.id=size.id_sp AND cart.id_sp=sanpham.id and ten='$user' AND user.id = cart.id_user";
     return _query($sql);
 }
 function login($conn)
