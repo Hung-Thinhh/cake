@@ -36,9 +36,15 @@ function layHetSp()
 }
 
 
-function laySp($n)
+function laySpnew($n)
 {
-    $sql = "SELECT * FROM sanpham LIMIT $n";
+    $sql = "SELECT * FROM sanpham ORDER BY id DESC  LIMIT $n ";
+    return _query($sql);
+}
+
+function laySpnoibat($n)
+{
+    $sql = "SELECT * FROM sanpham ORDER BY luot_ban DESC LIMIT $n ";
     return _query($sql);
 }
 function lay1Sp($id)
@@ -63,7 +69,16 @@ function laysptheoloai($id_loai,$n){
 function laysptronggiohang()
 {
     $user = $_COOKIE['user'];
-    $sql = "SELECT soluong,sanpham.anh,sanpham.id,sanpham.gia,size.ten_size,sanpham.ten_sp  FROM cart,sanpham,size,user WHERE sanpham.id=size.id_sp AND cart.id_sp=sanpham.id and ten='$user' AND user.id = cart.id_user";
+    $sql = "SELECT soluong,sanpham.anh,sanpham.id,sanpham.gia,size.ten_size,sanpham.ten_sp  FROM cart,sanpham,size,user WHERE sanpham.id=size.id_sp AND cart.id_sp=sanpham.id and ten='$user' AND user.id = cart.id_user LIMIT 4";
+    return _query($sql);
+}
+function themvaogiohang($id,$count)
+{
+    $user = $_COOKIE['user'];
+    $get_id = "SELECT id FROM user where user.ten = '$user'";
+    $haha = _query($get_id);
+    $iduser = mysqli_fetch_assoc($haha)['id'];
+    $sql = "INSERT INTO cart(id_sp,soluong,id_Size,id_user) VALUES ($id  ,'$count'  ,'1' , '$iduser'";
     return _query($sql);
 }
 function login($conn)
@@ -117,7 +132,7 @@ function register($conn)
 
         if (mysqli_stmt_execute($insert_stmt)) {
             // Tạo cookie với tên người dùng
-            setcookie('user', $username, time() + (86400 * 30), "/"); // Cookie tồn tại trong 30 ngày
+            // setcookie('user', $username, time() + (86400 * 30), "/"); // Cookie tồn tại trong 30 ngày
             echo "Đăng ký thành công. Bạn có thể đăng nhập ngay bây giờ.";
         } else {
             echo "Đã xảy ra lỗi trong quá trình đăng ký. Vui lòng thử lại.";

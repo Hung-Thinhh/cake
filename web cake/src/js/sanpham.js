@@ -41,5 +41,5 @@ function updateHref() {
     hrefArray[hrefArray.length - 1] = currentValue;
     const newHref = hrefArray.join('=');
     add_cart_title.setAttribute('href', newHref);
-    price_sanpham.innerText = n * parseFloat(currentValue) + 'đ';
+    price_sanpham.innerText = n * parseFloat(currentValue) + 'VNĐ';
 }

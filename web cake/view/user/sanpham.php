@@ -1,4 +1,21 @@
-<?php include('../../../web cake/function.php') ?>
+
+<?php include('../../../web cake/function.php') ;
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+  $user = $_COOKIE['user'];
+    $get_id = "SELECT id FROM user where user.ten = '$user'";
+    $haha = _query($get_id);
+    $iduser = mysqli_fetch_assoc($haha)['id'];
+  $id = $_POST['id'];
+  $count = $_POST['count'];
+  $result = themvaogiohang($id, $count);
+  if($result && mysqli_affected_rows($conn) > 0){
+    echo 'hahaha';
+  }else{
+    echo $iduser;
+  }
+};
+?>
+
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -21,14 +38,14 @@
     if (isset($_GET['id_sp'])) {
         $id = $_GET['id_sp'];
         $sps = lay1Sp($_GET['id_sp']); 
+        $sp = mysqli_fetch_assoc($sps);
     } else {
         header("Location:index.php");
     }
 ?>
 
 
-    <div class="sanpham_info">
-    <?php foreach ($sps as $sp) {
+    <?php 
                 $productId = $sp['id'];
                 $productName = $sp['ten_sp'];
                 $productGia = $sp['gia'];
@@ -36,6 +53,7 @@
                 $mota = $sp['mota'];
                 $size = $sp['ten_size'];
             ?>
+    <div class="sanpham_info">
 
                <!-- html space -->
 
@@ -59,14 +77,17 @@
           <div class="sizecake">
             <div><?php echo $size?></div>
           </div>
-          <div class="count_sanpham">
+         <form id="myForm">
+         <div class="count_sanpham">
             <button class="_plus"><i class="fa-solid fa-minus"></i></button>
-            <input class="count_input" type="text" value="1" />
+            <input class="count_input" type="text" name="count" value="1" />
             <button class="plus"><i class="fa-solid fa-plus"></i></button>
           </div>
+          <input type="hidden" id="id" name="id" value="<?php echo $productId?>">
           <div class="add_cart">
-            <a href="sanpham.php?id_sp=<?php echo $productId?>&ad_to_cart=1" class="add_cart_title">Thêm vào giỏ</a>
+            <input type="submit" class="add_cart_title" value="Thêm vào giỏ">
           </div>
+         </form>
           <div class="painted_sanpham">
             <p class="painted_sanpham_head">Mô tả</p>
             <div class="painted_sanpham_content">
@@ -77,9 +98,9 @@
       </div>
                <!-- html space -->
 
-            <?php
-            }
-        ?>
+         
+            
+     
       <div class="splienquan_info_bot">
         <div class="splienquan_container">
           <p class="splienquan_head">Sản Phẩm Liên Quan</p>
@@ -112,4 +133,34 @@
     <?php include('..//page//footer.php');?>
     <script src="../../src/js/sanpham.js"></script>
   </body>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+  $(document).ready(function() {
+    $('#myForm').submit(function(event) {
+      event.preventDefault(); // Ngăn chặn hành vi mặc định của form
+
+      var formData = $(this).serialize(); // Lấy dữ liệu từ form
+
+      $.ajax({
+        type: 'POST',
+        url: 'sanpham.php?id_sp=31', // Đường dẫn đến tệp PHP xử lý yêu cầu
+        data: formData,
+        success: function(response) {
+          console.log(response); // In nội dung phản hồi từ server
+    if (response === 'hahaha') {
+      // Xử lý khi thành công
+    } else if (response === 'huhuhu') {
+      // Xử lý khi không thành công
+    } else {
+      // Xử lý khi phản hồi không rõ ràng
+    }
+        },
+        error: function() {
+          // Xử lý lỗi (nếu có)
+          $('#result').html('Có lỗi xảy ra trong quá trình gửi yêu cầu.');
+        }
+      });
+    });
+  });
+</script>
 </html>
