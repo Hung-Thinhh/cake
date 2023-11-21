@@ -76,9 +76,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
           </div>
          <form id="myForm">
          <div class="count_sanpham">
-            <button class="_plus"><i class="fa-solid fa-minus"></i></button>
+            <button type="button" class="_plus"><i class="fa-solid fa-minus"></i></button>
             <input class="count_input" type="text" name="count" value="1" />
-            <button class="plus"><i class="fa-solid fa-plus"></i></button>
+            <button type="button" class="plus"><i class="fa-solid fa-plus"></i></button>
           </div>
           <input type="hidden" id="id" name="id" value="<?php echo $productId?>">
           <div class="add_cart">
