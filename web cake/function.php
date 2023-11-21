@@ -11,7 +11,8 @@ $conn = mysqli_connect(DBHOST, DBUSER, DBPW, DBNAME);
 if (!$conn) {
     echo "Kết nối thất bại";
     die();
-};
+}
+;
 
 function _query($sql)
 {
@@ -24,7 +25,7 @@ function check_login()
     if (isset($_COOKIE['user'])) {
         return true;
     } else {
-       return false;
+        return false;
     }
 }
 
@@ -61,7 +62,8 @@ function layhetnguoidung($n)
     return _query($sql);
 }
 
-function laysptheoloai($id_loai,$n){
+function laysptheoloai($id_loai, $n)
+{
     $sql = "SELECT sanpham.id,ten_sp,anh,gia,id_loai FROM sanpham,loai WHERE id_loai=$id_loai AND id_loai=loai.id LIMIT $n;";
     return _query($sql);
 }
@@ -72,15 +74,48 @@ function laysptronggiohang()
     $sql = "SELECT soluong,sanpham.anh,sanpham.id,sanpham.gia,size.ten_size,sanpham.ten_sp  FROM cart,sanpham,size,user WHERE sanpham.id=size.id_sp AND cart.id_sp=sanpham.id and ten='$user' AND user.id = cart.id_user LIMIT 4";
     return _query($sql);
 }
-function themvaogiohang($id,$count)
+function themvaogiohang($id, $count,$conn)
 {
     $user = $_COOKIE['user'];
-    $get_id = "SELECT id FROM user where user.ten = '$user'";
-    $haha = _query($get_id);
+    $get_id = "SELECT id FROM user WHERE user.ten = ?";
+    $haha = _query_prepared($get_id, [$user],$conn);
     $iduser = mysqli_fetch_assoc($haha)['id'];
-    $sql = "INSERT INTO cart(id_sp,soluong,id_Size,id_user) VALUES ($id  ,'$count'  ,'1' , '$iduser')";
-    return _query($sql);
+
+    $sql = "SELECT * FROM cart WHERE id_user = ?";
+    $user_form_cart = _query_prepared($sql, [$iduser],$conn);
+
+    foreach ($user_form_cart as $row) {
+        if ($row["id_user"] == $iduser && $row["id_sp"] == $id) {
+            $current_count = $row["soluong"] + $count;
+            $sql_update = "UPDATE cart SET soluong = ? WHERE id_user = ? AND id_sp = ?";
+            return _query_prepared($sql_update, [$current_count, $iduser, $id],$conn);
+        }
+    }
+
+    $sql_insert = "INSERT INTO cart(id_sp, soluong, id_Size, id_user) VALUES (?, ?, '1', ?)";
+    return _query_prepared($sql_insert, [$id, $count, $iduser],$conn);
 }
+
+function _query_prepared($sql, $params,$conn) {
+    $stmt = mysqli_prepare($conn, $sql);
+    
+    if ($stmt === false) {
+        die(mysqli_error($conn));
+    }
+
+    if (!empty($params)) {
+        mysqli_stmt_bind_param($stmt, str_repeat('s', count($params)), ...$params);
+    }
+
+    mysqli_stmt_execute($stmt);
+    
+    $result = mysqli_stmt_get_result($stmt);
+    mysqli_stmt_close($stmt);
+
+    return $result;
+}
+
+
 function login($conn)
 {
     $username = $_POST['username'];

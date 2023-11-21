@@ -4,7 +4,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
  
   $id = $_POST['id'];
   $count = $_POST['count'];
-  $result = themvaogiohang($id, $count);
+  $result = themvaogiohang($id, $count,$conn);
   if($result && mysqli_affected_rows($conn) > 0){
     echo 'hahaha';
   }else{

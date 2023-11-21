@@ -34,9 +34,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       </div>
       <?php
       if (check_login()) {
-        echo '
-              Thằng chó rách
-            ';
+        echo $_COOKIE['user'];
       } else {
         echo '
             <div class="dk">
