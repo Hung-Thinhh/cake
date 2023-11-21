@@ -7,7 +7,7 @@
 </head>
 <body>
     <div class="slider" style="margin-top: 195px;">
-        <img src="../web cake//src/img/title.jpeg" alt="" style="width: 100%;">
+        <img src="../web cake//src/img/title.png" alt="" style="width: 100%;">
     </div>
 </body>
 </html>
