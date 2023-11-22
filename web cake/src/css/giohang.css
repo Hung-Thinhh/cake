@@ -21,8 +21,8 @@
 .cart_three{
     width: 30%;
     border: 1px solid #dfdede;
-    padding: 10px;
-    height: 380px;
+    padding: 20px 10px;
+    height: 330px;
 }
 .cart_ghichu p{
     font-size: 18px;
@@ -33,11 +33,13 @@
     text-align: start;
     font-size: 20px;
     font-weight: bold;
+    margin: 10px 0;
 }
 .tongtien{
     display: flex;
     align-items: center;
     justify-content: space-between;
+    margin: 15px 0;
 }
 .tongtien p{
     font-weight: bold;
@@ -46,6 +48,14 @@
     font-size: 25px;
     color: #ff0000;
     font-weight: bold;
+}
+.cart_ghichu{
+    margin: 15px 0;
+}
+hr{
+    background-color: #ccc;
+        height: 2px; /* Đặt chiều cao của đường kẻ ngang */
+        border: none; 
 }
 .abate{
     padding: 10px;
@@ -65,8 +75,8 @@
     text-decoration: none;
 }
 .cart_namecake{
-    border-bottom: 1px solid rgba(0, 0, 0, 0.379);
-    padding-bottom: 10px;
+    border-bottom: 1px solid rgb(172 160 160 / 38%);
+    padding: 20px 0;
 }
 .pic_cart_namecake{
     display: flex;
@@ -90,26 +100,36 @@
     gap: 20px;
     background: transparent;
     text-align: center;
+    align-items: center;
     outline: 0;
     border: 0;
-    padding: 8px 12px;
+    padding: 5px 8px;
     cursor: pointer;
     transition: all 0.2s ease;
 }
-.name_price_cake button:hover{
-    background-color: #d2d1d1;
+.name_price_cake button:hover i,.drop_item i{
+    color: #000;
 }
 .add_cart_cake_menu{
     display: flex;
     border: 1px solid #ccc;
     margin-top: 5px;
+    height: 27px;
   
+}
+.add_cart_cake_menu i{
+    font-size: 10px;
+    color: #acb4be;
+}
+.drop_item i{
+    color: #acb4be;
 }
 .add_cart_cake_menu input{
     border: 0;
-    background: #ccc;
+    background: #ededed;
     text-align: center;
-    width: 30px;
+    width: 20px;
+    margin: 0;
 }
 .add_item{
     width: 100%;
@@ -123,27 +143,38 @@
 .name_price_cake_child1 p{
     margin: 0;
     margin-bottom: 5px;
-    font-size: 20px;
-    font-weight: 600;
+    font-size: 18px;
 }
 .name_price_cake_child2{
     display: flex;
     flex-direction: column;
     align-items: flex-end;
-    font-weight: 800;
+    font-weight: 600;
 }
 .name_price_cake_child2 
 .name_price_cake_child2 button i{
     font-size: 20px;
 }
+.total_price_item{
+    margin-top: 20px;
+}
 .price_cake{
     display: flex;
     justify-content: space-between;
+    margin-top: 20px;
+    gap: 30px;
 }
-.ghichu_big{
-    width:50%;
+.ghichu_big,.ghichu_right{
     font-size: 18px;
     text-align: initial;
+    color: #5f5d5d;
+}
+.ghichu_big{
+    width:40%;
+
+}
+.ghichu_right{
+    width: 60%;
 }
 .ghichu_big_head{
     margin: 10px 0;
@@ -155,8 +186,9 @@
 }
 .ghichu_small textarea{
     resize: none;
-    width: 90%;
-    height: 140px;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100px;
     padding:1rem;
     border: none;
     background-color: #ededed;

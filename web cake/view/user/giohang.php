@@ -5,7 +5,7 @@
       <h1>Giỏ hàng của bạn</h1>
       <p>Có x sản phẩm trong giỏ hàng</p>
     </div>
-    <form class="menu_cart">
+    <div class="menu_cart">
       <div class="cart_two">
         <?php $giohang = laysptronggiohang() ;
         ?>
@@ -23,7 +23,7 @@
                     <?php echo $row['ten_sp'] ?>
                   </p>
                   <p class="cake_cart_price">
-                    <?php echo $row['gia'] ?>
+                    <?php echo number_format($row['gia']) . ' VND' ?>
                   </p>
                   <div class="add_cart_cake_menu">
                     <button class="_plus"><i class="fa-solid fa-minus"></i></button>
@@ -36,7 +36,9 @@
                     <i class="fa-solid fa-xmark"></i>
                   </button>
                   <p class="total_price_item">
-                    <?php echo $row['gia'] * $row['soluong'] ?>
+                  <?php $amount = $row['gia'] * $row['soluong'] ;
+                     echo number_format($amount) . ' VND'
+                      ?>
                   </p>
                 </div>
               </div>
@@ -52,21 +54,21 @@
             <div class="ghichu_big_child">
               <div class="ghichudon">Ghi chú đơn hàng</div>
               <div class="ghichu_small">
-                <textarea>Ghi chú</textarea>
+                <textarea placeholder="Ghi chú"></textarea>
               </div>
             </div>
           </div>
 
-          <div class="ghichu_big">
+          <div class="ghichu_right">
             <div class="ghichu_big_head">Chính sách mua hàng</div>
             <div>
               <p>
-                Vui lòng kiểm tra kỹ sản phẩm và số lượng trước khi nhận hàng
+                - Vui lòng kiểm tra kỹ sản phẩm và số lượng trước khi nhận hàng
                 thanh toán
               </p>
-              <p>Liên hệ hotline 0332949096 để được tư vấn chi tiết</p>
+              <p>- Liên hệ hotline 0332949096 để được tư vấn chi tiết</p>
               <p>
-                Sản phẩm sale Bánh của tháng chỉ áp dụng khi mua tại cửa hàng
+                - Sản phẩm sale Bánh của tháng chỉ áp dụng khi mua tại cửa hàng
               </p>
             </div>
           </div>
@@ -92,7 +94,7 @@
           </div>
         </div>
       </div>
-    </form>
+    </div>
   </div>
 </body>
 <script>
