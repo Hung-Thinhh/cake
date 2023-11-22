@@ -10,7 +10,7 @@
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
-    justify-content: space-around;
+    justify-content: center;
     padding: 0 20px;
 
 }
@@ -60,4 +60,16 @@
     to{
         opacity: 1;
     }
+}
+.newsanpham_btn{
+    margin: 20px;
+}
+.newsanpham_btn a{
+    padding: 10px 30px;
+    background-color: #653332;
+    color: #fff;
+    margin: 0 auto;
+    display: block;
+    width: 100px;
+    text-align: center;
 }

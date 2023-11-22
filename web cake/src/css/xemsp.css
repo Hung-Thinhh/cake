@@ -1,0 +1,12 @@
+.mainx{
+    display: flex;
+    gap: 20px;
+    margin: 100px;
+}
+.img{
+    width: 200px;
+    height: 200px;
+}
+img{
+    width: 100%;
+}

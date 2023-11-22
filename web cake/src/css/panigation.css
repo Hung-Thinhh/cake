@@ -1,0 +1,13 @@
+.pagination{
+    padding: 20px;
+    text-align: end;
+  }
+  .pagination a{
+    padding: 10px;
+    text-decoration: none;
+    background: #f5f8f7;
+  }
+  .hien{
+    color: red;
+    background: #c1fbe8!important;
+  }

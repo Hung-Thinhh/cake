@@ -1,0 +1,21 @@
+.search{
+    margin-top: 230px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    text-align: center;
+    margin: 0;
+}
+.newsanpham_head{
+    margin-top: 10px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ccc;
+}
+.newsanpham_item{
+    width: 20%;
+}
+.hinh_container{
+    width: 100%;
+    height: fit-content;
+}

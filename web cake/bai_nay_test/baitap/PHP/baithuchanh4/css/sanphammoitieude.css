@@ -1,0 +1,125 @@
+.khunghinh {
+    object-fit: contain;
+    width: 20rem;
+    padding: 1rem;
+    height: auto;
+    background-color: #ffffff;
+    border-radius: 1rem;
+    border: 1px black solid;
+}
+.khunghinh img{
+    width: 100%;
+    height: 100%;
+}
+.hopchua{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    color: black;
+}
+.giaban{
+    color: red;
+}
+.mua{
+    background-color: #fed100;
+    border: none;
+    width: 90%;
+    height: 4rem;
+    border-radius: 1rem;
+    font-size: 2rem;
+    margin: 1rem    ;
+}
+.mua:hover{
+    background-color: #fed100;
+    border: none;
+    width: 100%;
+    height: 4rem;
+    border-radius: 1rem;
+    font-size: 2rem;
+}
+
+.news_topic{
+    border: 1px solid black;
+}
+
+.detail_news_content{
+    margin: 0.5rem;
+}
+.detail_news_title{
+    margin: 1rem;
+}
+
+.khunghinh_noibat{
+    width: 100%;
+    padding: 0;
+    display: flex;
+}
+
+.img_content{
+    width: 50%;
+    margin: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.khunghinh_tot{
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    height: 20rem;
+}
+.mota{
+    min-width: 20rem;
+    word-wrap: break-word;
+
+}
+
+.new_detail_container_content {
+    text-align: justify; /* Định dạng văn bản thẳng đứng */
+    line-height: 1.5; /* Điều chỉnh khoảng cách giữa các dòng */
+    margin: 0 20px; /* Thêm lề vào nội dung */
+    overflow-wrap: break-word;
+}
+.detail_news_title{
+    overflow-wrap: break-word;
+}
+.img_container{
+    display: flex;
+    object-fit: cover;
+    width: 20rem;
+    height: 25rem;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat;
+
+}
+.img_container img{
+    width: 100%;
+    height: 100%;
+
+}
+.item{
+    width: 22rem;
+    height: 34rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 1rem;
+}
+.content_itrm{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+}
+
+.new_item_container{
+    display: flex;
+    margin: 1rem 0;
+    overflow: auto;
+}

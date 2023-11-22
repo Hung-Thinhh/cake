@@ -1,0 +1,82 @@
+
+h3{
+    margin: 0;
+}
+li{
+    list-style: none;
+    
+}
+i{
+    opacity: 0.5;
+    margin: 0 10px;
+}
+.a93{
+    color: #858795;
+}
+.km{
+    display: flex; 
+    width: 85%;
+}
+.khuyenmai{
+    background-color: #17a2b8;
+    color: white;
+    padding: 20px;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    
+}
+.muangay{
+    background-color: #6c757d;
+    color: white;
+    padding: 20px;
+}
+.muangay a{
+    color: #257afa;
+    text-decoration: none;
+}
+.datmua{
+    height: 100%;
+    display: flex;
+    border-radius: 10px;
+    border: 1px solid #ededed;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.oppo{
+    font-family: sans-serif;
+    font-size: 25px;
+    display: none;
+}
+.giaohang{
+    display: flex;
+}
+.datmua p{
+    color: #f7f7f7;
+}
+li a{
+    text-decoration: none;
+}
+.shop{
+    width: 15%;
+}
+.shop li{
+    border-bottom: 2px solid #cbc6c6;
+    padding: 10px;
+}
+.shop li:last-of-type{
+    border: 0;
+}
+.km img{
+    width: 13rem;
+}
+.info{
+    width: 100%;
+}
+.sdt{
+    color: black !important;
+    padding-left: 20px;
+}
+ul{
+    margin: 0;
+    padding: 0;
+}

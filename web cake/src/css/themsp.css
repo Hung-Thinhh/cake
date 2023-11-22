@@ -1,0 +1,43 @@
+.container{
+    width: 1200px;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+}
+h1{
+    background-color: #653332;
+    color: white;
+    margin: 0;
+    text-align: center;
+    padding: 5px;
+}
+.chung{
+    display: flex;
+    padding: 20px 0;
+    gap: 50px;
+}
+.form{
+    padding: 20px 20px;
+}
+.chung_item{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+.chung_item input,.chung_item select{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+.them{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+.them input{
+    background-color: #653332 ;
+    color: #fff;
+    padding: 10px 40px;
+    font-size: 25px;
+    border-radius: 5px;
+}

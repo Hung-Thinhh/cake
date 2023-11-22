@@ -13,8 +13,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 }
 ?>
 
-<link rel="stylesheet" href="./src/css/header.css">
-
+<link rel="stylesheet" href="http://localhost/cake-1/web%20cake/src/css/header.css">
+<script src="https://kit.fontawesome.com/2f8f4ab12a.js" crossorigin="anonymous"></script>
 <div class="banhkem fix">
   <div class="cc">
     <p>CAKE&CREAM - Hotline: 0332949096</p>
@@ -22,16 +22,19 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
   <div>
     <div class="tim">
       <div class="logo">
-        <a href="">
+        <a href="./">
           <img src="src/img/logo.jpg" alt="">
         </a>
       </div>
-      <div class="kiem">
-        <input class="timkim timkim-input" type="text" placeholder="Tìm kiếm sản phẩm..." />
+      <form action="index.php">
+        <div  class="kiem">
+          <input type="hidden" name="blocks" value="search">
+        <input class="timkim timkim-input" type="text" name="search" placeholder="Tìm kiếm sản phẩm..." />
         <button class="timkim timkim-btn">
           <i class="fa-solid fa-magnifying-glass"></i>
         </button>
-      </div>
+        </div>
+      </form>
       <?php
       if (check_login()) {
         echo $_COOKIE['user'];
@@ -83,78 +86,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       }
       ?>
       <div class="cart">
-        <a href="" class="show_cart"><i class="fa-solid fa-cart-plus"></i> Giỏ hàng</a>
-        <div class="cart_container">
-          <div class="cart_container_title">
-            <p>Giỏ hàng</p>
-          </div>
-          <?php
-          if (!check_login()) {
-            echo '
-              <div class="cart_state">
-              <i class="fa-solid fa-cart-shopping"></i>
-              <p>Hiện chưa có sản phẩm</p>
-            </div>
-              ';
-          } else {
-            $cart = laysptronggiohang();
-            if (mysqli_num_rows($cart) < 1) {
-              echo '
-              <div class="cart_state">
-              <i class="fa-solid fa-cart-shopping"></i>
-              <p>Hiện chưa có sản phẩm</p>
-            </div>
-              ';
-            } else {
-               ?>
-              <?php while ($row = $cart->fetch_assoc()) { ?>
-                <!-- item -->
-                <div class="have_cart">
-                  <div class="cart_img_container">
-                    <img src="./src/img/<?php echo $row['anh'] ?>" alt="" />
-                  </div>
-                  <div class="current_cake">
-                    <div class="current_cake_info">
-                      <p class="current_cake_name"><?php echo $row['ten_sp'] ?></p>
-                      <button class="current_cake_delete"><i class="fa-solid fa-xmark"></i></button>
-                    </div>
-                    <div>
-                      <div class="current_cake_weight">
-                        <p><?php echo $row['ten_size'] ?>g</p>
-                      </div>
-                      <div class="current_cake_count">
-                        <p class="cake_count"><?php echo $row['soluong'] ?></p>
-                        <p class="current_cake_price"><?php echo $row['gia'] ?></p>
-                      </div>
-
-                    </div>
-
-                  </div>
-                </div>
-                <!-- item -->
-              <?php
-              }
-              ?>
-            <?php
-            }
-            ?>
-
-
-          <?php
-          }
-          ?>
-          <hr>
-          <div class="cart_container_bot">
-            <div class="Tong_pay">
-              <p class="total_price">Tổng tiền:</p>
-              <p class="total_price_Funds">Giá tiền</p>
-            </div>
-            <div class="cart_btn_container">
-              <a class="cart_btn cart_btn_view">Xem giỏ hàng</a>
-              <a class="cart_btn cart_btn_pay">Thanh toán</a>
-            </div>
-          </div>
-        </div>
+        <a href="index.php?blocks=giohang" class="show_cart"><i class="fa-solid fa-cart-plus"></i> Giỏ hàng</a>
       </div>
     </div>
     <div class="menu">
@@ -193,4 +125,4 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
   </div>
 </div>
 
-<script src="./src/js/header.js"></script>
+<script src="http://localhost/cake-1/web%20cake/src/js/header.js"></script>

@@ -1,84 +1,204 @@
-*{
-    padding: 0;
-    margin: 0;
+body{
+  margin: 0;
+  /* background-color: black; */
 }
-button{
-    border: none;
-    background-color: transparent;
+.bg_top{
+  background-repeat: no-repeat;
+  height: 253px;
+  background-size: cover;
+  position: relative;
+  background-repeat: round;
 }
-.img_container{
-    position: relative;
-    width: 100%;
-    overflow: hidden;
+.bang{
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 999999;
+  background-repeat: no-repeat;
+  height: 200px;
+  width: 140px;
+  background-size: cover;
+}
+.co1{
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  z-index: 999999;
+  background-repeat: no-repeat;
+  height: 40px;
+  width: 270px;
+  background-size: cover;
+}
+.co2{
+  position: absolute;
+  bottom: 0;
+  right: 300px;
+  z-index: 999999;
+  background-repeat: no-repeat;
+  height: 40px;
+  width: 270px;
+  background-size: cover;
+}
+.text{
+  font-size: 50px;
+  text-align: center;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: ongdo;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.menu{
+  justify-content: space-between;
+  background-color: #a6baab ;
+}
+.menu,.menu_left,.menu_right{
+  display: flex;
+}
+/* .menu_left{
+  gap: 20px;
+} */
+.menu_item{
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.menu_item:hover,.more_wrap_item:hover{
+  background-color: #45a65d;
+}
+.menu_item:hover a,
+.more_wrap_item:hover a {
+  color: #fff; /* Màu trắng */
+}
+.menu_item a{
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+  font-size: 18px;
+  padding: 10px 20px;
+  width: max-content;
+  display: contents;
+}
+.more{
+  position: relative;
+}
+.more:hover .more_wrap{
+  display: block;
+}
+.more_wrap{
+  position: absolute;
+  z-index: 9999;
+  display: none;
+  background-color: #8abe97;
+  width: max-content;
+  border: 1px solid #000;
+  top: 100%;
+  left: 0;
+}
+.more_wrap_item{
+  padding: 10px 20px;
+}
+
+.menu_right{
+  margin-right: 30px;
+  align-items: center;
+}
+.username{
+  margin-right: 20px;
+  font-size: 20px;
+}
+.menu_right a{
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+  --s: 0.1em;   /* the thickness of the line */
+--c: #fff; /* the color */
+
+color: #0000;
+padding-bottom: var(--s);
+background: 
+  linear-gradient(90deg,var(--c) 50%,#000 0) calc(100% - var(--_p,0%))/200% 100%,
+  linear-gradient(var(--c) 0 0) 0% 100%/var(--_p,0%) var(--s) no-repeat;
+-webkit-background-clip: text,padding-box;
+        background-clip: text,padding-box;
+transition: 0.5s;
 
 }
-
-.img_container img{
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
+.menu_right a:hover{
+  --_p: 100%
+}
+.logo{
+  background-repeat: no-repeat;
+  height: 400px;
+  background-size: contain;
+   background-position-x: center;
+}
+table{
+  width: 100%;
+}
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
 }
 
-
-
-.cake{
-
-    display: flex;
-    width: 14rem;
-    height: 16rem;
-    flex-direction: column;
-    align-items: center;
+tr:nth-child(even) {
+  background-color: rgba(150, 212, 212, 0.4);
 }
-.delete{
-    display: none !important;
-    position: absolute;
-    z-index:99999;
-    width: 100%;
-    height: 100%;
-    left: 0;
-    top: 0;
-    background-color:rgba(0, 0, 0, 0.521);
-    font-size: 1.5rem;
-    transition: all 0.2s ease-in-out;
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    text-align: center;
+th,td{
+  padding: 8px;
+  text-align: center;
 }
-
-.img_container:hover .delete{
-    display: flex !important;
+table button {
+  outline: 0;
+  border: 1px solid #ccc;
+  background-color: #f5f8f7;
+  padding: 5px 10px;
+  margin: 0 5px;
 }
-.delete:hover{
-    color: red;
-    font-size: 1.6rem;
+table button:hover{
+  background-color: #cefae0;
 }
-.cake_price:hover{
-    color: red;
+table button a{
+  text-decoration: none;
+  padding: 10px;
+  color: #000;
 }
-.cake_price{
-    transition: all 0.2s ease-in-out;
+.img{
+  width: 300px;
 }
-.cake_list{
-    display: flex;
-    margin: 1rem;
-}
-.cake_name{
-    color: #3494e0;
-    transition: all 0.2s ease-in-out;
-}
-.cake_name:hover{
-    color: #66a55f;
+.img img{
+  width: 100%;
 }
 
-.main{
-    display: flex;
-    margin: 1rem;
+.detail_news{
+  margin-top: 50px;
+  padding: 20px;
+  display: flex;
+  gap: 30px;
 }
-.right_bar{
-    width: 20%;
+.detail_news img{
+  margin: 0;
 }
-.cake_list{
-    width: 100%;
-    height: 30rem;
+.tensp{
+  font-size: 24px;
+  font-weight: bold;
+}
+.container{
+  margin-bottom: 20px;
+}
+.pagination{
+  padding: 20px;
+  text-align: end;
+}
+.pagination a{
+  padding: 10px;
+  text-decoration: none;
+  background: #f5f8f7;
+}
+.hien{
+  color: red;
+  background: #c1fbe8!important;
 }

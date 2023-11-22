@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Máy chủ: 127.0.0.1
--- Thời gian đã tạo: Th10 20, 2023 lúc 08:49 PM
+-- Thời gian đã tạo: Th10 22, 2023 lúc 03:40 PM
 -- Phiên bản máy phục vụ: 10.4.28-MariaDB
 -- Phiên bản PHP: 8.0.28
 
@@ -40,12 +40,9 @@ CREATE TABLE `cart` (
 --
 
 INSERT INTO `cart` (`id`, `id_sp`, `soluong`, `id_Size`, `id_user`) VALUES
-(1, 1, 3, 1, 7),
-(2, 6, 8, 1, 2),
-(3, 7, 8, 1, 7),
-(4, 7, 8, 1, 7),
-(5, 7, 8, 1, 2),
-(6, 7, 8, 1, 2);
+(14, 12, 4, 1, 7),
+(15, 20, 13, 1, 6),
+(16, 31, 3, 1, 6);
 
 -- --------------------------------------------------------
 
@@ -75,6 +72,14 @@ CREATE TABLE `dondathang` (
   `tinhtrang` varchar(100) NOT NULL,
   `id_sp` int(11) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_vietnamese_ci;
+
+--
+-- Đang đổ dữ liệu cho bảng `dondathang`
+--
+
+INSERT INTO `dondathang` (`id`, `id_kh`, `Tongtien`, `Ngaydathang`, `diachi`, `SDT`, `tinhtrang`, `id_sp`) VALUES
+(42, 7, '400000', '2023-11-22 00:00:00', 'fdfd', 2342, 'chờ duyệt', 24),
+(43, 7, '400000', '2023-11-22 00:00:00', 'fdfd', 2342, 'chờ duyệt', 24);
 
 -- --------------------------------------------------------
 
@@ -119,7 +124,7 @@ CREATE TABLE `sanpham` (
 INSERT INTO `sanpham` (`id`, `ten_sp`, `gia`, `anh`, `mota`, `trangthai`, `id_loai`, `luot_ban`) VALUES
 (1, 'banh1', '100000', 'banh1.png', 'Chiếc bánh kem hương vani ngọt ngào: Một lớp kem vani mịn màng bao bọc bên ngoài chiếc bánh kem này, tạo nên một hương vị thơm ngon và ngọt ngào. Khi cắn vào, vị kem vani êm dịu tràn ngập khẩu vị, kết hợp với độ ẩm và mềm mịn của bánh, tạo nên một trải ng', 0, 1, 100),
 (6, 'banh2', '100000', 'banh2.png', 'Bánh kem hương dâu tây tươi mát: Với lớp kem tươi phủ trên bề mặt và những lát dâu tươi thơm ngon, chiếc bánh kem này mang đến hương vị tươi mát và hấp dẫn. Màu đỏ tươi sặc sỡ của dâu tươi tạo nên một cảm giác tươi mới và hứng thú khi nhìn vào bánh, và hư', 0, 1, 100),
-(7, 'banh3', '100000', 'banh3.png', 'Bánh kem sô-cô-la đắng nồng: Với lớp phủ sô-cô-la đắng bóng loáng, chiếc bánh kem này mang đến hương vị sô-cô-la đậm đà và nồng nàn. Vị đắng của sô-cô-la cùng với độ mềm mịn của kem tạo nên một trải nghiệm thưởng thức tinh tế và gợi cảm.', 0, 1, 100),
+(7, 'bánh ngon vãi lìn', '30000', 'banh3.png', 'Bánh kem sô-cô-la đắng nồng: Với lớp phủ sô-cô-la ...', 0, 2, 100),
 (8, 'banh4', '100000', 'banh4.png', 'Bánh trang trí hoạ tiết hoa văn tinh tế: Chiếc bánh này được phủ bởi những hoa văn tinh xảo và chi tiết, tạo nên một tác phẩm nghệ thuật trên bề mặt bánh. Hoa văn được thiết kế tỉ mỉ và tinh tế, tạo nên một trải nghiệm thị giác đẹp mắt và lôi cuốn. Mỗi bô', 0, 1, 122),
 (9, 'banh5', '100000', 'banh5.png', 'Bánh trang trí hoạ tiết hoa văn nổi bật: Với những hoa văn sắc nét và màu sắc tươi sáng, chiếc bánh này thu hút mọi ánh nhìn. Hoa văn được làm nổi bật trên bề mặt bánh, tạo nên một hiệu ứng 3D và tạo độ sâu cho bánh. Màu sắc tươi sáng của hoa văn kết hợp ', 0, 1, 100),
 (10, 'banh6', '100000', 'banh6.png', 'Bánh trang trí hoạ tiết hoa văn tinh tế và sang trọng: Chiếc bánh này mang đến một cảm giác sang trọng và thanh lịch. Hoa văn được thiết kế với những đường nét mềm mại và tinh tế, tạo ra một bức tranh hoa văn lộng lẫy trên bề mặt bánh. Màu sắc và sự kết h', 0, 1, 100),
@@ -281,13 +286,13 @@ ALTER TABLE `user`
 -- AUTO_INCREMENT cho bảng `cart`
 --
 ALTER TABLE `cart`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=17;
 
 --
 -- AUTO_INCREMENT cho bảng `dondathang`
 --
 ALTER TABLE `dondathang`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=44;
 
 --
 -- AUTO_INCREMENT cho bảng `loai`

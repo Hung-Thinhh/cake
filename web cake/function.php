@@ -11,8 +11,7 @@ $conn = mysqli_connect(DBHOST, DBUSER, DBPW, DBNAME);
 if (!$conn) {
     echo "Kết nối thất bại";
     die();
-}
-;
+};
 
 function _query($sql)
 {
@@ -29,24 +28,63 @@ function check_login()
     }
 }
 
-
-function layHetSp()
+function panigation($countPage, $S)
 {
-    $sql = "SELECT * FROM sanpham";
-    return _query($sql);
+    //lấy param
+    $params = $_GET;
+    // Biến đổi mảng thành chuỗi param=value
+    if (count($params) < 3){
+        $link = http_build_query($params, '', '&');
+    }else{
+        // Xóa param cuối cùng khỏi mảng
+        array_pop($params);
+        $link = http_build_query($params, '', '&');
+    }
+    $totalPages = ceil($S / $countPage);
+    echo "<div class='pagination'>";
+    for ($i = 1; $i <= $totalPages; $i++) {
+        if (isset($_GET['page']) ? $i == $_GET['page'] : $i == 1) {
+            echo "<a class='hien' href='?$link&page=$i'>$i</a> ";
+        } else {
+            echo "<a href='?$link&page=$i'>$i</a> ";
+        }
+    }
+    echo "</div>";
 }
 
-
-function laySpnew($n)
+function layHetSp($page, $count)
 {
-    $sql = "SELECT * FROM sanpham ORDER BY id DESC  LIMIT $n ";
-    return _query($sql);
+    $S = ($page - 1) * $count;
+    $sql = "SELECT * FROM sanpham LIMIT $count OFFSET $S";
+    $result =  _query($sql);
+    $rowCount = mysqli_num_rows(_query("SELECT * FROM sanpham"));
+    return [$result, $rowCount];
+}
+function laySearch($value, $page, $count)
+{
+    $S = ($page - 1) * $count;
+    $sql = "SELECT * FROM sanpham WHERE ten_sp LIKE '%$value%' LIMIT $count OFFSET $S";
+    $result =  _query($sql);
+    $rowCount = mysqli_num_rows(_query("SELECT * FROM sanpham WHERE ten_sp LIKE '%$value%'"));
+    return [$result, $rowCount];
 }
 
-function laySpnoibat($n)
+function laySpnew($page, $count)
 {
-    $sql = "SELECT * FROM sanpham ORDER BY luot_ban DESC LIMIT $n ";
-    return _query($sql);
+    $S = ($page - 1) * $count;
+    $sql = "SELECT * FROM sanpham ORDER BY id DESC  LIMIT $count OFFSET $S ";
+    $result =  _query($sql);
+    $rowCount = mysqli_num_rows(_query("SELECT * FROM sanpham ORDER BY id DESC"));
+    return [$result, $rowCount];
+}
+
+function laySpnoibat($page, $count)
+{
+    $S = ($page - 1) * $count;
+    $sql = "SELECT * FROM sanpham ORDER BY luot_ban DESC LIMIT $count OFFSET $S ";
+    $result =  _query($sql);
+    $rowCount = mysqli_num_rows(_query("SELECT * FROM sanpham ORDER BY luot_ban DESC"));
+    return [$result, $rowCount];
 }
 function lay1Sp($id)
 {
@@ -68,37 +106,63 @@ function laysptheoloai($id_loai, $n)
     return _query($sql);
 }
 
+function tha()
+{
+    $user = $_COOKIE['user'];
+    $sql = "DELETE FROM cart WHERE id_user = (SELECT id FROM user WHERE ten = '$user');";
+    return _query($sql);
+}
+function thanhtoan($diachi, $ngaythang, $SDT, $tongtien, $conn, $id_sp)
+{
+    $user = $_COOKIE['user'];
+    $sql = "INSERT INTO dondathang(diachi, id_kh, Ngaydathang, SDT, tinhtrang, Tongtien,id_sp) 
+            VALUES('$diachi', (SELECT id FROM user WHERE ten = '$user'), '$ngaythang', $SDT, 'chờ duyệt', $tongtien,$id_sp)";
+    $result = _query($sql);
+    if (!$result) {
+        echo "Lỗi SQL: " . mysqli_error($conn);
+
+        return _query($sql);
+    }
+}
+
 function laysptronggiohang()
 {
     $user = $_COOKIE['user'];
-    $sql = "SELECT soluong,sanpham.anh,sanpham.id,sanpham.gia,size.ten_size,sanpham.ten_sp  FROM cart,sanpham,size,user WHERE sanpham.id=size.id_sp AND cart.id_sp=sanpham.id and ten='$user' AND user.id = cart.id_user LIMIT 4";
+    $sql = "SELECT soluong,sanpham.anh,sanpham.id,sanpham.gia,size.ten_size,sanpham.ten_sp  FROM cart,sanpham,size,user WHERE sanpham.id=size.id_sp AND cart.id_sp=sanpham.id and ten='$user' AND user.id = cart.id_user";
     return _query($sql);
 }
-function themvaogiohang($id, $count,$conn)
+function capnhatsanpham($anh,$id,$gia,$trangthai,$mota,$id_loai,$tensanpham)
 {
+    $sql = "UPDATE sanpham SET anh = $anh,gia = $gia, id_loai = $id_loai,mota = '$mota',ten_sp = '$tensanpham',trangthai = '$trangthai' WHERE id=$id;";
+    return _query($sql);
+}
+function themvaogiohang($id, $count)
+{
+    global $conn;
     $user = $_COOKIE['user'];
     $get_id = "SELECT id FROM user WHERE user.ten = ?";
-    $haha = _query_prepared($get_id, [$user],$conn);
+    $haha = _query_prepared($get_id, [$user], $conn);
     $iduser = mysqli_fetch_assoc($haha)['id'];
 
     $sql = "SELECT * FROM cart WHERE id_user = ?";
-    $user_form_cart = _query_prepared($sql, [$iduser],$conn);
+    $user_form_cart = _query_prepared($sql, [$iduser], $conn);
 
     foreach ($user_form_cart as $row) {
         if ($row["id_user"] == $iduser && $row["id_sp"] == $id) {
             $current_count = $row["soluong"] + $count;
             $sql_update = "UPDATE cart SET soluong = ? WHERE id_user = ? AND id_sp = ?";
-            return _query_prepared($sql_update, [$current_count, $iduser, $id],$conn);
+            return _query_prepared($sql_update, [$current_count, $iduser, $id], $conn);
         }
     }
 
     $sql_insert = "INSERT INTO cart(id_sp, soluong, id_Size, id_user) VALUES (?, ?, '1', ?)";
-    return _query_prepared($sql_insert, [$id, $count, $iduser],$conn);
+    return _query_prepared($sql_insert, [$id, $count, $iduser], $conn);
 }
 
-function _query_prepared($sql, $params,$conn) {
+function _query_prepared($sql, $params, $conn)
+{
     $stmt = mysqli_prepare($conn, $sql);
-    
+
     if ($stmt === false) {
         die(mysqli_error($conn));
     }
@@ -108,7 +172,7 @@ function _query_prepared($sql, $params,$conn) {
     }
 
     mysqli_stmt_execute($stmt);
-    
+
     $result = mysqli_stmt_get_result($stmt);
     mysqli_stmt_close($stmt);
 
@@ -172,7 +236,16 @@ function register($conn)
         } else {
             echo "Đã xảy ra lỗi trong quá trình đăng ký. Vui lòng thử lại.";
         }
-
     }
 }
-?>
+
+
+
+function updateSp($tensp, $gia, $loai,$mota,$anh,$idsp){
+    $sql = "UPDATE sanpham SET ten='$tensp', moTa='$mota', gia='$gia', loai='$loai', hinh='$anh' WHERE id='$idsp'";
+    return _query($sql);
+}
+function xoaSp($idsp){
+    $sql = "DELETE FROM sanpham WHERE id='$idsp'";
+    return _query($sql);
+}
