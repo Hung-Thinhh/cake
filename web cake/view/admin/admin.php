@@ -38,13 +38,14 @@ require_once "../../../web cake/function.php";
                 <a href="?logout=true">Thoát</a>
             </div>
         </div>
-        <?php include('capnhatsp.php') ;?>
         <div class="container">
             <?php
             if (isset($_GET['blocks'])) {
                 if ($_GET['blocks'] == 'themsanpham') {
                     require 'themsp.php';
                 } elseif ($_GET['blocks'] == 'capnhatsanpham') {
+                    require 'capnhatsp.php';
+                }elseif ($_GET['blocks'] == 'suasanpham') {
                     require 'editsp.php';
                 } elseif ($_GET['blocks'] == 'duyetdonhang') {
                     require 'xemsp.php';

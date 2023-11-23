@@ -89,7 +89,13 @@ function laySpnoibat($page, $count)
 function lay1Sp($id)
 {
     $sql = "SELECT anh,gia,sanpham.id,mota,ten_sp,ten_size FROM sanpham JOIN size ON sanpham.id = size.id_sp WHERE sanpham.id = $id;";
-    return _query($sql);
+    $query = _query($sql);
+    if ($query){
+    return mysqli_fetch_assoc($query);
+    }
+    else{
+        return false;
+    }
 }
 
 
@@ -103,6 +109,11 @@ function layhetnguoidung($n)
 function laysptheoloai($id_loai, $n)
 {
     $sql = "SELECT sanpham.id,ten_sp,anh,gia,id_loai FROM sanpham,loai WHERE id_loai=$id_loai AND id_loai=loai.id LIMIT $n;";
+    return _query($sql);
+}
+function loai()
+{
+    $sql = "SELECT * FROM loai";
     return _query($sql);
 }
 
