@@ -30,18 +30,7 @@
     width: 90%;
     position: relative;
 }
-.info_top_image_full i{
-    position: absolute;
-    bottom: 5%;
-    right: 5%;
-    transition: all 0.2s linear;
-    cursor: pointer;
-    font-size: 25px;
-    color: #4d4c4c;
-}
-.info_top_image_full i:hover{
-    scale: 1.5;
-}
+
 
 img {
     width: 100%;
@@ -57,7 +46,8 @@ img {
 .price_sanpham{
     color: #ff4747;
     font-weight: 600;
-    font-size: 18px;
+    font-size: 25px;
+    margin: 10px 0;
 }
 hr{
     border: 0;
@@ -84,6 +74,10 @@ hr{
     border: 0;
     width: 50px;
     text-align: center;
+    margin: 0;
+}
+.painted_sanpham{
+    margin-top: 20px;
 }
 .painted_sanpham_head{
     font-size: 20px;

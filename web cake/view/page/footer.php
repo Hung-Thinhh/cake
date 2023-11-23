@@ -7,7 +7,7 @@
                 <h4>Giới Thiệu</h4>
             </div>
             <div>
-                <p>Tiệm bánh Cake&Cream là một tiệm bánh nhỏ nằm ở trung tâm thành phố Cần Thơ. Tiệm được thành lập bởi những người đam mê làm bánh, với sự kỹ lưỡng trong cách làm bánh và sự tận tâm với nghệ thuật ẩm thuật. Tiệm bánh Cake&Cream cam kết mang đến cho khách hàng những món bánh ngọt tuyệt vời với hương vị tuyệt hảo và trải nghiệm mua sắm thú vị.</p>
+                <p>Tiệm bánh Cake&Cream là một tiệm bánh nhỏ nằm ở trung tâm thành phố Cần Thơ. Tiệm được thành lập bởi những người đam mê làm bánh, với sự kỹ lưỡng trong cách làm bánh và sự tận tâm với nghệ thuật ẩm thực. Tiệm bánh Cake&Cream cam kết mang đến cho khách hàng những món bánh ngọt tuyệt vời với hương vị tuyệt hảo và trải nghiệm mua sắm thú vị.</p>
             </div>
         </div>
         <div class="lk footer-item">

@@ -14,12 +14,12 @@
     display: flex;
 }
 .menusp-left{
-    width: 30%;
+    width: 25%;
     padding: 70px;
     box-sizing: border-box;
 }
 .menusp-right{
-    width: 70%;
+    width: 75%;
 }
 .menusp-right-head{
     display: flex;
@@ -35,6 +35,7 @@
 }
 .newsanpham_item{
     width: 20%;
+    
 }
 .newsanpham_wrap{
     justify-content: flex-start;

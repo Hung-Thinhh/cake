@@ -30,7 +30,7 @@
     left: 5%;
 }
 .logo img{
-    width: 50px!important;
+    width: 170px!important;
 }
 .timkim{
     padding: 10px;
@@ -68,17 +68,21 @@ p{
 }
 .cake{
     position: relative;
+    text-align: center;
+    display: flex;
+    align-items: center;
 }
 .cake:hover .cake_more{
     display: block;
     position: absolute;
-    top: 42px;
+    top: 37px;
     left: 0;
     background-color: #fff;
     box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
 }
 .cake_more{
     display: none ;
+    margin-top: 10px;
 }
 .menu_item{
     padding: 10px;

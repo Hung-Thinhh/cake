@@ -5,7 +5,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
   if ($action === 'login') {
     // Xử lý đăng nhập
-    login($conn);
+    if (login($conn)) {
+      // header('location:./index.php');
+    }
   } elseif ($action === 'register') {
     // Xử lý đăng ký
     register($conn);
@@ -23,21 +25,30 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <div class="tim">
       <div class="logo">
         <a href="./">
-          <img src="src/img/logo.jpg" alt="">
+          <img src="src/img/logo.png" alt="">
         </a>
       </div>
       <form action="index.php">
-        <div  class="kiem">
+        <div class="kiem">
           <input type="hidden" name="blocks" value="search">
-        <input class="timkim timkim-input" type="text" name="search" placeholder="Tìm kiếm sản phẩm..." />
-        <button class="timkim timkim-btn">
-          <i class="fa-solid fa-magnifying-glass"></i>
-        </button>
+          <input class="timkim timkim-input" type="text" name="search" placeholder="Tìm kiếm sản phẩm..." />
+          <button class="timkim timkim-btn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
         </div>
       </form>
       <?php
       if (check_login()) {
-        echo $_COOKIE['user'];
+        $result = check_login();
+
+        if (mysqli_fetch_assoc($result)['quyen'] == 1) {
+          echo $_COOKIE['user'];
+          echo '<div class="logout">
+            <a href="index.php?dangxuat=1" class="logout_big">Đăng Xuất</a>
+            </div>';
+        } else {
+          header('location:./admin.php');
+        }
       } else {
         echo '
             <div class="dk">
@@ -50,16 +61,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
               <h3>Đăng nhập tài khoản</h3>
               <p>Nhập email và mật khẩu của bạn:</p>
               <form action="index.php" method="post">
-                <input type="text" name="username" placeholder="Tên đăng nhập">
-                <input name="password" type="text" placeholder="Mật khẩu" require />
+                <input type="text" name="username" placeholder=" Tên Đăng Nhập">
+                <input name="password" type="password" placeholder="Mật Khẩu" require />
                 <input type="hidden" name="action" value="login">
-                <input class="login_btn" type="submit" name="register" value="Đăng nhập">
+                <input class="login_btn" type="submit" name="register" value="Đăng Nhập">
           
               </form>
-              <div class="foot_login">
-                <p>Khách hàng mới? <a href="">Tạo tài khoản</a></p>
-                <p>Quên mật khẩu? <a href="">Khôi phục mật khẩu</a></p>
-              </div>
             </div>
           </div>
           <div class="signup">
@@ -67,18 +74,14 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
               <h3>Đăng ký tài khoản</h3>
               <p>Nhập email và mật khẩu của bạn:</p>
               <form action="index.php" method="post">
-                <input name="username" type="text" placeholder="tên tài khoản">
+                <input name="username" type="text" placeholder="Tên Tài Khoản">
                 <input name="email" type="email" placeholder="Email" require />
-                <input name="password" type="text" placeholder="Mật khẩu" require />
+                <input name="password" type="password" placeholder="Mật khẩu" require />
                 <input type="hidden" name="action" value="register">
 
                 <input class="signup_btn" type="submit" value="Đăng Ký" />
 
               </form>
-              <div class="foot_login">
-                <p>Khách hàng mới? <a href="">Tạo tài khoản</a></p>
-                <p>Quên mật khẩu? <a href="">Khôi phục mật khẩu</a></p>
-              </div>
             </div>
           </div>
         </div>
@@ -88,27 +91,27 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       <div class="cart">
         <a href="index.php?blocks=giohang" class="show_cart"><i class="fa-solid fa-cart-plus"></i> Giỏ hàng</a>
       </div>
+
     </div>
     <div class="menu">
       <div class="menu_item">
-        <a href="###"> Trang chủ</a>
+        <a href="index.php"> Trang chủ</a>
       </div>
       <div class="menu_item cake">
         <p>Cake&Cream <i class="fa-solid fa-chevron-down"></i></p>
         <div class="cake_more">
           <div class="cake-bd bb">
-            <a href="###">Bánh sinh nhật <i class="fa-solid fa-chevron-right"></i></a>
-            <div class="cake-more-more">
-              <div class="bb">
-                <a href="###">Có sẳn tại cửa hàng</a>
-              </div>
-              <div class="bb">
-                <a href="###">Đặt trước 24h-36h</a>
-              </div>
-            </div>
+            <a href="index.php?blocks=menusp&fill=banhsinhnhat">Bánh sinh nhật</a>
+
           </div>
           <div class="bb">
-            <a href="###">Phụ kiện sinh nhật</a>
+            <a href="index.php?blocks=menusp&fill=phukien">Phụ kiện sinh nhật</a>
+          </div>
+          <div class="bb">
+            <a href="index.php?blocks=menusp&fill=sanphamnoibat">Sản phẩm nổi bật</a>
+          </div>
+          <div class="bb">
+            <a href="index.php?blocks=menusp&fill=tatcasanpham">Tất cả sản phẩm</a>
           </div>
         </div>
       </div>

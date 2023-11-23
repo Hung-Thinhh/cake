@@ -10,15 +10,15 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $mota = $_POST["mota"];
     $anh = $_FILES["customFile"]['name'];
     // Lưu tệp hình ảnh vào thư mục
-    $target_dir = "C:/xampp/htdocs/TH4/uploads/";
+    $target_dir = "C:/xampp/htdocs/cake-1/web cake/src/img/";
     $target_file = $target_dir . basename($anh);
     move_uploaded_file($_FILES["customFile"]["tmp_name"], $target_file);
 
-
+    
     if (updateSp($tensp, $gia, $loai, $mota, $anh,$_GET['idsp'] )) {
         echo "Sửa sản phẩm mới thành công!";
     } else {
-        echo "Không thể sửa sản phẩm mới!";
+        echo " không thể Sửa sản phẩm mới !";
     }
 }
 ?>
@@ -43,7 +43,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <div>
                 <p>Hình ảnh sản phẩm:</p>
                 <div class="custom-file mb-3">
-                    <img src="../uploads/<?php echo $sanpham['hinh'];?>" alt="">
+                    <img src="c<?php echo $sanpham['anh'];?>" alt="">
                     <input required type="file" class="custom-file-input" id="customFile" name="customFile">
                     <label class="custom-file-label" for="customFile">Chọn ảnh đại diện...</label>
                 </div>
@@ -58,11 +58,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     <select name="loai" id="loai">
                         <?php
                         $ok = loai();
-                        while ($row = mysqli_fetch_assoc($ok)) {
-                            if ($row['id'] == $sanpham['loai']) {
-                                echo "<option value='" . $row['id'] . "' selected>" . $row['ten'] . "</option>";
+                        while ($row = $ok->fetch_assoc()) {
+                            echo $row['id'];
+                            if ($row['id'] == $sanpham['id_loai']) {
+                                echo "<option value='" . $row['id'] . "' selected>" . $row['ten_loai'] . "</option>";
                             } else {
-                                echo "<option value='" . $row['id'] . "'>" . $row['ten'] . "</option>";
+                                echo "<option value='" . $row['id'] . "'>" . $row['ten_loai'] . "</option>";
                             }
                         }
                         ?>

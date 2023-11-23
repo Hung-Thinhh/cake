@@ -20,7 +20,7 @@
                     </div>
                     <div class="content">
                         <a href="?blocks=sanpham&id_sp=<?php echo $productId?>"><?php echo $productName?></a>
-                        <p><?php echo $productGia?>đ</p>
+                        <p><?php echo number_format($productGia) . ' VND'?></p>
                     </div>
                     <input type="hidden" value="<?php echo $productId?>">
                 </div>
@@ -54,7 +54,7 @@
                     </div>
                     <div class="content">
                         <a href="?blocks=sanpham&id_sp=<?php echo $productId?>"><?php echo $productName?></a>
-                        <p><?php echo $productGia?>đ</p>
+                        <p><?php echo number_format($productGia) . ' VND'?></p>
                     </div>
                     <input type="hidden" value="<?php echo $productId?>">
                 </div>

@@ -1,19 +1,21 @@
 <div class="main2">
     <table>
         <thead>
-            <th>STT</th>
+            <th>ID</th>
             <th>Tên sản phẩm</th>
             <th>Thao tác</th>
         </thead>
         <tbody>
-            <?php $result = layHetSp(2, 20) ?>
+
+            <?php
+            $page = isset($_GET['page']) ? $_GET['page'] : 1;
+            $result = layHetSp($page, 20); ?>
 
             <?php foreach ($result[0] as $sp) {
                 $productId = $sp['id'];
                 $productName = $sp['ten_sp'];
-                $productGia = $sp['gia'];
-                $producTen = $sp['anh'];
-                ?>
+               
+            ?>
                 <tr>
                     <td>
                         <?php echo $productId; ?>
@@ -22,9 +24,9 @@
                         <?php echo $productName; ?>
                     </td>
                     <td>
-                        <button><a href="?blocks=xemsanpham&amp;idsp=<?php echo $productId; ?>">Xem</a></button>
-                        <button><a href="?blocks=suasanpham&amp;idsp=<?php echo $productId; ?>">Sửa</a></button>
-                        <button><a href="?blocks=xoasanpham&amp;idsp=<?php echo $productId; ?>">Xoá</a></button>
+                        <button><a href="?blocks=xemsanpham&idsp=<?php echo $productId; ?>">Xem</a></button>
+                        <button><a href="?blocks=suasanpham&idsp=<?php echo $productId; ?>">Sửa</a></button>
+                        <button><a href="?blocks=xoasanpham&idsp=<?php echo $productId; ?>">Xoá</a></button>
                     </td>
                 </tr>
 

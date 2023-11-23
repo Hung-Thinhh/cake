@@ -18,6 +18,10 @@
     width:30% ;
     box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
     padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
 }
 .hinh_container{
     width: 350px;
@@ -27,6 +31,8 @@
 }
 .hinh_container img{
     width:100% ;
+    height: 100%;
+    object-fit: contain;
 }
 .hinh_container img:hover{
     animation: menu 0.5s ease-in-out;
@@ -40,6 +46,10 @@
 }
 .content{
     margin-top: 20px;
+
+}
+.content p{
+    margin: 10px 0;
 
 }
 .newsanpham_head{
@@ -63,6 +73,11 @@
 }
 .newsanpham_btn{
     margin: 20px;
+}
+.newsanpham_btn a:hover{
+    color:#fff;
+    opacity: 0.6;
+    transition: all 0.2s ease;
 }
 .newsanpham_btn a{
     padding: 10px 30px;

@@ -1,6 +1,5 @@
 <?php
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
-
   $id = $_POST['id'];
   $count = $_POST['count'];
   echo $id, $count;
@@ -15,8 +14,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <?php
 if (isset($_GET['id_sp'])) {
   $id = $_GET['id_sp'];
-  $sps = lay1Sp($_GET['id_sp']);
-  $sp = mysqli_fetch_assoc($sps);
+  $sp = lay1Sp($_GET['id_sp']);
+
 } else {
   header("Location:index.php");
 }
@@ -29,7 +28,7 @@ $productName = $sp['ten_sp'];
 $productGia = $sp['gia'];
 $producTen = $sp['anh'];
 $mota = $sp['mota'];
-$size = $sp['ten_size'];
+
 ?>
 <link rel="stylesheet" href="./src/css/sanpham.css">
 <div class="sanpham_info">
@@ -45,7 +44,6 @@ $size = $sp['ten_size'];
       <div class="info_top_image_full">
         <img src="./src/img/<?php echo $producTen ?>" alt="" />
 
-        <i class="fa-solid fa-expand"></i>
       </div>
     </div>
     <div class="info_top_right">
@@ -53,9 +51,6 @@ $size = $sp['ten_size'];
       <hr />
       <p class="price_sanpham"><?php echo $productGia ?>đ</p>
       <hr />
-      <div class="sizecake">
-        <div><?php echo $size ?></div>
-      </div>
       <form id="myForm">
         <div class="count_sanpham">
           <button type="button" class="_plus"><i class="fa-solid fa-minus"></i></button>
@@ -64,7 +59,14 @@ $size = $sp['ten_size'];
         </div>
         <input type="hidden" id="id" name="id" value="<?php echo $productId ?>">
         <div class="add_cart">
-          <input type="submit" class="add_cart_title" value="Thêm vào giỏ">
+          <?php
+            if (check_login()) {?>
+            <input class='them'  type="submit" class="add_cart_title" value="Thêm vào giỏ">
+          <?php
+          } else{?>
+            <input class='themloii' type="button" class="add_cart_title" value="Thêm vào giỏ">
+          <?php
+          }?>
         </div>
       </form>
       <div class="painted_sanpham">
@@ -94,7 +96,7 @@ $size = $sp['ten_size'];
               <img src="./src/img/<?php echo $row['anh'] ?>" alt="" />
             </div>
             <div class="namecake">
-              <a href="sanpham.php?id_sp=<?php echo $row['id'] ?>"><?php echo $row['ten_sp'] ?></a>
+              <a href="index.php?blocks=sanpham&id_sp=<?php echo $row['id'] ?>"><?php echo $row['ten_sp'] ?></a>
               <p><?php echo $row['gia'] ?></p>
             </div>
           </div>
@@ -148,4 +150,9 @@ $size = $sp['ten_size'];
       });
     });
   });
+  const themloi = document.querySelector('.themloii');
+
+  themloi.addEventListener('click', () => {
+    alert('đăng nhập đi bạn ei');
+  })
 </script>
