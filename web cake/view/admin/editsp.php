@@ -24,7 +24,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 ?>
 <div class="main2">
     <div class="header">
-        <h1>Thêm nhóm</h1>
+        <h1>Sửa sản phẩm</h1>
         <i class="fa-solid fa-xmark"></i>
     </div>
     <form method="POST" action="<?php echo $_SERVER["PHP_SELF"] . "?blocks=suasanpham&idsp=".$_GET['idsp']; ?>" enctype="multipart/form-data">
@@ -42,10 +42,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             </div>
             <div>
                 <p>Hình ảnh sản phẩm:</p>
-                <div class="custom-file mb-3">
-                    <img src="c<?php echo $sanpham['anh'];?>" alt="">
-                    <input required type="file" class="custom-file-input" id="customFile" name="customFile">
-                    <label class="custom-file-label" for="customFile">Chọn ảnh đại diện...</label>
+                <div class="file_anh">
+                    <img src="./src/img/<?php echo $sanpham['anh'];?>" alt="">
+                    <input required type="file" class="file-input" id="customFile" name="customFile">
                 </div>
             </div>
             <div class="hoten">

@@ -1,0 +1,1 @@
+<h1 style="margin-top: 250px; height: 40vh; text-align: center;"> KHÔNG CÓ THÔNG TIN </h1>

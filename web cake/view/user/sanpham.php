@@ -3,7 +3,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
   $id = $_POST['id'];
   $count = $_POST['count'];
   echo $id, $count;
-  $result = themvaogiohang( $id, $count);
+  $result = themvaogiohang($id, $count);
   if ($result && mysqli_affected_rows($conn) > 0) {
     echo 'hahaha';
   } else {
@@ -15,7 +15,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 if (isset($_GET['id_sp'])) {
   $id = $_GET['id_sp'];
   $sp = lay1Sp($_GET['id_sp']);
-
 } else {
   header("Location:index.php");
 }
@@ -49,7 +48,7 @@ $mota = $sp['mota'];
     <div class="info_top_right">
       <h2 class="name_sanpham"><?php echo $productName ?></h2>
       <hr />
-      <p class="price_sanpham"><?php echo $productGia ?>đ</p>
+      <p class="price_sanpham"><?php echo number_format($productGia) . ' VND' ?></p>
       <hr />
       <form id="myForm">
         <div class="count_sanpham">
@@ -60,13 +59,21 @@ $mota = $sp['mota'];
         <input type="hidden" id="id" name="id" value="<?php echo $productId ?>">
         <div class="add_cart">
           <?php
-            if (check_login()) {?>
-            <input class='them'  type="submit" class="add_cart_title" value="Thêm vào giỏ">
+          if (check_login()) { ?>
+            <input class='them' type="submit" class="add_cart_title" value="Thêm vào giỏ">
           <?php
-          } else{?>
+          } else { ?>
+
             <input class='themloii' type="button" class="add_cart_title" value="Thêm vào giỏ">
+            <script>
+              const themloi = document.querySelector('.themloii');
+
+              themloi.addEventListener('click', () => {
+                alert('Hãy đăng nhập để tiếp tục mua sắm !!!');
+              })
+            </script>
           <?php
-          }?>
+          } ?>
         </div>
       </form>
       <div class="painted_sanpham">
@@ -114,45 +121,28 @@ $mota = $sp['mota'];
 
 <script src="./src/js/sanpham.js"></script>
 
-<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <script>
-  $(document).ready(function() {
-    $('#myForm').submit(function(event) {
+  document.addEventListener('DOMContentLoaded', function() {
+    const myForm = document.getElementById('myForm');
+    myForm.addEventListener('submit', function(event) {
       event.preventDefault(); // Ngăn chặn hành vi mặc định của form
 
-      var formData = $(this).serialize(); // Lấy dữ liệu từ form
-      console.log(formData);
-      $.ajax({
-        type: 'POST',
-        url: 'index.php?blocks=sanpham', // Đường dẫn đến tệp PHP xử lý yêu cầu
-        data: formData,
-        success: function(response, textStatus, jqXHR) {
-          console.log(response); // In nội dung phản hồi từ server
-          console.log(jqXHR.status); // In mã trạng thái
+      const formData = new FormData(myForm); // Lấy dữ liệu từ form
 
-          if (jqXHR.status === 200) {
-
+      fetch('index.php?blocks=sanpham', {
+          method: 'POST',
+          body: formData
+        })
+        .then(function(response) {
+          if (response.ok) {
             alert('Thêm vào giỏ hàng thành công');
-
           } else {
-            alert('Thêm vào giỏ hàng thất bại');
-            // Xử lý khi có lỗi server (mã trạng thái không phải 200)
+            throw new Error('Thêm vào giỏ hàng thất bại');
           }
-        },
-        error: function(jqXHR, textStatus, errorThrown) {
-          // Xử lý lỗi (nếu có)
-          console.log(jqXHR.status); // In mã trạng thái lỗi
-          console.log(textStatus); // In thông báo lỗi
-          console.log(errorThrown); // In thông báo lỗi chi tiết
-
-          $('#result').html('Có lỗi xảy ra trong quá trình gửi yêu cầu.');
-        }
-      });
+        })
+        .catch(function(error) {
+          alert('Có lỗi xảy ra trong quá trình gửi yêu cầu.');
+        });
     });
   });
-  const themloi = document.querySelector('.themloii');
-
-  themloi.addEventListener('click', () => {
-    alert('đăng nhập đi bạn ei');
-  })
 </script>

@@ -30,7 +30,7 @@
                         <?php echo $tinhtrang; ?>
                     </td>
                     <td>
-                        <button><a href="?blocks=duyetdonhang&amp;id_hd=<?php echo $productId;?>&tinhtrang=duyet">duyệt hoá đơn</a></button>
+                        <button><a href="?blocks=duyetdonhang&id_hd=<?php echo $productId;?>&tinhtrang=duyet">duyệt hoá đơn</a></button>
                     </td>
                 </tr>
 

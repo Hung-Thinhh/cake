@@ -44,6 +44,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         if (mysqli_fetch_assoc($result)['quyen'] == 1) {
           echo $_COOKIE['user'];
           echo '<div class="logout">
+          <a href="index.php?blocks=donhang" class="logout_big">Đơn hàng</a>
             <a href="index.php?dangxuat=1" class="logout_big">Đăng Xuất</a>
             </div>';
         } else {
@@ -116,13 +117,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         </div>
       </div>
       <div class="menu_item">
-        <a href="###">Tin tức & Khuyến mãi</a>
+        <a href="index.php?blocks=thongtin">Tin tức & Khuyến mãi</a>
       </div>
       <div class="menu_item">
-        <a href="###">Liên hệ</a>
+        <a href="index.php?blocks=thongtin">Liên hệ</a>
       </div>
       <div class="menu_item">
-        <a href="###">Tuyển dụng</a>
+        <a href="index.php?blocks=thongtin">Tuyển dụng</a>
       </div>
     </div>
   </div>

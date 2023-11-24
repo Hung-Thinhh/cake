@@ -67,10 +67,7 @@ if ($result) {
                     if (isset($_GET['tinhtrang'])) {
                         if ($_GET['tinhtrang'] == 'duyet') {
                             duyetdonhang($_GET['id_hd']);
-                        } elseif ($_GET['tinhtrang'] == 'xoa') {
-                            xoaHd($_GET['id_hd']);
-                            xoacthd($_GET['id_hd']);
-                        }
+                        } 
                     }
                 } elseif ($_GET['blocks'] == 'xemsanpham') {
                     $detail_news = lay1sp($_GET['idsp']);

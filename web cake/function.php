@@ -24,7 +24,7 @@ function check_login()
         $sql="SELECT quyen FROM user WHERE ten='$ten'";//
         return _query($sql);
     } else {
-        https://prod.liveshare.vsengsaas.visualstudio.com/join?C45D2BC4116F91ACC3CF97A10E0E9EC83433
+        return false; //s
     }
 }
 
@@ -42,13 +42,16 @@ function panigation($countPage, $S)
     }
     $totalPages = ceil($S / $countPage);
     echo "<div class='pagination'>";
+    if ($totalPages<2 ){
+        return;
+    }else{
     for ($i = 1; $i <= $totalPages; $i++) {
         if (isset($_GET['page']) ? $i == $_GET['page'] : $i == 1) {
             echo "<a class='hien' href='?$link&page=$i'>$i</a> ";
         } else {
             echo "<a href='?$link&page=$i'>$i</a> ";
         }
-    }
+    }}
     echo "</div>";
 }
 
@@ -314,12 +317,20 @@ function xoaSp($idsp){
 }
 
 function duyetdonhang($id_hd){
-    $sql = "UPDATE dondathang SET tinhtrang = 'CHÁY HÀNG' WHERE id = $id_hd; ";
+    $sql = "UPDATE dondathang SET tinhtrang = 'Duyệt Thành Công' WHERE id = $id_hd; ";
     return _query($sql);
 }
 function laydonhang(){
     $sql = "SELECT sanpham.ten_sp,dondathang.id,tinhtrang,dondathang.id_kh,sanpham.anh,Ngaydathang,SUM(cthd.soluong) AS tong_so_san_pham,SUM(gia * soluong) AS tong_tien FROM dondathang JOIN cthd ON dondathang.id = cthd.id_hd JOIN sanpham ON cthd.id_sp = sanpham.id GROUP BY dondathang.id;";
     return _query($sql);
+}
+function laydonhanguser(){
+    $ten=$_COOKIE['user'];
+    $sql="SELECT id FROM user WHERE ten='$ten'";//
+    $id= mysqli_fetch_assoc(_query($sql))['id'];
+
+    $sql2 = "SELECT sanpham.ten_sp,dondathang.id,tinhtrang,dondathang.id_kh,sanpham.anh,Ngaydathang,SUM(cthd.soluong) AS tong_so_san_pham,SUM(gia * soluong) AS tong_tien FROM dondathang JOIN cthd ON dondathang.id = cthd.id_hd JOIN sanpham ON cthd.id_sp = sanpham.id where id_kh = '$id' GROUP BY dondathang.id;";
+    return _query($sql2);
 }
 
 function xoaHd($id_hd){

@@ -67,7 +67,14 @@ hr{
     padding: 15px 0;
     text-transform: uppercase;
     margin: 20px auto;
+    outline: 0;
+    border: 0;
 
+
+}
+.abate:hover{
+    opacity: 0.7;
+    cursor: pointer;
 }
 .back a{ 
     font-size: 20px;

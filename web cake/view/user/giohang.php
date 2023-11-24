@@ -38,9 +38,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             </div>
             <div class="name_price_cake">
               <div class="name_price_cake_child1">
-                <p class="cake_cart_name">
+                <a href="index.php?blocks=sanpham&id_sp=<?php echo $row['id']?>" class="cake_cart_name">
                   <?php echo $row['ten_sp'] ?>
-                </p>
+                </a>
                 <p class="cake_cart_price">
                   <?php echo number_format($row['gia']) . ' VND' ?>
                 </p>
@@ -202,31 +202,29 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       event.preventDefault(); // Ngăn chặn hành vi mặc định của form
 
       var formData = new FormData(this); // Lấy dữ liệu từ form
-      var xhr = new XMLHttpRequest();
-      xhr.open('POST', 'index.php?blocks=giohang', true);
 
-      xhr.onload = function() {
-        if (xhr.status === 200) {
-          console.log(xhr.responseText); // In nội dung phản hồi từ server
-          console.log(xhr.status); // In mã trạng thái
+fetch('index.php?blocks=giohang', {
+  method: 'POST',
+  body: formData
+})
+  .then(function(response) {
+    if (response.ok) {
+      return response.text();
+    } else {
+      throw new Error('Không xoá được');
+    }
+  })
+  .then(function(data) {
+    console.log(data); // In nội dung phản hồi từ server
 
-          alert('Xoá giỏ hàng thành công');
-          document.querySelector('.cart_two').removeChild(del.parentElement.parentElement.parentElement.parentElement);
-        } else {
-          alert('Không xoá được');
-          // Xử lý khi có lỗi server (mã trạng thái không phải 200)
-        }
-      };
+    alert('Xoá giỏ hàng thành công');
+    document.querySelector('.cart_two').removeChild(del.parentElement.parentElement.parentElement.parentElement);
+  })
+  .catch(function(error) {
+    console.log(error); // In thông báo lỗi
 
-      xhr.onerror = function() {
-        // Xử lý lỗi (nếu có)
-        console.log(xhr.status); // In mã trạng thái lỗi
-        console.log(xhr.statusText); // In thông báo lỗi
-
-        document.getElementById('result').innerHTML = 'Có lỗi xảy ra trong quá trình gửi yêu cầu.';
-      };
-
-      xhr.send(formData);
+    document.getElementById('result').innerHTML = 'Có lỗi xảy ra trong quá trình gửi yêu cầu.';
+  });
     });
   }
 </script>

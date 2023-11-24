@@ -15,10 +15,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const login_btn = document.querySelector(".dangnhap");
   const login_form = document.querySelector(".login");
   const signup_form = document.querySelector(".signup");
-  const cart_container = document.querySelector(".cart_container");
-  const show_cart_btn = document.querySelector(".show_cart");
   const header_element = document.querySelector(".banhkem");
-  const slider = document.getElementById("sider_container");
     if (signup_btn) {
         signup_btn.addEventListener("click", (event) => {
             event.preventDefault();
