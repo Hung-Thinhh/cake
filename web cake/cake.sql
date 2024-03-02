@@ -2,10 +2,10 @@
 -- version 5.2.1
 -- https://www.phpmyadmin.net/
 --
--- Máy chủ: 127.0.0.1
--- Thời gian đã tạo: Th10 22, 2023 lúc 03:40 PM
--- Phiên bản máy phục vụ: 10.4.28-MariaDB
--- Phiên bản PHP: 8.0.28
+-- Host: 127.0.0.1
+-- Generation Time: Mar 02, 2024 at 03:28 PM
+-- Server version: 10.4.28-MariaDB
+-- PHP Version: 8.2.4
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -18,13 +18,13 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Cơ sở dữ liệu: `cake`
+-- Database: `cake`
 --
 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `cart`
+-- Table structure for table `cart`
 --
 
 CREATE TABLE `cart` (
@@ -36,18 +36,17 @@ CREATE TABLE `cart` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_vietnamese_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `cart`
+-- Dumping data for table `cart`
 --
 
 INSERT INTO `cart` (`id`, `id_sp`, `soluong`, `id_Size`, `id_user`) VALUES
-(14, 12, 4, 1, 7),
-(15, 20, 13, 1, 6),
-(16, 31, 3, 1, 6);
+(28, 34, 1, 1, 8),
+(29, 31, 10, 1, 8);
 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `cthd`
+-- Table structure for table `cthd`
 --
 
 CREATE TABLE `cthd` (
@@ -59,7 +58,7 @@ CREATE TABLE `cthd` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `dondathang`
+-- Table structure for table `dondathang`
 --
 
 CREATE TABLE `dondathang` (
@@ -74,7 +73,7 @@ CREATE TABLE `dondathang` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_vietnamese_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `dondathang`
+-- Dumping data for table `dondathang`
 --
 
 INSERT INTO `dondathang` (`id`, `id_kh`, `Tongtien`, `Ngaydathang`, `diachi`, `SDT`, `tinhtrang`, `id_sp`) VALUES
@@ -84,7 +83,7 @@ INSERT INTO `dondathang` (`id`, `id_kh`, `Tongtien`, `Ngaydathang`, `diachi`, `S
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `loai`
+-- Table structure for table `loai`
 --
 
 CREATE TABLE `loai` (
@@ -93,7 +92,7 @@ CREATE TABLE `loai` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_vietnamese_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `loai`
+-- Dumping data for table `loai`
 --
 
 INSERT INTO `loai` (`id`, `ten_loai`) VALUES
@@ -103,7 +102,7 @@ INSERT INTO `loai` (`id`, `ten_loai`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `sanpham`
+-- Table structure for table `sanpham`
 --
 
 CREATE TABLE `sanpham` (
@@ -118,7 +117,7 @@ CREATE TABLE `sanpham` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_vietnamese_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `sanpham`
+-- Dumping data for table `sanpham`
 --
 
 INSERT INTO `sanpham` (`id`, `ten_sp`, `gia`, `anh`, `mota`, `trangthai`, `id_loai`, `luot_ban`) VALUES
@@ -154,7 +153,7 @@ INSERT INTO `sanpham` (`id`, `ten_sp`, `gia`, `anh`, `mota`, `trangthai`, `id_lo
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `size`
+-- Table structure for table `size`
 --
 
 CREATE TABLE `size` (
@@ -164,7 +163,7 @@ CREATE TABLE `size` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_vietnamese_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `size`
+-- Dumping data for table `size`
 --
 
 INSERT INTO `size` (`id`, `id_sp`, `ten_size`) VALUES
@@ -203,34 +202,36 @@ INSERT INTO `size` (`id`, `id_sp`, `ten_size`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `user`
+-- Table structure for table `user`
 --
 
 CREATE TABLE `user` (
   `id` int(11) NOT NULL,
   `ten` varchar(255) NOT NULL,
   `pass` varchar(255) NOT NULL,
-  `email` varchar(255) NOT NULL
+  `email` varchar(255) NOT NULL,
+  `quyen` int(11) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_vietnamese_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `user`
+-- Dumping data for table `user`
 --
 
-INSERT INTO `user` (`id`, `ten`, `pass`, `email`) VALUES
-(1, 'long', '111', 'long'),
-(3, 'dog', '$2y$10$qp6SGjXF91d6mll8/1iqueNW3GTy0lxikcopUil8l5gek8P9FmnpO', 'long@gmail.com'),
-(4, 'h', '$2y$10$GyucNAC1tN8NeldkRaL7NuuJ3Xq/9rKTaZ9O1bEXoyGDG0CUbX0hm', 'h@gmail.com'),
-(5, 'cho', '$2y$10$PcI7qs3i9nGrV3X2enNzMepeA0yeQfcGu83AR9Blbs0ACqbL5PVT2', 'cho@gmail.com'),
-(6, 'nht', '$2y$10$w4JKr4QoEayhToQS4wN.bu4VDBKWQIkQFl2DutG2FZcSN/4ZRYBLi', 'hungthinhh2003@gmail.com'),
-(7, 'longdaide', '$2y$10$rx//D/MsVd8cuVUax53H4e1.zn2hwdpTx9eGYHruafPMVfU0E2T.a', 'long@gmail.com');
+INSERT INTO `user` (`id`, `ten`, `pass`, `email`, `quyen`) VALUES
+(1, 'long', '111', 'long', 0),
+(3, 'dog', '$2y$10$qp6SGjXF91d6mll8/1iqueNW3GTy0lxikcopUil8l5gek8P9FmnpO', 'long@gmail.com', 0),
+(4, 'h', '$2y$10$GyucNAC1tN8NeldkRaL7NuuJ3Xq/9rKTaZ9O1bEXoyGDG0CUbX0hm', 'h@gmail.com', 0),
+(5, 'cho', '$2y$10$PcI7qs3i9nGrV3X2enNzMepeA0yeQfcGu83AR9Blbs0ACqbL5PVT2', 'cho@gmail.com', 0),
+(6, 'nht', '$2y$10$w4JKr4QoEayhToQS4wN.bu4VDBKWQIkQFl2DutG2FZcSN/4ZRYBLi', 'hungthinhh2003@gmail.com', 0),
+(7, 'longdaide', '$2y$10$rx//D/MsVd8cuVUax53H4e1.zn2hwdpTx9eGYHruafPMVfU0E2T.a', 'long@gmail.com', 0),
+(8, 'mxuyen', '$2y$10$j6Hz1Ns8Nsp5XkFh2.hauOiexLaMnXoPxaJEaqnlCXlFjhfuQKOdu', 'ahdldlkasj@gmail.com', 0);
 
 --
--- Chỉ mục cho các bảng đã đổ
+-- Indexes for dumped tables
 --
 
 --
--- Chỉ mục cho bảng `cart`
+-- Indexes for table `cart`
 --
 ALTER TABLE `cart`
   ADD PRIMARY KEY (`id`),
@@ -239,13 +240,13 @@ ALTER TABLE `cart`
   ADD KEY `id_sp` (`id_sp`);
 
 --
--- Chỉ mục cho bảng `cthd`
+-- Indexes for table `cthd`
 --
 ALTER TABLE `cthd`
   ADD KEY `id_hd` (`id_hd`);
 
 --
--- Chỉ mục cho bảng `dondathang`
+-- Indexes for table `dondathang`
 --
 ALTER TABLE `dondathang`
   ADD PRIMARY KEY (`id`),
@@ -253,103 +254,103 @@ ALTER TABLE `dondathang`
   ADD KEY `id_sp` (`id_sp`);
 
 --
--- Chỉ mục cho bảng `loai`
+-- Indexes for table `loai`
 --
 ALTER TABLE `loai`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `sanpham`
+-- Indexes for table `sanpham`
 --
 ALTER TABLE `sanpham`
   ADD PRIMARY KEY (`id`),
   ADD KEY `fk_ten_khoa_ngoai` (`id_loai`);
 
 --
--- Chỉ mục cho bảng `size`
+-- Indexes for table `size`
 --
 ALTER TABLE `size`
   ADD PRIMARY KEY (`id`),
   ADD KEY `id_sp` (`id_sp`);
 
 --
--- Chỉ mục cho bảng `user`
+-- Indexes for table `user`
 --
 ALTER TABLE `user`
   ADD PRIMARY KEY (`id`);
 
 --
--- AUTO_INCREMENT cho các bảng đã đổ
+-- AUTO_INCREMENT for dumped tables
 --
 
 --
--- AUTO_INCREMENT cho bảng `cart`
+-- AUTO_INCREMENT for table `cart`
 --
 ALTER TABLE `cart`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=17;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=30;
 
 --
--- AUTO_INCREMENT cho bảng `dondathang`
+-- AUTO_INCREMENT for table `dondathang`
 --
 ALTER TABLE `dondathang`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=44;
 
 --
--- AUTO_INCREMENT cho bảng `loai`
+-- AUTO_INCREMENT for table `loai`
 --
 ALTER TABLE `loai`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT cho bảng `sanpham`
+-- AUTO_INCREMENT for table `sanpham`
 --
 ALTER TABLE `sanpham`
   MODIFY `id` int(12) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=36;
 
 --
--- AUTO_INCREMENT cho bảng `size`
+-- AUTO_INCREMENT for table `size`
 --
 ALTER TABLE `size`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=34;
 
 --
--- AUTO_INCREMENT cho bảng `user`
+-- AUTO_INCREMENT for table `user`
 --
 ALTER TABLE `user`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
 
 --
--- Các ràng buộc cho các bảng đã đổ
+-- Constraints for dumped tables
 --
 
 --
--- Các ràng buộc cho bảng `cart`
+-- Constraints for table `cart`
 --
 ALTER TABLE `cart`
   ADD CONSTRAINT `cart_ibfk_1` FOREIGN KEY (`id_Size`) REFERENCES `size` (`id`),
   ADD CONSTRAINT `cart_ibfk_2` FOREIGN KEY (`id_sp`) REFERENCES `sanpham` (`id`);
 
 --
--- Các ràng buộc cho bảng `cthd`
+-- Constraints for table `cthd`
 --
 ALTER TABLE `cthd`
   ADD CONSTRAINT `cthd_ibfk_1` FOREIGN KEY (`id_hd`) REFERENCES `dondathang` (`id`);
 
 --
--- Các ràng buộc cho bảng `dondathang`
+-- Constraints for table `dondathang`
 --
 ALTER TABLE `dondathang`
   ADD CONSTRAINT `dondathang_ibfk_1` FOREIGN KEY (`id_kh`) REFERENCES `user` (`id`),
   ADD CONSTRAINT `dondathang_ibfk_2` FOREIGN KEY (`id_sp`) REFERENCES `sanpham` (`id`);
 
 --
--- Các ràng buộc cho bảng `sanpham`
+-- Constraints for table `sanpham`
 --
 ALTER TABLE `sanpham`
   ADD CONSTRAINT `fk_ten_khoa_ngoai` FOREIGN KEY (`id_loai`) REFERENCES `loai` (`id`);
 
 --
--- Các ràng buộc cho bảng `size`
+-- Constraints for table `size`
 --
 ALTER TABLE `size`
   ADD CONSTRAINT `size_ibfk_1` FOREIGN KEY (`id_sp`) REFERENCES `sanpham` (`id`);

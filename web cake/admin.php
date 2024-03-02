@@ -40,7 +40,7 @@ if ($result) {
         </div>
         <div class="menu">
             <div class="menu_left">
-                <div class="menu_item"><a href="/cake-1/web%20cake">Trang chủ</a></div>
+                <div class="menu_item"><a href="/cake/web%20cake">Trang chủ</a></div>
                 <div class="menu_item"><a href="?blocks=themsanpham">Thêm sản phẩm</a></div>
                 <div class="menu_item"><a href="?blocks=capnhatsanpham">Cập nhật sản phẩm</a></div>
                 <div class="menu_item"><a href="?blocks=duyetdonhang">Duyệt đơn hàng</a></div>

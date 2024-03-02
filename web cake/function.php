@@ -205,8 +205,9 @@ function themvaogiohang($id, $count)
         }
     }
 
-    $sql_insert = "INSERT INTO cart(id_sp, soluong, id_user) VALUES (?, ?, ?)";
-    return _query_prepared($sql_insert, [$id, $count, $iduser], $conn);
+    $sql_insert = "INSERT INTO cart(id_sp, soluong, id_user, id_Size) VALUES (?, ?, ?,'1')";
+
+    echo _query_prepared($sql_insert, [$id, $count, $iduser], $conn);
 }
 
 function _query_prepared($sql, $params, $conn)

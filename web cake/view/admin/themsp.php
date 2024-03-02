@@ -7,7 +7,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $anh = isset($_FILES["anh"]['name']) ? $_FILES["anh"]['name'] : "";
 
     // Lưu tệp hình ảnh vào thư mục
-    $target_dir = "C:/xampp/htdocs/cake-1/web cake/src/img/";
+    $target_dir = "C:/xampp/htdocs/cake/web cake/src/img/";
     $target_file = $target_dir . basename($anh);
 
     // Kiểm tra nếu có lỗi trong quá trình upload

@@ -10,7 +10,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $mota = $_POST["mota"];
     $anh = $_FILES["customFile"]['name'];
     // Lưu tệp hình ảnh vào thư mục
-    $target_dir = "C:/xampp/htdocs/cake-1/web cake/src/img/";
+    $target_dir = "C:/xampp/htdocs/cake/web cake/src/img/";
     $target_file = $target_dir . basename($anh);
     move_uploaded_file($_FILES["customFile"]["tmp_name"], $target_file);
 

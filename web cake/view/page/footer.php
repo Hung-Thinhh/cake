@@ -1,5 +1,5 @@
 
-    <link rel="stylesheet" href="http://localhost/cake-1/web%20cake/src/css/footer.css">
+    <link rel="stylesheet" href="http://localhost/cake/web%20cake/src/css/footer.css">
 
     <div class="footer">
         <div class="gt footer-item">
