@@ -28,6 +28,35 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
           <img src="src/img/logo.png" alt="">
         </a>
       </div>
+      <div class="menu">
+        <div class="menu_item cake">
+          <p>Cake&Cream <i class="fa-solid fa-chevron-down"></i></p>
+          <div class="cake_more">
+            <div class="cake-bd bb">
+              <a href="index.php?blocks=menusp&fill=banhsinhnhat">Bánh sinh nhật</a>
+
+            </div>
+            <div class="bb">
+              <a href="index.php?blocks=menusp&fill=phukien">Phụ kiện sinh nhật</a>
+            </div>
+            <div class="bb">
+              <a href="index.php?blocks=menusp&fill=sanphamnoibat">Sản phẩm nổi bật</a>
+            </div>
+            <div class="bb">
+              <a href="index.php?blocks=menusp&fill=tatcasanpham">Tất cả sản phẩm</a>
+            </div>
+          </div>
+        </div>
+        <div class="menu_item">
+          <a href="index.php?blocks=thongtin">Tin tức & Khuyến mãi</a>
+        </div>
+        <div class="menu_item">
+          <a href="index.php?blocks=thongtin">Liên hệ</a>
+        </div>
+        <div class="menu_item">
+          <a href="index.php?blocks=thongtin">Tuyển dụng</a>
+        </div>
+      </div>
       <form action="index.php">
         <div class="kiem">
           <input type="hidden" name="blocks" value="search">
@@ -55,7 +84,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <div class="dk">
           <p>
             <i class="fa-solid fa-user"></i>
-            <a href="" class="dangnhap"> Đăng nhập</a>/<a href="" class="dangky">Đăng ký</a>
           </p>
           <div class="login">
             <div class="signup_wrap">
@@ -90,42 +118,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       }
       ?>
       <div class="cart">
-        <a href="index.php?blocks=giohang" class="show_cart"><i class="fa-solid fa-cart-plus"></i> Giỏ hàng</a>
+        <a href="index.php?blocks=giohang" class="show_cart"><i class="fa-solid fa-cart-plus"></i></a>
       </div>
 
     </div>
-    <div class="menu">
-      <div class="menu_item">
-        <a href="index.php"> Trang chủ</a>
-      </div>
-      <div class="menu_item cake">
-        <p>Cake&Cream <i class="fa-solid fa-chevron-down"></i></p>
-        <div class="cake_more">
-          <div class="cake-bd bb">
-            <a href="index.php?blocks=menusp&fill=banhsinhnhat">Bánh sinh nhật</a>
 
-          </div>
-          <div class="bb">
-            <a href="index.php?blocks=menusp&fill=phukien">Phụ kiện sinh nhật</a>
-          </div>
-          <div class="bb">
-            <a href="index.php?blocks=menusp&fill=sanphamnoibat">Sản phẩm nổi bật</a>
-          </div>
-          <div class="bb">
-            <a href="index.php?blocks=menusp&fill=tatcasanpham">Tất cả sản phẩm</a>
-          </div>
-        </div>
-      </div>
-      <div class="menu_item">
-        <a href="index.php?blocks=thongtin">Tin tức & Khuyến mãi</a>
-      </div>
-      <div class="menu_item">
-        <a href="index.php?blocks=thongtin">Liên hệ</a>
-      </div>
-      <div class="menu_item">
-        <a href="index.php?blocks=thongtin">Tuyển dụng</a>
-      </div>
-    </div>
   </div>
 </div>
 
