@@ -4,8 +4,8 @@
 }
 
 .cc{
-    background-color: #653332;
-    color: white ;
+    background-color: #f5c4c3;
+    color: black ;
     text-align: center;
     padding: 0.4rem;
     border-top-left-radius: 12px;
@@ -48,8 +48,8 @@
 }
 .timkim-btn{
     border: none;
-    background-color: #653332;
-    color: white ;
+    background-color: #f5c4c3;
+    color: black ;
     width: 3rem;
     border-top-right-radius:5px ;
     border-bottom-right-radius: 5px;

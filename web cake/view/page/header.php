@@ -18,9 +18,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <link rel="stylesheet" href="http://localhost/cake/web%20cake/src/css/header.css">
 <script src="https://kit.fontawesome.com/2f8f4ab12a.js" crossorigin="anonymous"></script>
 <div class="banhkem fix">
-  <div class="cc">
+  <!-- <div class="cc">
     <p>CAKE&CREAM - Hotline: 0332949096</p>
-  </div>
+  </div> -->
   <div>
     <div class="tim">
       <div class="logo">
