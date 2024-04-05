@@ -57,6 +57,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
           <a href="index.php?blocks=thongtin">Tuyển dụng</a>
         </div>
       </div>
+      <div class="search">
       <form action="index.php">
         <div class="kiem">
           <input type="hidden" name="blocks" value="search">
@@ -66,6 +67,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
           </button>
         </div>
       </form>
+      </div>
       <?php
       if (check_login()) {
         $result = check_login();
