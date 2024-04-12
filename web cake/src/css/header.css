@@ -22,7 +22,7 @@
     gap: 20px;
     align-items: center;
     font-size: 20px;
-    background-color: #f37f9e;
+    background-color: #fddee6;
     height: 100px;
 }
 .logo{
@@ -103,7 +103,7 @@ p{
     padding: 10px;
 }
 .menu_item a, .menu_item p{
-    color: rgb(255, 255, 255);
+    color: #ef3570;
     font-size: 16px;
     cursor: pointer;
     transition: all 0.3s ease-in;
@@ -139,7 +139,7 @@ i{
     font-size: 15px;
 }
 .bb:hover > a:first-child,.menu_item:hover > a:first-child,.menu_item:hover > p:first-child{
-    color: #ef3570;
+    color: #100408;
 }
 .bk{
     position: relative;
@@ -234,7 +234,7 @@ body{
 .show_cart {
     padding: 5px;
     border-radius: 50%;
-    background: hsl(0deg 0% 100% / 14%);
+    background: hsl(0, 0%, 100%);
     cursor: pointer;
     height: 32px;
     width: 32px;
@@ -244,7 +244,7 @@ body{
     justify-content: center;
 }
 .show_cart i{
-    color: #fff;
+    color: #ff4282;
 }
 .cart:hover  .cart_container{
     display: block;
@@ -255,7 +255,7 @@ body{
 .dk p {
     padding: 5px;
     border-radius: 50%;
-    background: hsl(0deg 0% 100% / 14%);
+    background: hsl(0, 0%, 100%);
     cursor: pointer;
     height: 32px;
     width: 32px;
@@ -265,7 +265,7 @@ body{
     justify-content: center;
 }
 .dk p i{
-    color: #fff;
+    color: #ff4282;
 }
 
 

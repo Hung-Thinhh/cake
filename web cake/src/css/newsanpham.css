@@ -9,23 +9,26 @@
 .newsanpham_wrap{
     display: flex;
     flex-wrap: wrap;
-    gap: 20px;
+   
     justify-content: center;
     padding: 0 20px;
 
 }
 .newsanpham_item{
-    width:30% ;
+    width:25% ;
+}
+.newsanpham_item_wrap{
+    margin: 28px;
     box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
-    padding: 10px;
+    
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    
+
 }
 .hinh_container{
-    width: 350px;
-    height: 350px;
+    width: 200px;
+    height: 200px;
     text-align: center;
     margin: 0 auto;
 }
@@ -61,7 +64,7 @@
 
 }
 .newsanpham_head:hover,.content a:hover{
-    color: #66b7e6;
+    color: #ee6cab;
 }
 @keyframes menu{
     from{

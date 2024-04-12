@@ -15,7 +15,8 @@
             ?>
 
                 <div class="newsanpham_item" id="<?php echo $productId?>">
-                    <div class="hinh_container">
+                   <div class="newsanpham_item_wrap">
+                   <div class="hinh_container">
                         <img src="./src/img/<?php echo $producTen?>" alt="">
                     </div>
                     <div class="content">
@@ -23,6 +24,7 @@
                         <p><?php echo number_format($productGia) . ' VND'?></p>
                     </div>
                     <input type="hidden" value="<?php echo $productId?>">
+                   </div>
                 </div>
 
                 <?php
