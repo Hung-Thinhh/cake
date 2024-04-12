@@ -5,10 +5,10 @@
 <h1>Đơn hàng của bạn</h1>
     <table>
         <thead>
-            <th>mã đơn</th>
-            <th>ngày đặt</th>
-            <th>tổng tiền</th>
-            <th>tình trạng</th>
+            <th>Mã đơn</th>
+            <th>Ngày đặt</th>
+            <th>Tổng tiền</th>
+            <th>Tình trạng</th>
           
         </thead>
         <tbody>

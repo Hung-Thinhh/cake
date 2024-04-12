@@ -26,7 +26,7 @@
         </div>
         <div class="ct footer-item">
             <div class="head-footer">
-                <h4>CÔNG TY CỔ PHẦN DỊCH VỤ THƯƠNG MẠI SẢN XUẤT TTLX</h4>
+                <h4>CÔNG TY CỔ PHẦN DỊCH VỤ THƯƠNG MẠI SẢN XUẤT TXC</h4>
             </div>
             <div>
                 <p><i class="fa-solid fa-location-dot"></i> Số 312C, đường Nguyễn Văn Linh, phường An Khánh, quận Ninh Kiều, Cần Thơ</p>

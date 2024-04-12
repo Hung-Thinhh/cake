@@ -40,28 +40,28 @@
 .content a{
     text-transform: capitalize;
     text-decoration: none ;
-    color: #3494e0;
+   
  font-family: sans-serif;
  font-size: 20px;
 }
 .content{
     margin-top: 20px;
-
+    text-align: center;
 }
 .content p{
     margin: 10px 0;
+   
 
 }
 .newsanpham_head{
     text-align: center;
-    color: #3494e0;
     font-size: 50px;
     font-family: sans-serif;
     margin-bottom: 40px;
 
 }
 .newsanpham_head:hover,.content a:hover{
-    color: #66a55f;
+    color: #66b7e6;
 }
 @keyframes menu{
     from{
@@ -81,8 +81,8 @@
 }
 .newsanpham_btn a{
     padding: 10px 30px;
-    background-color: #653332;
-    color: #fff;
+    background-color: #acacac;
+    color: #000000;
     margin: 0 auto;
     display: block;
     width: 100px;
