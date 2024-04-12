@@ -20,16 +20,24 @@
 .tim{
     display: flex;
     gap: 20px;
-    justify-content: center;
     align-items: center;
     font-size: 20px;
+    background-color: #f37f9e;
+    height: 100px;
 }
 .logo{
-    /* position: absolute; */
-    left: 5%;
+    text-align: center;
+    flex: 0 0 auto;
+    width: 16.66666667%;
 }
-.logo img{
-    width: 170px!important;
+.logo a{
+    display: block;
+    width: 100%;
+
+}
+
+img{
+    width: 60%;
 }
 .kiem {
     border-radius: 20px;
@@ -40,25 +48,21 @@
     padding: 10px;
     margin: 0;
     gap: 0;
+    width: 250px;
     
 }
-.timkim-input{
-    /* width: 30rem; */
-    /* border-top-left-radius:5px ;
-    border-bottom-left-radius: 5px; */
 
-}
 .kiem{
     display: flex;
-    
+    justify-content: space-between;
+
 }
 .timkim-btn{
     border: none;
-    background-color: #f5c4c3;
+    background-color: #ff80ab;
     color: black ;
     width: 3rem;
-    /* border-top-right-radius:5px ;
-    border-bottom-right-radius: 5px; */
+   cursor: pointer;
 }
 .dk a{
 color: rgb(40, 39, 39);
@@ -66,6 +70,8 @@ color: rgb(40, 39, 39);
 .menu{
     display: flex;
     justify-content: center;
+    flex: 0 0 auto;
+    width: 33.33333333%;
 }
 p{
     margin: 0;
@@ -79,21 +85,28 @@ p{
 .cake:hover .cake_more{
     display: block;
     position: absolute;
-    top: 37px;
+    top: 45px;
     left: 0;
     background-color: #fff;
     box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 5px 15px;
+    padding-left: 5px;
+    border-radius: 10px;
 }
 .cake_more{
     display: none ;
-    margin-top: 10px;
+    transition: all 0.5s ease-in-out;
+    
+    /* margin-top: 10px; */
 }
 .menu_item{
     padding: 10px;
 }
 .menu_item a, .menu_item p{
-    color: black;
-    font-size: 18px;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease-in;
 }
 a{
     text-decoration: none ;
@@ -111,12 +124,13 @@ a{
     box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
     
 }
-.menu_item:hover{
-    border-bottom: 1px solid;
-}
+
 .bb{
-    border-bottom: 1px solid #ccc;
     padding: 5px 10px;
+    text-align: justify;
+}
+.bb a{
+    color: #000;
 }
 .cake_more,.cake-more-more{
     width: max-content;
@@ -125,7 +139,7 @@ i{
     font-size: 15px;
 }
 .bb:hover > a:first-child,.menu_item:hover > a:first-child,.menu_item:hover > p:first-child{
-    color: #77af71;
+    color: #ef3570;
 }
 .bk{
     position: relative;
@@ -176,10 +190,13 @@ h3{
     margin-bottom: 20px;
     font-size: 16px;
 }
-form{
+.search{
+    flex: 0 0 auto;
+    width: 33.33333333%;
     display: flex;
-    flex-direction: column;
+    justify-content: center;
 }
+
 input{
     padding: 10px;
     margin-bottom: 10px;
@@ -217,11 +234,17 @@ body{
 .show_cart {
     padding: 5px;
     border-radius: 50%;
-    background: rgb(209, 213, 212);
+    background: hsl(0deg 0% 100% / 14%);
+    cursor: pointer;
     height: 32px;
     width: 32px;
-    display: block;
+    display: flex;
     text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.show_cart i{
+    color: #fff;
 }
 .cart:hover  .cart_container{
     display: block;
@@ -232,11 +255,17 @@ body{
 .dk p {
     padding: 5px;
     border-radius: 50%;
-    background: rgb(209, 213, 212);
+    background: hsl(0deg 0% 100% / 14%);
+    cursor: pointer;
     height: 32px;
     width: 32px;
-    display: block;
+    display: flex;
     text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.dk p i{
+    color: #fff;
 }
 
 
