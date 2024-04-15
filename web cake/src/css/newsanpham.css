@@ -63,9 +63,9 @@
     margin-bottom: 40px;
 
 }
-.newsanpham_head:hover,.content a:hover{
+/* .newsanpham_head:hover,.content a:hover{
     color: #ee6cab;
-}
+} */
 @keyframes menu{
     from{
         opacity: 0.4;
