@@ -21,6 +21,7 @@
 a{
     text-decoration: none ;
     color: #000000;
+    transition: all 0.3s ease-in-out;
     line-height: 1.5;
 }
 .gt{
@@ -30,5 +31,5 @@ a{
     width: 20%;
 }
 a:hover{
-    color: #66a55f;
+    color: #ff4282;
 }
