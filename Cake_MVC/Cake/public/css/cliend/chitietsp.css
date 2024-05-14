@@ -1,0 +1,247 @@
+.sanpham_info_top {
+    display: flex;
+    padding: 0 50px;
+
+}
+.sanpham_info{
+    margin-top: 150px;
+}
+.name_sanpham{
+    margin: 20px 0;
+}
+.info_top_image {
+    width: 50%;
+    display: flex;
+    gap: 20px;
+    position: sticky;
+    top: 70px;
+}
+
+.info_top_image_list {
+    width: 18%;
+
+}
+
+.info_top_image_list img {
+    border: 1px solid #000;
+}
+
+.info_top_image_full {
+    width: 90%;
+    position: relative;
+}
+
+
+img {
+    width: 100%;
+}
+
+.info_top_right {
+    width: 50%;
+}
+
+.info_top_right{
+    padding-left: 20px;
+}
+.price_sanpham{
+    
+    font-weight: 600;
+    font-size: 25px;
+    margin: 10px 0;
+}
+hr{
+    border: 0;
+    border-top: 0.5px solid #ccc;
+}
+.count_sanpham{
+    display: flex;
+    border: 1px solid #ccc;
+    width: fit-content;
+    margin-top: 20px;
+    width: 30%;
+}
+._plus,.plus{
+    width: 50%;
+}
+.count_sanpham button{
+    outline: 0;
+    border: 0;
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.count_sanpham button:hover{
+    background-color: #d2d1d1;
+}
+.count_sanpham input{
+    outline: 0;
+    border: 0;
+    width: 50px;
+    text-align: center;
+    margin: 0;
+}
+.painted_sanpham{
+    margin-top: 20px;
+}
+.painted_sanpham_head{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.painted_sanpham_content{
+    font-size: 20px;
+    text-align: justify;
+}
+
+
+
+
+
+/* nút --------------------------------------------------------- */
+
+.add_cart_title {
+    cursor: pointer;
+    position: relative;
+    padding: 10px 20px;
+    background: #f5cbe0;
+    color: #000;
+    font-size: 28px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    transition: all 1s;
+}
+.add_cart_title:after, .add_cart_title:before {
+    content: " ";
+    width: 10px;
+    height: 10px;
+    position: absolute;
+    border: 0px solid #fff;
+    transition: all 1s;
+}
+.add_cart_title:after {
+    top: -1px;
+    left: -1px;
+    border-top: 5px solid #c80466;
+    border-left: 5px solid #c80466;
+}
+.add_cart_title:before {
+    bottom: -1px;
+    right: -1px;
+    border-bottom: 5px solid #c80466;
+    border-right: 5px solid #c80466;
+}
+.add_cart_title:hover {
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+    background-color: rgba(243, 190, 218,0.5);
+    color: #4d4c4c;
+}
+.add_cart_title:hover:before, .add_cart_title:hover:after {
+    width: 100%;
+    height: 100%;
+}
+.add_cart {
+    margin-top: 20px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    background-color: #fff;
+}
+.add_cart input{
+    background-color: #fff;
+    padding: 11px 140px;
+    font-size: 20px;
+    
+}
+.add_cart  :hover{
+    background-color: #ff4282;
+    color: #fff; 
+}
+.splienquan_wrap{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-around;
+    padding: 0 20px;
+margin-top: 40px;
+}
+.splienquan_item{
+    width:17% ;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    padding: 10px;
+}
+.pic_container img{
+    width:80% ;
+    display: block;
+    margin: 0 auto;
+}
+.pic_container img:hover{
+    animation: menu 0.5s ease-in-out;
+}
+.namecake a{
+    text-transform: capitalize;
+    text-decoration: none ;
+    color: #3494e0;
+ font-family: sans-serif;
+ font-size: 20px;
+}
+.namecake{
+    margin-top: 20px;
+
+}
+.splienquan_head{
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Quicksand', sans-serif!important;
+
+}
+.splienquan_container{
+    
+    margin-top: 100px;
+}
+.splienquan_head:hover,.namecake a:hover{
+    color: #66a55f;
+}
+.pic_container img:hover{
+    animation: menu 0.5s ease-in-out;
+}
+@keyframes menu{
+    from{
+        opacity: 0.4;
+    }
+    to{
+        opacity: 1;
+    }
+}
+.sizecake{
+    display: flex;
+}
+.star i{
+    color: #ffb21d;
+    }
+.rating{
+    gap: 20px;
+}
+.stt{
+    padding: 4px 12px;
+    color: #ff4282;
+    background-color: #ffeff3;
+    line-height: 1;
+
+}
+.group-btn{
+    gap: 20px;
+
+}
+.mua{
+    background-color: #fddee6;
+    padding: 13px ;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 20px;
+} 
+.mua:hover{
+    background-color: #ff4282;
+    color: #fff;
+}

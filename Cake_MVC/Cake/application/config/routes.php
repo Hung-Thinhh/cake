@@ -61,3 +61,5 @@ $route['logout']['GET'] = 'dashboardAdmin/logout';
 $route['product']['GET'] = 'product/index';
 $route['product/edit/(:any)']['GET'] = 'product/edit/$1';
 $route['product/update/(:any)']['POST'] = 'product/update/$1';
+// chi tiết sp
+$route['chitietsp/(:any)']['GET'] = 'chitietsp/index/$1';
