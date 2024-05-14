@@ -2,6 +2,9 @@
     padding: 0;
     margin: 0;
 }
+p{
+    margin-bottom: 0!important;
+}
 
 .cc{
     background-color: #f5c4c3;
@@ -63,6 +66,12 @@ img{
     color: black ;
     width: 3rem;
    cursor: pointer;
+}
+.dk{
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+
 }
 .dk a{
 color: rgb(40, 39, 39);
@@ -220,6 +229,9 @@ body{
     text-align: center;
     align-items: center;
     justify-content: center;
+    margin: 0;
+    margin-right: 5px;
+    cursor: pointer;
 }
 .dk p i{
     color: #ff4282;

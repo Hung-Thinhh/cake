@@ -65,7 +65,7 @@
                             <img src="../../../../../web cake/src/img/<?php echo $producTen ?>" alt="">
                         </div>
                         <div class="content">
-                            <a href="?blocks=sanpham&id_sp=<?php echo $productId ?>"><?php echo $productName ?></a>
+                            <a href="./chitietsp/<?php echo $productId ?>"><?php echo $productName ?></a>
                             <div class="star">
                                 <i class="fa-solid fa-star"></i>
                                 <i class="fa-solid fa-star"></i>
