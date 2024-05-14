@@ -6,7 +6,7 @@
     <title>Document</title>
 </head>
 <body>
-    <div class="slider" style="margin-top: 195px;">
+    <div class="slider" style="margin-top: 100px;">
         <img src="../web cake//src/img/title.png" alt="" style="width: 100%;">
     </div>
 </body>
