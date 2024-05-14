@@ -132,7 +132,8 @@ $mota = $product->mota;
     role="tabpanel"
     aria-labelledby="ex3-tab-1"
   >
-    Tab 1 content
+ <p> Mô tả</p>
+ <?php echo $mota ?>
   </div>
   <div
     class="tab-pane fade"
@@ -140,7 +141,20 @@ $mota = $product->mota;
     role="tabpanel"
     aria-labelledby="ex3-tab-2"
   >
-    Tab 2 content
+  <table class="table table-bordered">
+  
+  <tbody>
+    <tr>
+      <th scope="row">Weight</th>
+      <td>Mark</td>
+    </tr>
+    <tr>
+      <th scope="row">Dimensions</th>
+      <td>Jacob</td>
+    </tr>
+    
+  </tbody>
+</table>
   </div>
   <div
     class="tab-pane fade"
