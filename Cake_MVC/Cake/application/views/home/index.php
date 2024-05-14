@@ -17,7 +17,7 @@
                 <div class="newsanpham_item" id="<?php echo $productId ?>">
                     <div class="newsanpham_item_wrap">
                         <div class="hinh_container">
-                            <img src="./src/img/<?php echo $producTen ?>" alt="">
+                            <img src="../../../../../web cake/src/img/<?php echo $producTen ?>" alt="">
                         </div>
                         <div class="content">
                             <a href="?blocks=sanpham&id_sp=<?php echo $productId ?>"><?php echo $productName ?></a>
