@@ -22,9 +22,119 @@
     height: 50px;
     position: absolute;
     right: 14px;
-    top: 42%;
+    /* top: 42%; */
     width: 1px;
 }
 .pb-55 {
     padding-bottom: 55px;
+}
+
+/* product side bar */
+.tp-product-side-banner {
+    border-radius: 16px;
+    margin-right: 56px;
+    padding: 55px 10px ;
+}
+section img, svg {
+    vertical-align: middle !important;
+    width: auto !important;
+}
+.tp-product-side-banner-title {
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.13;
+    margin-bottom: 30px;
+    color: #000;
+}
+.tp-btn-green {
+    background-color: #678e61;
+    border-radius: 24px;
+    color: #fff;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 9px 48px;
+}
+.tp-btn-green-sm {
+    padding: 4px 24px;
+}
+
+
+.tp-btn-green:hover {
+    background-color: #42603d;
+    color: #fff;
+}
+.tp-product-side-banner-thumb img {
+    transform: translateY(25px);
+}
+.tp-product-sm-section-title {
+    display: inline-block;
+    font-size: 26px;
+    font-weight: 500;
+    margin-bottom: 32px;
+    position: relative;
+    z-index: 1;
+}
+.tp-product-sm-item-5:not(:last-child) {
+    margin-bottom: 12px;
+}
+
+.tp-product-sm-item-5 {
+    border: 1px solid rgba(1, 15, 28, .1);
+    border-radius: 16px;
+    padding: 11px;
+    transition: all 0.2s ease-in-out;
+
+}
+.tp-product-sm-thumb-5 {
+    border-radius: 8px;
+    flex: 0 0 auto;
+    margin-right: 24px;
+    overflow: hidden;
+}
+.tp-product-sm-thumb-5 img {
+    border-radius: 8px;
+    height: 140px;
+    -o-object-fit: cover;
+    object-fit: cover;
+    width: 140px;
+    transition: all 0.2s ease-in-out;
+}
+.tp-product-sm-tag-5 {
+    line-height: 1;
+    margin-bottom: 2px;
+}
+.tp-product-sm-tag-5 span {
+    color: #55585b;
+    font-size: 14px;
+}
+.tp-product-sm-title-5 {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 14px;
+}
+.tp-product-sm-rating-5 {
+    align-items: center;
+    display: flex;
+    line-height: 1;
+    margin-bottom: 5px;
+}
+.tp-product-sm-rating-5 span:not(:last-child) {
+    margin-right: 2px;
+}
+.tp-product-sm-rating-5 span {
+    color: #ffb21d;
+    font-size: 12px;
+}
+.tp-product-sm-item-5:hover {
+    border-color: #678e61;
+}
+.tp-product-sm-item-5:hover .tp-product-sm-thumb-5 img {
+    transform: scale(1.1);
+}
+.tp-product-sm-section-title svg {
+    bottom: -8px;
+    left: 26px;
+    position: absolute;
+    z-index: -1;
 }
