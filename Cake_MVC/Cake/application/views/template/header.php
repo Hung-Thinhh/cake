@@ -20,9 +20,7 @@
 
 <body>
   <div class="banhkem fix">
-    <!-- <div class="cc">
-    <p>CAKE&CREAM - Hotline: 0332949096</p>
-  </div> -->
+  
     <div>
       <div class="tim">
         <div class="logo">
@@ -77,22 +75,30 @@
           // if (mysqli_fetch_assoc($result)['quyen'] == 1) {
           if (true) {
         ?>
-
+            
+              
             <div class="dk">
               <div class="group_auth">
                 <p>
                   <i class="fa-solid fa-user"></i>
                 </p>
-
-                <div class="right_auth">
-                  <span class="">Hello</span>
-                  <span class="dangnhap"><?php $this->session->userdata('user')['username'] ?></span>
-                </div>
+                <div class="dropdown group_auth">
+                <a class="nav-link dropdown-toggle hidden-arrow  d-flex align-items-center" id="dropdownMenuButton" data-mdb-dropdown-init data-mdb-ripple-init aria-expanded="false">
+                 
+                  <span><?php echo $this->session->userdata('user')['username']; ?></span>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownMenuLink">
+                  <li><a class="dropdown-item" href="#">My profile</a></li>
+                  <li><a class="dropdown-item" href="#">Settings</a></li>
+                  <li><a class="dropdown-item" href="<?php echo base_url('logout') ?>">Logout</a></li>
+                </ul>
               </div>
-              <div class="logout">
-                <a href="index.php?blocks=donhang" class="logout_big">Đơn hàng</a>
-                <a href="index.php?dangxuat=1" class="logout_big">Đăng Xuất</a>
+            
+               
               </div>
+              <div class="cart">
+            <a href="index.php?blocks=giohang" class="show_cart"><i class="fa-solid fa-cart-plus"></i></a>
+          </div>
             <?php
           } else {
             header('location:./admin.php');
@@ -110,17 +116,16 @@
                   <a href="/login" class="dangnhap">Đăng nhập</a>
                 </div>
               </div>
-            
+
             </div>
           <?php
         }
           ?>
-          <div class="cart">
-            <a href="index.php?blocks=giohang" class="show_cart"><i class="fa-solid fa-cart-plus"></i></a>
-          </div>
+          
             </div>
 
       </div>
+    </div>
     </div>
 </body>
 

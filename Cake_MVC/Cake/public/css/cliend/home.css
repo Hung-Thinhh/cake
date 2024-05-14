@@ -1,0 +1,30 @@
+.tp-feature-inner-5 {
+    border: 2px solid #eaebed;
+    border-radius: 16px;
+    padding: 24px 43px;
+}
+.tp-feature-border-5 .row [class*=col-] .tp-feature-item-5 {
+    position: relative;
+}
+.tp-feature-icon-5 span {
+    color: #678e61;
+    font-size: 22px;
+    margin-right: 10px;
+}
+.tp-feature-title-5 {
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 0;
+}
+.tp-feature-border-5 .row [class*=col-] .tp-feature-item-5:after {
+    background-color: #eaebed;
+    content: "";
+    height: 50px;
+    position: absolute;
+    right: 14px;
+    top: 42%;
+    width: 1px;
+}
+.pb-55 {
+    padding-bottom: 55px;
+}
