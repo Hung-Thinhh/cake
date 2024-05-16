@@ -20,4 +20,19 @@ class ProductModel extends CI_Model
         $query = $this->db->update('sanpham',$data,['id'=>$id]);
         return $query;
     }
+    public function getProductsByCategoryId($id_sanpham, $n) {
+        $this->db->select('id_loai');
+        $this->db->from('sanpham');
+        $this->db->where('id', $id_sanpham);
+        $query = $this->db->get();
+        $result = $query->row();
+        $id_loai = $result->id_loai;
+        
+        $this->db->select('sanpham.id, ten_sp, anh, gia, id_loai');
+        $this->db->from('sanpham');
+        $this->db->where('id_loai', $id_loai);
+        $this->db->limit($n);
+        $query = $this->db->get();
+        return $query->result();
+    }
 }

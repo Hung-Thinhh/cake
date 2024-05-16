@@ -63,3 +63,9 @@ $route['product/edit/(:any)']['GET'] = 'product/edit/$1';
 $route['product/update/(:any)']['POST'] = 'product/update/$1';
 // chi tiết sp
 $route['chitietsp/(:any)']['GET'] = 'chitietsp/index/$1';
+
+//add cart
+$route['addCard/(:any)']['POST'] = 'chitietsp/addCard/$1';
+// xem cart
+$route['cart']['GET'] = 'cart/index';
+
