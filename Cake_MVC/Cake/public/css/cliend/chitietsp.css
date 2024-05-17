@@ -58,6 +58,7 @@ hr{
     border: 1px solid #ccc;
     width: fit-content;
     margin-top: 20px;
+    margin-bottom: 20px;
     width: 30%;
 }
 ._plus,.plus{
@@ -458,3 +459,4 @@ input[type=email]:focus, input[type=number]:focus, input[type=password]:focus, i
     font-weight: 500;
     padding: 9px 45px;
 }
+

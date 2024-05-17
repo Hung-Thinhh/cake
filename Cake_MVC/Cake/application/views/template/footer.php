@@ -41,9 +41,7 @@
                     <div class="col-xl-4 col-lg-3 col-md-4 col-sm-6">
                         <div class="tp-footer-widget footer-col-1 mb-50">
                             <div class="tp-footer-widget-content">
-                                <div class="tp-footer-logo"><a aria-current="page" href="/" class="router-link-active router-link-exact-active"><img src="https://shofi-grocery.vercel.app/images/logo/logo.svg" alt="logo"></a></div>
                                 <p class="tp-footer-desc"> We are a team of designers and developers that create high quality WordPress </p>
-                                <div class="tp-footer-social"><!--[--><a href="https://www.facebook.com/" target="_blank" class="me-1"><i class="fa-brands fa-facebook-f"></i></a><a href="https://twitter.com/" target="_blank" class="me-1"><i class="fa-brands fa-twitter"></i></a><a href="https://www.linkedin.com/" target="_blank" class="me-1"><i class="fa-brands fa-linkedin-in"></i></a><a href="https://vimeo.com/" target="_blank" class="me-1"><i class="fa-brands fa-vimeo-v"></i></a><!--]--></div>
                             </div>
                         </div>
                     </div>
@@ -82,7 +80,7 @@
                             <h4 class="tp-footer-widget-title">Talk To Us</h4>
                             <div class="tp-footer-widget-content">
                                 <div class="tp-footer-talk mb-20"><span>Got Questions? Call us</span>
-                                    <h4><a href="tel:670-413-90-762">+670 413 90 762</a></h4>
+                                    <h4><a href="tel:670-413-90-762">+8412345678</a></h4>
                                 </div>
                                 <div class="tp-footer-contact">
                                     <div class="tp-footer-contact-item d-flex align-items-start">
@@ -93,7 +91,7 @@
                                                     <path d="M1 8.19922H3.4" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
                                                 </svg></span></div>
                                         <div class="tp-footer-contact-content">
-                                            <p><a href="mailto:shofi@gmail.com">shofi@gmail.com</a></p>
+                                            <p><a href="mailto:shofi@gmail.com">Cake&Cream@gmail.com</a></p>
                                         </div>
                                     </div>
                                     <div class="tp-footer-contact-item d-flex align-items-start">
@@ -102,7 +100,7 @@
                                                     <path d="M1.21115 6.64496C2.92464 -0.887449 14.0841 -0.878751 15.7889 6.65366C16.7891 11.0722 14.0406 14.8123 11.6313 17.126C9.88298 18.8134 7.11704 18.8134 5.36006 17.126C2.95943 14.8123 0.210885 11.0635 1.21115 6.64496Z" stroke="currentColor" stroke-width="1.5"></path>
                                                 </svg></span></div>
                                         <div class="tp-footer-contact-content">
-                                            <p><a href="https://www.google.com/maps/place/Sleepy+Hollow+Rd,+Gouverneur,+NY+13642,+USA/@44.3304966,-75.4552367,17z/data=!3m1!4b1!4m6!3m5!1s0x4cccddac8972c5eb:0x56286024afff537a!8m2!3d44.3304928!4d-75.453048!16s%2Fg%2F1tdsjdj4" target="_blank">79 Sleepy Hollow St. <br> Jamaica, New York 1432</a></p>
+                                            <p><a href="https://www.google.com/maps/place/Sleepy+Hollow+Rd,+Gouverneur,+NY+13642,+USA/@44.3304966,-75.4552367,17z/data=!3m1!4b1!4m6!3m5!1s0x4cccddac8972c5eb:0x56286024afff537a!8m2!3d44.3304928!4d-75.453048!16s%2Fg%2F1tdsjdj4" target="_blank">256, Nguyễn Văn Cừ, phường An Hòa, quận Ninh Kiều, TP Cần Thơ</a></p>
                                         </div>
                                     </div>
                                 </div>
@@ -112,23 +110,6 @@
                 </div>
             </div>
         </div>
-        <div class="tp-footer-bottom">
-            <div class="container">
-                <div class="tp-footer-bottom-wrapper">
-                    <div class="row align-items-center">
-                        <div class="col-md-6">
-                            <div class="tp-footer-copyright">
-                                <p>© 2024 All Rights Reserved | Vue nuxt Template by <a aria-current="page" href="/" class="router-link-active router-link-exact-active">Themepure</a>.</p>
-                            </div>
-                        </div>
-                        <div class="col-md-6">
-                            <div class="tp-footer-payment text-md-end">
-                                <p><img src="https://shofi-grocery.vercel.app/images/footer/footer-pay-2.png" alt=""></p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+        
     </div>
 </div>

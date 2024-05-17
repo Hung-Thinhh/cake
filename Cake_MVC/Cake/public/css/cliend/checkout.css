@@ -1,0 +1,1391 @@
+.pb-50 {
+    padding-bottom: 50px;
+}
+
+.pt-100 {
+    padding-top: 100px;
+}
+.include-bg {
+    background-position: 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.p-relative {
+    position: relative;
+}
+.z-index-1 {
+    z-index: 1;
+}
+.breadcrumb__title {
+    font-size: 44px;
+    font-weight: 500;
+    line-height: 1;
+    margin-bottom: 6px;
+}
+h3 {
+    font-size: 28px;
+}
+h1, h2, h3, h4, h5, h6 {
+    color: var(--tp-heading-primary);
+    font-family: var(--tp-ff-heading);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-top: 0;
+    transition: color .3s ease-out 0s;
+}
+.breadcrumb__list span:not(:last-child) {
+    margin-right: 5px;
+    padding-right: 12px;
+}
+.breadcrumb__list span {
+    font-size: 16px;
+    font-weight: 400;
+    position: relative;
+}
+.row {
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 0;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: calc(var(--bs-gutter-x)* -.5);
+    margin-right: calc(var(--bs-gutter-x)* -.5);
+    margin-top: calc(var(--bs-gutter-y)* -1);
+}
+.fade:not(.show) {
+    opacity: 0;
+}
+.back-to-top-wrapper {
+    border-radius: 50%;
+    bottom: 0;
+    cursor: pointer;
+    display: block;
+    height: 44px;
+    opacity: 0;
+    position: fixed;
+    right: 20px;
+    visibility: hidden;
+    width: 44px;
+    z-index: 9999;
+}
+.tp-header-sticky-area, .tp-header-sticky.header-sticky {
+    background: var(--tp-common-white);
+    left: 0;
+    width: 100%;
+    z-index: 99;
+}
+.tp-header-sticky.header-sticky {
+    animation: fadeInDown .5s ease-in-out 0s 1 normal none running;
+    box-shadow: 0 2px 6px rgba(1, 15, 28, .16);
+    margin: auto;
+    position: fixed !important;
+    top: 0;
+}
+.cartmini__area {
+    background: var(--tp-common-white) none repeat scroll 0 0;
+    height: 100%;
+    position: fixed;
+    right: 0;
+    scrollbar-width: none;
+    top: 0;
+    transform: translateX(calc(100% + 80px));
+    transition: .45s ease-in-out, opacity .45s ease-in-out;
+    width: 320px;
+    z-index: 99999;
+}
+.main-menu.menu-style-1>nav>ul>li>a, .offcanvas__contact-title, .tp-all-font-roboto :not(i), .tp-banner-btn .tp-link-btn, .tp-banner-content p, .tp-banner-content span, .tp-banner-title, .tp-blog-content p, .tp-blog-meta-date span, .tp-blog-tag a, .tp-blog-tag>span, .tp-blog-title, .tp-category-menu nav ul li a, .tp-category-menu-btn, .tp-footer-contact-content p, .tp-footer-copyright p, .tp-footer-desc, .tp-footer-talk h4, .tp-footer-talk span, .tp-footer-widget-content ul li a, .tp-footer-widget-title, .tp-header-action-badge, .tp-header-contact-content h5, .tp-header-contact-content p, .tp-header-login-content span, .tp-header-login-title, .tp-header-search-box input, .tp-header-search-category .nice-select, .tp-header-top-menu-item ul li a, .tp-header-top-menu-item>span, .tp-header-welcome p, .tp-product-add-cart-btn-large, .tp-product-badge span, .tp-product-banner-bg-text, .tp-product-banner-price p, .tp-product-banner-price span, .tp-product-banner-subtitle, .tp-product-banner-title, .tp-product-category-content p, .tp-product-category-title, .tp-product-category>a, .tp-product-countdown-inner ul li, .tp-product-countdown-inner ul li span, .tp-product-gadget-banner-price, .tp-product-gadget-banner-title, .tp-product-gadget-btn .tp-link-btn, .tp-product-gadget-categories-list ul li a, .tp-product-gadget-categories-title, .tp-product-price, .tp-product-rating-text span, .tp-product-tab .nav-tabs .nav-item .nav-link, .tp-product-title, .tp-product-tooltip, .tp-section-title {
+    font-family: var(--tp-ff-roboto);
+}
+.cartmini__wrapper {
+    min-height: 100%;
+    padding-left: 25px;
+    padding-right: 25px;
+    position: relative;
+}
+.justify-content-between {
+    justify-content: space-between !important;
+}
+.flex-column {
+    flex-direction: column !important;
+}
+.d-flex {
+    display: flex !important;
+}
+.tp-search-area {
+    background-color: var(--tp-common-white);
+    left: 0;
+    opacity: 0;
+    padding: 40px 15px;
+    position: fixed;
+    right: 0;
+    top: 0;
+    transform: translateY(-120%);
+    visibility: visible;
+    width: 100%;
+    z-index: 99999;
+}
+
+.back-to-top-wrapper, .home-menu-thumb, .home-menu-thumb:after, .main-menu>nav>ul>li .tp-mega-menu, .main-menu>nav>ul>li.has-dropdown>a:after, .main-menu>nav>ul>li>.tp-submenu, .main-menu>nav>ul>li>.tp-submenu li.has-dropdown>a:after, .main-menu>nav>ul>li>a:before, .mean-container .mean-nav ul li>a.mean-expand i, .offcanvas__categoryssss ul li .mega-menu, .offcanvas__categoryssss ul li .mega-menu .mega-menu-brand a img, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .offcanvas__currency-list, .offcanvas__currency-selected-currency, .offcanvas__currency-selected-currency:after, .offcanvas__currency-selected-lang, .offcanvas__currency-selected-lang:after, .offcanvas__lang-list, .offcanvas__lang-selected-currency, .offcanvas__lang-selected-currency:after, .offcanvas__lang-selected-lang, .offcanvas__lang-selected-lang:after, .profile__main-thumb-edit label, .profile__tab .tp-tab-line, .shop-mega-menu-img img, .tp-accordion .accordion-button .tp-accordion-plus, .tp-accordion .accordion-button .tp-accordion-plus:after, .tp-accordion .accordion-button .tp-accordion-plus:before, .tp-blog-meta-2 a:after, .tp-blog-thumb-2 img, .tp-cart-checkout-shipping-option label:after, .tp-cart-checkout-shipping-option label:before, .tp-cart-minus, .tp-cart-plus, .tp-category-btn-2, .tp-category-btn-3, .tp-category-content-2 span, .tp-category-content-2:after, .tp-category-menu nav ul li a span, .tp-category-menu nav ul li.has-dropdown>a:not(.mega-menu-title):after, .tp-category-menu nav ul li:after, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-category-price-4, .tp-category-thumb-3:after, .tp-category-thumb-3:before, .tp-category-thumb-5, .tp-category-title-2, .tp-collection-hotspot-content, .tp-contact-btn, .tp-contact-input-eye span, .tp-coupon-info-details span, .tp-cta-thumb img, .tp-footer-widget-content ul li a:after, .tp-header-side-menu ul li .mega-menu, .tp-header-side-menu ul li .mega-menu .mega-menu-brand a img, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-history-nav-year:after, .tp-instagram-icon, .tp-instagram-icon-2, .tp-instagram-item-2:after, .tp-instagram-item:after, .tp-link-btn-2:after, .tp-link-btn-2:before, .tp-link-btn-line-2:after, .tp-link-btn-line:after, .tp-login-forgot a:after, .tp-login-input-eye span, .tp-login-mail:after, .tp-login-top p a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-mobile-menu, .tp-postbox-details-input-eye span, .tp-product-action, .tp-product-action-2, .tp-product-add-cart-btn-large-wrapper, .tp-product-category-thumb a img, .tp-product-details-review-input-eye span, .tp-product-details-tab-line, .tp-product-details-thumb-wrapper .nav-tabs .nav-link:after, .tp-product-list-thumb a img, .tp-product-sm-item-5, .tp-product-sm-thumb-5 img, .tp-product-tab-2 .nav-tabs .nav-link .tp-product-tab-tooltip, .tp-product-tab-line, .tp-product-tag-2 a:after, .tp-product-thumb img, .tp-product-thumb-2 img, .tp-product-tooltip, .tp-profile-input-eye span, .tp-pulse-border:after, .tp-pulse-border:before, .tp-return-customer-forgot a:after, .tp-search-area, .tp-shop-widget-categories ul li a span, .tp-shop-widget-categories ul li a:after, .tp-shop-widget-checkbox-circle-number, .tp-swiper-dot .swiper-pagination-bullet, .tp-swiper-dot-border .swiper-pagination-bullet, .tp-swiper-scrollbar, .tp-tab-line, .tp-work-icon span, .tp-work-item, .transition-3, a, button, input, li, p, select, textarea {
+    transition: all .3s ease-out 0s;
+}
+.row {
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 0;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: calc(var(--bs-gutter-x)* -.5);
+    margin-right: calc(var(--bs-gutter-x)* -.5);
+    margin-top: calc(var(--bs-gutter-y)* -1);
+}
+.tp-search-close {
+    display: none;
+}
+.mb-20 {
+    margin-bottom: 20px;
+}
+.text-center {
+    text-align: center !important;
+}
+[type=button]:not(:disabled), [type=reset]:not(:disabled), [type=submit]:not(:disabled), button:not(:disabled) {
+    cursor: pointer;
+}
+.tp-search-close-btn {
+    align-items: center;
+    background: #ececec;
+    border: 9px solid transparent;
+    border-radius: 50%;
+    color: var(--tp-common-black);
+    cursor: pointer;
+    display: inline-flex;
+    height: 36px;
+    justify-content: center;
+    position: relative;
+    width: 36px;
+}
+a, button {
+    background: transparent;
+    border: none;
+    color: inherit;
+    outline: none;
+}
+.back-to-top-wrapper, .home-menu-thumb, .home-menu-thumb:after, .main-menu>nav>ul>li .tp-mega-menu, .main-menu>nav>ul>li.has-dropdown>a:after, .main-menu>nav>ul>li>.tp-submenu, .main-menu>nav>ul>li>.tp-submenu li.has-dropdown>a:after, .main-menu>nav>ul>li>a:before, .mean-container .mean-nav ul li>a.mean-expand i, .offcanvas__categoryssss ul li .mega-menu, .offcanvas__categoryssss ul li .mega-menu .mega-menu-brand a img, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .offcanvas__currency-list, .offcanvas__currency-selected-currency, .offcanvas__currency-selected-currency:after, .offcanvas__currency-selected-lang, .offcanvas__currency-selected-lang:after, .offcanvas__lang-list, .offcanvas__lang-selected-currency, .offcanvas__lang-selected-currency:after, .offcanvas__lang-selected-lang, .offcanvas__lang-selected-lang:after, .profile__main-thumb-edit label, .profile__tab .tp-tab-line, .shop-mega-menu-img img, .tp-accordion .accordion-button .tp-accordion-plus, .tp-accordion .accordion-button .tp-accordion-plus:after, .tp-accordion .accordion-button .tp-accordion-plus:before, .tp-blog-meta-2 a:after, .tp-blog-thumb-2 img, .tp-cart-checkout-shipping-option label:after, .tp-cart-checkout-shipping-option label:before, .tp-cart-minus, .tp-cart-plus, .tp-category-btn-2, .tp-category-btn-3, .tp-category-content-2 span, .tp-category-content-2:after, .tp-category-menu nav ul li a span, .tp-category-menu nav ul li.has-dropdown>a:not(.mega-menu-title):after, .tp-category-menu nav ul li:after, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-category-price-4, .tp-category-thumb-3:after, .tp-category-thumb-3:before, .tp-category-thumb-5, .tp-category-title-2, .tp-collection-hotspot-content, .tp-contact-btn, .tp-contact-input-eye span, .tp-coupon-info-details span, .tp-cta-thumb img, .tp-footer-widget-content ul li a:after, .tp-header-side-menu ul li .mega-menu, .tp-header-side-menu ul li .mega-menu .mega-menu-brand a img, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-history-nav-year:after, .tp-instagram-icon, .tp-instagram-icon-2, .tp-instagram-item-2:after, .tp-instagram-item:after, .tp-link-btn-2:after, .tp-link-btn-2:before, .tp-link-btn-line-2:after, .tp-link-btn-line:after, .tp-login-forgot a:after, .tp-login-input-eye span, .tp-login-mail:after, .tp-login-top p a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-mobile-menu, .tp-postbox-details-input-eye span, .tp-product-action, .tp-product-action-2, .tp-product-add-cart-btn-large-wrapper, .tp-product-category-thumb a img, .tp-product-details-review-input-eye span, .tp-product-details-tab-line, .tp-product-details-thumb-wrapper .nav-tabs .nav-link:after, .tp-product-list-thumb a img, .tp-product-sm-item-5, .tp-product-sm-thumb-5 img, .tp-product-tab-2 .nav-tabs .nav-link .tp-product-tab-tooltip, .tp-product-tab-line, .tp-product-tag-2 a:after, .tp-product-thumb img, .tp-product-thumb-2 img, .tp-product-tooltip, .tp-profile-input-eye span, .tp-pulse-border:after, .tp-pulse-border:before, .tp-return-customer-forgot a:after, .tp-search-area, .tp-shop-widget-categories ul li a span, .tp-shop-widget-categories ul li a:after, .tp-shop-widget-checkbox-circle-number, .tp-swiper-dot .swiper-pagination-bullet, .tp-swiper-dot-border .swiper-pagination-bullet, .tp-swiper-scrollbar, .tp-tab-line, .tp-work-icon span, .tp-work-item, .transition-3, a, button, input, li, p, select, textarea {
+    transition: all .3s ease-out 0s;
+}
+button, select {
+    text-transform: none;
+}
+button, input, optgroup, select, textarea {
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    margin: 0;
+}
+button {
+    border-radius: 0;
+}
+.tp-search-input {
+    position: relative;
+}
+
+.mb-10 {
+    margin-bottom: 10px;
+}
+.tp-search-input button {
+    font-size: 24px;
+    position: absolute;
+    right: 20px;
+    top: 54%;
+    transform: translateY(-50%);
+}
+a, button {
+    background: transparent;
+    border: none;
+    color: inherit;
+    outline: none;
+}
+button, select {
+    text-transform: none;
+}
+button, input, optgroup, select, textarea {
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    margin: 0;
+}
+
+button {
+    border-radius: 0;
+}
+.body-overlay {
+    background-color: var(--tp-common-black);
+    height: 100%;
+    left: 0;
+    opacity: 0;
+    position: fixed;
+    top: 0;
+    transition: all .3s ease-out 0s;
+    visibility: hidden;
+    width: 100%;
+    z-index: 9999;
+}
+.offcanvas__area {
+    background: var(--tp-common-white) none repeat scroll 0 0;
+    height: 100%;
+    overflow-y: scroll;
+    overscroll-behavior-y: contain;
+    position: fixed;
+    right: 0;
+    scrollbar-width: none;
+    top: 0;
+    transform: translateX(calc(100% + 80px));
+    transition: all .3s cubic-bezier(.785,.135,.15,.86);
+    width: 380px;
+    z-index: 99999;
+}
+.offcanvas__wrapper {
+    min-height: 100%;
+    padding: 25px 20px 145px;
+    position: relative;
+    z-index: 1;
+}
+.offcanvas__close {
+    position: absolute;
+    right: 20px;
+    top: 25px;
+}
+.offcanvas__close-btn {
+    background-color: transparent;
+    background-color: #ececec;
+    color: var(--tp-common-black);
+    display: inline-block;
+    font-size: 16px;
+    height: 30px;
+    line-height: 30px;
+    width: 30px;
+}
+a, button {
+    background: transparent;
+    border: none;
+    color: inherit;
+    outline: none;
+}
+.back-to-top-wrapper, .home-menu-thumb, .home-menu-thumb:after, .main-menu>nav>ul>li .tp-mega-menu, .main-menu>nav>ul>li.has-dropdown>a:after, .main-menu>nav>ul>li>.tp-submenu, .main-menu>nav>ul>li>.tp-submenu li.has-dropdown>a:after, .main-menu>nav>ul>li>a:before, .mean-container .mean-nav ul li>a.mean-expand i, .offcanvas__categoryssss ul li .mega-menu, .offcanvas__categoryssss ul li .mega-menu .mega-menu-brand a img, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .offcanvas__currency-list, .offcanvas__currency-selected-currency, .offcanvas__currency-selected-currency:after, .offcanvas__currency-selected-lang, .offcanvas__currency-selected-lang:after, .offcanvas__lang-list, .offcanvas__lang-selected-currency, .offcanvas__lang-selected-currency:after, .offcanvas__lang-selected-lang, .offcanvas__lang-selected-lang:after, .profile__main-thumb-edit label, .profile__tab .tp-tab-line, .shop-mega-menu-img img, .tp-accordion .accordion-button .tp-accordion-plus, .tp-accordion .accordion-button .tp-accordion-plus:after, .tp-accordion .accordion-button .tp-accordion-plus:before, .tp-blog-meta-2 a:after, .tp-blog-thumb-2 img, .tp-cart-checkout-shipping-option label:after, .tp-cart-checkout-shipping-option label:before, .tp-cart-minus, .tp-cart-plus, .tp-category-btn-2, .tp-category-btn-3, .tp-category-content-2 span, .tp-category-content-2:after, .tp-category-menu nav ul li a span, .tp-category-menu nav ul li.has-dropdown>a:not(.mega-menu-title):after, .tp-category-menu nav ul li:after, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-category-price-4, .tp-category-thumb-3:after, .tp-category-thumb-3:before, .tp-category-thumb-5, .tp-category-title-2, .tp-collection-hotspot-content, .tp-contact-btn, .tp-contact-input-eye span, .tp-coupon-info-details span, .tp-cta-thumb img, .tp-footer-widget-content ul li a:after, .tp-header-side-menu ul li .mega-menu, .tp-header-side-menu ul li .mega-menu .mega-menu-brand a img, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-history-nav-year:after, .tp-instagram-icon, .tp-instagram-icon-2, .tp-instagram-item-2:after, .tp-instagram-item:after, .tp-link-btn-2:after, .tp-link-btn-2:before, .tp-link-btn-line-2:after, .tp-link-btn-line:after, .tp-login-forgot a:after, .tp-login-input-eye span, .tp-login-mail:after, .tp-login-top p a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-mobile-menu, .tp-postbox-details-input-eye span, .tp-product-action, .tp-product-action-2, .tp-product-add-cart-btn-large-wrapper, .tp-product-category-thumb a img, .tp-product-details-review-input-eye span, .tp-product-details-tab-line, .tp-product-details-thumb-wrapper .nav-tabs .nav-link:after, .tp-product-list-thumb a img, .tp-product-sm-item-5, .tp-product-sm-thumb-5 img, .tp-product-tab-2 .nav-tabs .nav-link .tp-product-tab-tooltip, .tp-product-tab-line, .tp-product-tag-2 a:after, .tp-product-thumb img, .tp-product-thumb-2 img, .tp-product-tooltip, .tp-profile-input-eye span, .tp-pulse-border:after, .tp-pulse-border:before, .tp-return-customer-forgot a:after, .tp-search-area, .tp-shop-widget-categories ul li a span, .tp-shop-widget-categories ul li a:after, .tp-shop-widget-checkbox-circle-number, .tp-swiper-dot .swiper-pagination-bullet, .tp-swiper-dot-border .swiper-pagination-bullet, .tp-swiper-scrollbar, .tp-tab-line, .tp-work-icon span, .tp-work-item, .transition-3, a, button, input, li, p, select, textarea {
+    transition: all .3s ease-out 0s;
+}
+
+
+
+button, select {
+    text-transform: none;
+}
+button, input, optgroup, select, textarea {
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    margin: 0;
+}
+button {
+    border-radius: 0;
+}
+.offcanvas__content {
+    padding-bottom: 120px;
+}
+.mb-70 {
+    margin-bottom: 70px;
+}
+.align-items-center {
+    align-items: center !important;
+}
+.justify-content-between {
+    justify-content: space-between !important;
+}
+.d-flex {
+    display: flex !important;
+}
+.pb-40 {
+    padding-bottom: 40px;
+}
+.tp-offcanvas-category-toggle {
+    background-color: var(--tp-theme-primary);
+    color: var(--tp-common-white);
+    display: block;
+    font-size: 16px;
+    padding: 10px 20px;
+    position: relative;
+    text-align: left;
+    width: 100%;
+}
+a, button {
+    background: transparent;
+    border: none;
+    color: inherit;
+    outline: none;
+}
+.back-to-top-wrapper, .home-menu-thumb, .home-menu-thumb:after, .main-menu>nav>ul>li .tp-mega-menu, .main-menu>nav>ul>li.has-dropdown>a:after, .main-menu>nav>ul>li>.tp-submenu, .main-menu>nav>ul>li>.tp-submenu li.has-dropdown>a:after, .main-menu>nav>ul>li>a:before, .mean-container .mean-nav ul li>a.mean-expand i, .offcanvas__categoryssss ul li .mega-menu, .offcanvas__categoryssss ul li .mega-menu .mega-menu-brand a img, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .offcanvas__currency-list, .offcanvas__currency-selected-currency, .offcanvas__currency-selected-currency:after, .offcanvas__currency-selected-lang, .offcanvas__currency-selected-lang:after, .offcanvas__lang-list, .offcanvas__lang-selected-currency, .offcanvas__lang-selected-currency:after, .offcanvas__lang-selected-lang, .offcanvas__lang-selected-lang:after, .profile__main-thumb-edit label, .profile__tab .tp-tab-line, .shop-mega-menu-img img, .tp-accordion .accordion-button .tp-accordion-plus, .tp-accordion .accordion-button .tp-accordion-plus:after, .tp-accordion .accordion-button .tp-accordion-plus:before, .tp-blog-meta-2 a:after, .tp-blog-thumb-2 img, .tp-cart-checkout-shipping-option label:after, .tp-cart-checkout-shipping-option label:before, .tp-cart-minus, .tp-cart-plus, .tp-category-btn-2, .tp-category-btn-3, .tp-category-content-2 span, .tp-category-content-2:after, .tp-category-menu nav ul li a span, .tp-category-menu nav ul li.has-dropdown>a:not(.mega-menu-title):after, .tp-category-menu nav ul li:after, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-category-price-4, .tp-category-thumb-3:after, .tp-category-thumb-3:before, .tp-category-thumb-5, .tp-category-title-2, .tp-collection-hotspot-content, .tp-contact-btn, .tp-contact-input-eye span, .tp-coupon-info-details span, .tp-cta-thumb img, .tp-footer-widget-content ul li a:after, .tp-header-side-menu ul li .mega-menu, .tp-header-side-menu ul li .mega-menu .mega-menu-brand a img, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-history-nav-year:after, .tp-instagram-icon, .tp-instagram-icon-2, .tp-instagram-item-2:after, .tp-instagram-item:after, .tp-link-btn-2:after, .tp-link-btn-2:before, .tp-link-btn-line-2:after, .tp-link-btn-line:after, .tp-login-forgot a:after, .tp-login-input-eye span, .tp-login-mail:after, .tp-login-top p a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-mobile-menu, .tp-postbox-details-input-eye span, .tp-product-action, .tp-product-action-2, .tp-product-add-cart-btn-large-wrapper, .tp-product-category-thumb a img, .tp-product-details-review-input-eye span, .tp-product-details-tab-line, .tp-product-details-thumb-wrapper .nav-tabs .nav-link:after, .tp-product-list-thumb a img, .tp-product-sm-item-5, .tp-product-sm-thumb-5 img, .tp-product-tab-2 .nav-tabs .nav-link .tp-product-tab-tooltip, .tp-product-tab-line, .tp-product-tag-2 a:after, .tp-product-thumb img, .tp-product-thumb-2 img, .tp-product-tooltip, .tp-profile-input-eye span, .tp-pulse-border:after, .tp-pulse-border:before, .tp-return-customer-forgot a:after, .tp-search-area, .tp-shop-widget-categories ul li a span, .tp-shop-widget-categories ul li a:after, .tp-shop-widget-checkbox-circle-number, .tp-swiper-dot .swiper-pagination-bullet, .tp-swiper-dot-border .swiper-pagination-bullet, .tp-swiper-scrollbar, .tp-tab-line, .tp-work-icon span, .tp-work-item, .transition-3, a, button, input, li, p, select, textarea {
+    transition: all .3s ease-out 0s;
+}
+
+
+button, select {
+    text-transform: none;
+}
+button, input, optgroup, select, textarea {
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    margin: 0;
+}
+button {
+    border-radius: 0;
+}
+.tp-offcanvas-category-toggle i, .tp-offcanvas-category-toggle svg {
+    font-size: 16px;
+    margin-right: 14px;
+}
+.fa-solid, .fas {
+    font-family: Font Awesome\ 6 Pro;
+    font-weight: 900;
+}
+.fa, .fa-brands, .fa-duotone, .fa-light, .fa-regular, .fa-solid, .fa-thin, .fab, .fad, .fal, .far, .fas, .fat {
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+    display: var(--fa-display, inline-block);
+    font-style: normal;
+    font-variant: normal;
+    line-height: 1;
+    text-rendering: auto;
+}
+.tp-category-mobile-menu nav {
+    display: none;
+}
+.tp-category-mobile-menu * li, .tp-category-mobile-menu * ul {
+    transition: none !important;
+}
+.tp-category-mobile-menu ul {
+    box-shadow: none;
+    padding: 15px 0 0;
+    position: static;
+}
+ul {
+    margin: 0;
+    padding: 0;
+}
+dl, ol, ul {
+    margin-bottom: 1rem;
+    margin-top: 0;
+}
+ol, ul {
+    padding-left: 2rem;
+}
+.tp-category-mobile-menu ul li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+    width: 100%;
+}
+.tp-category-mobile-menu * li, .tp-category-mobile-menu * ul {
+    transition: none !important;
+}
+.back-to-top-wrapper, .home-menu-thumb, .home-menu-thumb:after, .main-menu>nav>ul>li .tp-mega-menu, .main-menu>nav>ul>li.has-dropdown>a:after, .main-menu>nav>ul>li>.tp-submenu, .main-menu>nav>ul>li>.tp-submenu li.has-dropdown>a:after, .main-menu>nav>ul>li>a:before, .mean-container .mean-nav ul li>a.mean-expand i, .offcanvas__categoryssss ul li .mega-menu, .offcanvas__categoryssss ul li .mega-menu .mega-menu-brand a img, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .offcanvas__currency-list, .offcanvas__currency-selected-currency, .offcanvas__currency-selected-currency:after, .offcanvas__currency-selected-lang, .offcanvas__currency-selected-lang:after, .offcanvas__lang-list, .offcanvas__lang-selected-currency, .offcanvas__lang-selected-currency:after, .offcanvas__lang-selected-lang, .offcanvas__lang-selected-lang:after, .profile__main-thumb-edit label, .profile__tab .tp-tab-line, .shop-mega-menu-img img, .tp-accordion .accordion-button .tp-accordion-plus, .tp-accordion .accordion-button .tp-accordion-plus:after, .tp-accordion .accordion-button .tp-accordion-plus:before, .tp-blog-meta-2 a:after, .tp-blog-thumb-2 img, .tp-cart-checkout-shipping-option label:after, .tp-cart-checkout-shipping-option label:before, .tp-cart-minus, .tp-cart-plus, .tp-category-btn-2, .tp-category-btn-3, .tp-category-content-2 span, .tp-category-content-2:after, .tp-category-menu nav ul li a span, .tp-category-menu nav ul li.has-dropdown>a:not(.mega-menu-title):after, .tp-category-menu nav ul li:after, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-category-price-4, .tp-category-thumb-3:after, .tp-category-thumb-3:before, .tp-category-thumb-5, .tp-category-title-2, .tp-collection-hotspot-content, .tp-contact-btn, .tp-contact-input-eye span, .tp-coupon-info-details span, .tp-cta-thumb img, .tp-footer-widget-content ul li a:after, .tp-header-side-menu ul li .mega-menu, .tp-header-side-menu ul li .mega-menu .mega-menu-brand a img, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-history-nav-year:after, .tp-instagram-icon, .tp-instagram-icon-2, .tp-instagram-item-2:after, .tp-instagram-item:after, .tp-link-btn-2:after, .tp-link-btn-2:before, .tp-link-btn-line-2:after, .tp-link-btn-line:after, .tp-login-forgot a:after, .tp-login-input-eye span, .tp-login-mail:after, .tp-login-top p a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-mobile-menu, .tp-postbox-details-input-eye span, .tp-product-action, .tp-product-action-2, .tp-product-add-cart-btn-large-wrapper, .tp-product-category-thumb a img, .tp-product-details-review-input-eye span, .tp-product-details-tab-line, .tp-product-details-thumb-wrapper .nav-tabs .nav-link:after, .tp-product-list-thumb a img, .tp-product-sm-item-5, .tp-product-sm-thumb-5 img, .tp-product-tab-2 .nav-tabs .nav-link .tp-product-tab-tooltip, .tp-product-tab-line, .tp-product-tag-2 a:after, .tp-product-thumb img, .tp-product-thumb-2 img, .tp-product-tooltip, .tp-profile-input-eye span, .tp-pulse-border:after, .tp-pulse-border:before, .tp-return-customer-forgot a:after, .tp-search-area, .tp-shop-widget-categories ul li a span, .tp-shop-widget-categories ul li a:after, .tp-shop-widget-checkbox-circle-number, .tp-swiper-dot .swiper-pagination-bullet, .tp-swiper-dot-border .swiper-pagination-bullet, .tp-swiper-scrollbar, .tp-tab-line, .tp-work-icon span, .tp-work-item, .transition-3, a, button, input, li, p, select, textarea {
+    transition: all .3s ease-out 0s;
+}
+.tp-category-mobile-menu ul li:not(:last-child) a {
+    border-bottom: 1px solid rgba(1, 15, 28, .1);
+}
+.tp-category-mobile-menu ul li a {
+    color: var(--tp-common-black);
+    display: block;
+    font-size: 16px;
+    padding: 10px 20px 10px 0;
+    position: relative;
+}
+
+.pointer {
+    cursor: pointer;
+}
+a, button {
+    background: transparent;
+    border: none;
+    color: inherit;
+    outline: none;
+}
+a {
+    text-decoration: none;
+}
+.back-to-top-wrapper, .home-menu-thumb, .home-menu-thumb:after, .main-menu>nav>ul>li .tp-mega-menu, .main-menu>nav>ul>li.has-dropdown>a:after, .main-menu>nav>ul>li>.tp-submenu, .main-menu>nav>ul>li>.tp-submenu li.has-dropdown>a:after, .main-menu>nav>ul>li>a:before, .mean-container .mean-nav ul li>a.mean-expand i, .offcanvas__categoryssss ul li .mega-menu, .offcanvas__categoryssss ul li .mega-menu .mega-menu-brand a img, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .offcanvas__currency-list, .offcanvas__currency-selected-currency, .offcanvas__currency-selected-currency:after, .offcanvas__currency-selected-lang, .offcanvas__currency-selected-lang:after, .offcanvas__lang-list, .offcanvas__lang-selected-currency, .offcanvas__lang-selected-currency:after, .offcanvas__lang-selected-lang, .offcanvas__lang-selected-lang:after, .profile__main-thumb-edit label, .profile__tab .tp-tab-line, .shop-mega-menu-img img, .tp-accordion .accordion-button .tp-accordion-plus, .tp-accordion .accordion-button .tp-accordion-plus:after, .tp-accordion .accordion-button .tp-accordion-plus:before, .tp-blog-meta-2 a:after, .tp-blog-thumb-2 img, .tp-cart-checkout-shipping-option label:after, .tp-cart-checkout-shipping-option label:before, .tp-cart-minus, .tp-cart-plus, .tp-category-btn-2, .tp-category-btn-3, .tp-category-content-2 span, .tp-category-content-2:after, .tp-category-menu nav ul li a span, .tp-category-menu nav ul li.has-dropdown>a:not(.mega-menu-title):after, .tp-category-menu nav ul li:after, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-category-price-4, .tp-category-thumb-3:after, .tp-category-thumb-3:before, .tp-category-thumb-5, .tp-category-title-2, .tp-collection-hotspot-content, .tp-contact-btn, .tp-contact-input-eye span, .tp-coupon-info-details span, .tp-cta-thumb img, .tp-footer-widget-content ul li a:after, .tp-header-side-menu ul li .mega-menu, .tp-header-side-menu ul li .mega-menu .mega-menu-brand a img, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-history-nav-year:after, .tp-instagram-icon, .tp-instagram-icon-2, .tp-instagram-item-2:after, .tp-instagram-item:after, .tp-link-btn-2:after, .tp-link-btn-2:before, .tp-link-btn-line-2:after, .tp-link-btn-line:after, .tp-login-forgot a:after, .tp-login-input-eye span, .tp-login-mail:after, .tp-login-top p a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-mobile-menu, .tp-postbox-details-input-eye span, .tp-product-action, .tp-product-action-2, .tp-product-add-cart-btn-large-wrapper, .tp-product-category-thumb a img, .tp-product-details-review-input-eye span, .tp-product-details-tab-line, .tp-product-details-thumb-wrapper .nav-tabs .nav-link:after, .tp-product-list-thumb a img, .tp-product-sm-item-5, .tp-product-sm-thumb-5 img, .tp-product-tab-2 .nav-tabs .nav-link .tp-product-tab-tooltip, .tp-product-tab-line, .tp-product-tag-2 a:after, .tp-product-thumb img, .tp-product-thumb-2 img, .tp-product-tooltip, .tp-profile-input-eye span, .tp-pulse-border:after, .tp-pulse-border:before, .tp-return-customer-forgot a:after, .tp-search-area, .tp-shop-widget-categories ul li a span, .tp-shop-widget-categories ul li a:after, .tp-shop-widget-checkbox-circle-number, .tp-swiper-dot .swiper-pagination-bullet, .tp-swiper-dot-border .swiper-pagination-bullet, .tp-swiper-scrollbar, .tp-tab-line, .tp-work-icon span, .tp-work-item, .transition-3, a, button, input, li, p, select, textarea {
+    transition: all .3s ease-out 0s;
+}
+.tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn {
+    border: 1px solid rgba(1, 15, 28, .12);
+    color: #7f8387;
+    font-size: 16px;
+    height: 30px;
+    line-height: 28px;
+    position: absolute;
+    right: 0;
+    text-align: center;
+    top: 50%;
+    transition: background-color .3s ease-in-out, border-color .3s ease-in-out, color .3s ease-in-out;
+    width: 30px;
+    z-index: 1;
+}
+
+.breadcrumb__list span:not(:last-child):after, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-collection-countdown .tp-product-countdown ul li:not(:last-child):after, .tp-feature-border-5 .row [class*=col-] .tp-feature-item-5:after, .tp-featured-slider-arrow button:not(:last-child):after, .tp-header-search-input-5 span, .tp-header-search-input-box-5 button, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-offcanvas-category-toggle:after, .tp-postbox-details-meta span:not(:last-child):after, .tp-product-tab-2 .nav-tabs .nav-link:not(:first-child):after, .tp-sidebar-search-input button, .tp-testimonial-arrow-5 button:not(:last-child):after {
+    transform: translateY(-50%);
+}
+.offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-collection-countdown .tp-product-countdown ul li:not(:last-child):after, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-offcanvas-category-toggle:after {
+    font-family: var(--tp-ff-fontawesome);
+}
+.back-to-top-wrapper, .home-menu-thumb, .home-menu-thumb:after, .main-menu>nav>ul>li .tp-mega-menu, .main-menu>nav>ul>li.has-dropdown>a:after, .main-menu>nav>ul>li>.tp-submenu, .main-menu>nav>ul>li>.tp-submenu li.has-dropdown>a:after, .main-menu>nav>ul>li>a:before, .mean-container .mean-nav ul li>a.mean-expand i, .offcanvas__categoryssss ul li .mega-menu, .offcanvas__categoryssss ul li .mega-menu .mega-menu-brand a img, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .offcanvas__currency-list, .offcanvas__currency-selected-currency, .offcanvas__currency-selected-currency:after, .offcanvas__currency-selected-lang, .offcanvas__currency-selected-lang:after, .offcanvas__lang-list, .offcanvas__lang-selected-currency, .offcanvas__lang-selected-currency:after, .offcanvas__lang-selected-lang, .offcanvas__lang-selected-lang:after, .profile__main-thumb-edit label, .profile__tab .tp-tab-line, .shop-mega-menu-img img, .tp-accordion .accordion-button .tp-accordion-plus, .tp-accordion .accordion-button .tp-accordion-plus:after, .tp-accordion .accordion-button .tp-accordion-plus:before, .tp-blog-meta-2 a:after, .tp-blog-thumb-2 img, .tp-cart-checkout-shipping-option label:after, .tp-cart-checkout-shipping-option label:before, .tp-cart-minus, .tp-cart-plus, .tp-category-btn-2, .tp-category-btn-3, .tp-category-content-2 span, .tp-category-content-2:after, .tp-category-menu nav ul li a span, .tp-category-menu nav ul li.has-dropdown>a:not(.mega-menu-title):after, .tp-category-menu nav ul li:after, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-category-price-4, .tp-category-thumb-3:after, .tp-category-thumb-3:before, .tp-category-thumb-5, .tp-category-title-2, .tp-collection-hotspot-content, .tp-contact-btn, .tp-contact-input-eye span, .tp-coupon-info-details span, .tp-cta-thumb img, .tp-footer-widget-content ul li a:after, .tp-header-side-menu ul li .mega-menu, .tp-header-side-menu ul li .mega-menu .mega-menu-brand a img, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-history-nav-year:after, .tp-instagram-icon, .tp-instagram-icon-2, .tp-instagram-item-2:after, .tp-instagram-item:after, .tp-link-btn-2:after, .tp-link-btn-2:before, .tp-link-btn-line-2:after, .tp-link-btn-line:after, .tp-login-forgot a:after, .tp-login-input-eye span, .tp-login-mail:after, .tp-login-top p a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-mobile-menu, .tp-postbox-details-input-eye span, .tp-product-action, .tp-product-action-2, .tp-product-add-cart-btn-large-wrapper, .tp-product-category-thumb a img, .tp-product-details-review-input-eye span, .tp-product-details-tab-line, .tp-product-details-thumb-wrapper .nav-tabs .nav-link:after, .tp-product-list-thumb a img, .tp-product-sm-item-5, .tp-product-sm-thumb-5 img, .tp-product-tab-2 .nav-tabs .nav-link .tp-product-tab-tooltip, .tp-product-tab-line, .tp-product-tag-2 a:after, .tp-product-thumb img, .tp-product-thumb-2 img, .tp-product-tooltip, .tp-profile-input-eye span, .tp-pulse-border:after, .tp-pulse-border:before, .tp-return-customer-forgot a:after, .tp-search-area, .tp-shop-widget-categories ul li a span, .tp-shop-widget-categories ul li a:after, .tp-shop-widget-checkbox-circle-number, .tp-swiper-dot .swiper-pagination-bullet, .tp-swiper-dot-border .swiper-pagination-bullet, .tp-swiper-scrollbar, .tp-tab-line, .tp-work-icon span, .tp-work-item, .transition-3, a, button, input, li, p, select, textarea {
+    transition: all .3s ease-out 0s;
+}
+[type=button]:not(:disabled), [type=reset]:not(:disabled), [type=submit]:not(:disabled), button:not(:disabled) {
+    cursor: pointer;
+}
+a, button {
+    background: transparent;
+    border: none;
+    color: inherit;
+    outline: none;
+}
+[type=button], [type=reset], [type=submit], button {
+    -webkit-appearance: button;
+}
+button, select {
+    text-transform: none;
+}
+button, input, optgroup, select, textarea {
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    margin: 0;
+}
+button {
+    border-radius: 0;
+}
+.fa-regular, .far {
+    font-family: Font Awesome\ 6 Pro;
+    font-weight: 400;
+}
+.fa, .fa-brands, .fa-duotone, .fa-light, .fa-regular, .fa-solid, .fa-thin, .fab, .fad, .fal, .far, .fas, .fat {
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+    display: var(--fa-display, inline-block);
+    font-style: normal;
+    font-variant: normal;
+    line-height: 1;
+    text-rendering: auto;
+}
+.tp-category-mobile-menu ul li .tp-mega-menu, .tp-category-mobile-menu ul li .tp-submenu {
+    box-shadow: none;
+    display: none;
+    min-width: 100%;
+    opacity: 1;
+    padding: 0;
+    position: static;
+    visibility: visible;
+}
+.tp-category-mobile-menu ul li ul {
+    padding: 0;
+}
+.tp-category-mobile-menu * li, .tp-category-mobile-menu * ul {
+    transition: none !important;
+}
+.tp-category-mobile-menu ul {
+    box-shadow: none;
+    padding: 15px 0 0;
+    position: static;
+}
+ol ol, ol ul, ul ol, ul ul {
+    margin-bottom: 0;
+}
+ul {
+    margin: 0;
+    padding: 0;
+}
+dl, ol, ul {
+    margin-bottom: 1rem;
+    margin-top: 0;
+}
+ol, ul {
+    padding-left: 2rem;
+}
+.tp-category-mobile-menu ul li .tp-mega-menu li, .tp-category-mobile-menu ul li .tp-submenu li {
+    display: block;
+    float: none;
+    padding: 0;
+    width: 100%;
+}
+
+.tp-category-mobile-menu ul li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+    width: 100%;
+}
+.tp-category-mobile-menu * li, .tp-category-mobile-menu * ul {
+    transition: none !important;
+}
+.tp-category-mobile-menu ul li .tp-mega-menu li, .tp-category-mobile-menu ul li .tp-submenu li {
+    display: block;
+    float: none;
+    padding: 0;
+    width: 100%;
+}
+
+.tp-category-mobile-menu ul li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+    width: 100%;
+}
+.tp-category-mobile-menu * li, .tp-category-mobile-menu * ul {
+    transition: none !important;
+}
+.tp-category-mobile-menu ul li .tp-mega-menu li, .tp-category-mobile-menu ul li .tp-submenu li {
+    display: block;
+    float: none;
+    padding: 0;
+    width: 100%;
+}
+.tp-category-mobile-menu ul li:last-child {
+    border-bottom: 0;
+}
+.tp-category-mobile-menu ul li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+    width: 100%;
+}
+.tp-category-mobile-menu * li, .tp-category-mobile-menu * ul {
+    transition: none !important;
+}
+.tp-category-mobile-menu ul li:not(:last-child) a {
+    border-bottom: 1px solid rgba(1, 15, 28, .1);
+}
+.tp-category-mobile-menu ul li a {
+    color: var(--tp-common-black);
+    display: block;
+    font-size: 16px;
+    padding: 10px 20px 10px 0;
+    position: relative;
+}
+
+.pointer {
+    cursor: pointer;
+}
+a, button {
+    background: transparent;
+    border: none;
+    color: inherit;
+    outline: none;
+}
+a {
+    text-decoration: none;
+}
+.back-to-top-wrapper, .home-menu-thumb, .home-menu-thumb:after, .main-menu>nav>ul>li .tp-mega-menu, .main-menu>nav>ul>li.has-dropdown>a:after, .main-menu>nav>ul>li>.tp-submenu, .main-menu>nav>ul>li>.tp-submenu li.has-dropdown>a:after, .main-menu>nav>ul>li>a:before, .mean-container .mean-nav ul li>a.mean-expand i, .offcanvas__categoryssss ul li .mega-menu, .offcanvas__categoryssss ul li .mega-menu .mega-menu-brand a img, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .offcanvas__currency-list, .offcanvas__currency-selected-currency, .offcanvas__currency-selected-currency:after, .offcanvas__currency-selected-lang, .offcanvas__currency-selected-lang:after, .offcanvas__lang-list, .offcanvas__lang-selected-currency, .offcanvas__lang-selected-currency:after, .offcanvas__lang-selected-lang, .offcanvas__lang-selected-lang:after, .profile__main-thumb-edit label, .profile__tab .tp-tab-line, .shop-mega-menu-img img, .tp-accordion .accordion-button .tp-accordion-plus, .tp-accordion .accordion-button .tp-accordion-plus:after, .tp-accordion .accordion-button .tp-accordion-plus:before, .tp-blog-meta-2 a:after, .tp-blog-thumb-2 img, .tp-cart-checkout-shipping-option label:after, .tp-cart-checkout-shipping-option label:before, .tp-cart-minus, .tp-cart-plus, .tp-category-btn-2, .tp-category-btn-3, .tp-category-content-2 span, .tp-category-content-2:after, .tp-category-menu nav ul li a span, .tp-category-menu nav ul li.has-dropdown>a:not(.mega-menu-title):after, .tp-category-menu nav ul li:after, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-category-price-4, .tp-category-thumb-3:after, .tp-category-thumb-3:before, .tp-category-thumb-5, .tp-category-title-2, .tp-collection-hotspot-content, .tp-contact-btn, .tp-contact-input-eye span, .tp-coupon-info-details span, .tp-cta-thumb img, .tp-footer-widget-content ul li a:after, .tp-header-side-menu ul li .mega-menu, .tp-header-side-menu ul li .mega-menu .mega-menu-brand a img, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-history-nav-year:after, .tp-instagram-icon, .tp-instagram-icon-2, .tp-instagram-item-2:after, .tp-instagram-item:after, .tp-link-btn-2:after, .tp-link-btn-2:before, .tp-link-btn-line-2:after, .tp-link-btn-line:after, .tp-login-forgot a:after, .tp-login-input-eye span, .tp-login-mail:after, .tp-login-top p a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-mobile-menu, .tp-postbox-details-input-eye span, .tp-product-action, .tp-product-action-2, .tp-product-add-cart-btn-large-wrapper, .tp-product-category-thumb a img, .tp-product-details-review-input-eye span, .tp-product-details-tab-line, .tp-product-details-thumb-wrapper .nav-tabs .nav-link:after, .tp-product-list-thumb a img, .tp-product-sm-item-5, .tp-product-sm-thumb-5 img, .tp-product-tab-2 .nav-tabs .nav-link .tp-product-tab-tooltip, .tp-product-tab-line, .tp-product-tag-2 a:after, .tp-product-thumb img, .tp-product-thumb-2 img, .tp-product-tooltip, .tp-profile-input-eye span, .tp-pulse-border:after, .tp-pulse-border:before, .tp-return-customer-forgot a:after, .tp-search-area, .tp-shop-widget-categories ul li a span, .tp-shop-widget-categories ul li a:after, .tp-shop-widget-checkbox-circle-number, .tp-swiper-dot .swiper-pagination-bullet, .tp-swiper-dot-border .swiper-pagination-bullet, .tp-swiper-scrollbar, .tp-tab-line, .tp-work-icon span, .tp-work-item, .transition-3, a, button, input, li, p, select, textarea {
+    transition: all .3s ease-out 0s;
+}
+.tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn {
+    border: 1px solid rgba(1, 15, 28, .12);
+    color: #7f8387;
+    font-size: 16px;
+    height: 30px;
+    line-height: 28px;
+    position: absolute;
+    right: 0;
+    text-align: center;
+    top: 50%;
+    transition: background-color .3s ease-in-out, border-color .3s ease-in-out, color .3s ease-in-out;
+    width: 30px;
+    z-index: 1;
+}
+
+.breadcrumb__list span:not(:last-child):after, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-collection-countdown .tp-product-countdown ul li:not(:last-child):after, .tp-feature-border-5 .row [class*=col-] .tp-feature-item-5:after, .tp-featured-slider-arrow button:not(:last-child):after, .tp-header-search-input-5 span, .tp-header-search-input-box-5 button, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-offcanvas-category-toggle:after, .tp-postbox-details-meta span:not(:last-child):after, .tp-product-tab-2 .nav-tabs .nav-link:not(:first-child):after, .tp-sidebar-search-input button, .tp-testimonial-arrow-5 button:not(:last-child):after {
+    transform: translateY(-50%);
+}
+.offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-collection-countdown .tp-product-countdown ul li:not(:last-child):after, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-offcanvas-category-toggle:after {
+    font-family: var(--tp-ff-fontawesome);
+}
+.back-to-top-wrapper, .home-menu-thumb, .home-menu-thumb:after, .main-menu>nav>ul>li .tp-mega-menu, .main-menu>nav>ul>li.has-dropdown>a:after, .main-menu>nav>ul>li>.tp-submenu, .main-menu>nav>ul>li>.tp-submenu li.has-dropdown>a:after, .main-menu>nav>ul>li>a:before, .mean-container .mean-nav ul li>a.mean-expand i, .offcanvas__categoryssss ul li .mega-menu, .offcanvas__categoryssss ul li .mega-menu .mega-menu-brand a img, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .offcanvas__currency-list, .offcanvas__currency-selected-currency, .offcanvas__currency-selected-currency:after, .offcanvas__currency-selected-lang, .offcanvas__currency-selected-lang:after, .offcanvas__lang-list, .offcanvas__lang-selected-currency, .offcanvas__lang-selected-currency:after, .offcanvas__lang-selected-lang, .offcanvas__lang-selected-lang:after, .profile__main-thumb-edit label, .profile__tab .tp-tab-line, .shop-mega-menu-img img, .tp-accordion .accordion-button .tp-accordion-plus, .tp-accordion .accordion-button .tp-accordion-plus:after, .tp-accordion .accordion-button .tp-accordion-plus:before, .tp-blog-meta-2 a:after, .tp-blog-thumb-2 img, .tp-cart-checkout-shipping-option label:after, .tp-cart-checkout-shipping-option label:before, .tp-cart-minus, .tp-cart-plus, .tp-category-btn-2, .tp-category-btn-3, .tp-category-content-2 span, .tp-category-content-2:after, .tp-category-menu nav ul li a span, .tp-category-menu nav ul li.has-dropdown>a:not(.mega-menu-title):after, .tp-category-menu nav ul li:after, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-category-price-4, .tp-category-thumb-3:after, .tp-category-thumb-3:before, .tp-category-thumb-5, .tp-category-title-2, .tp-collection-hotspot-content, .tp-contact-btn, .tp-contact-input-eye span, .tp-coupon-info-details span, .tp-cta-thumb img, .tp-footer-widget-content ul li a:after, .tp-header-side-menu ul li .mega-menu, .tp-header-side-menu ul li .mega-menu .mega-menu-brand a img, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-history-nav-year:after, .tp-instagram-icon, .tp-instagram-icon-2, .tp-instagram-item-2:after, .tp-instagram-item:after, .tp-link-btn-2:after, .tp-link-btn-2:before, .tp-link-btn-line-2:after, .tp-link-btn-line:after, .tp-login-forgot a:after, .tp-login-input-eye span, .tp-login-mail:after, .tp-login-top p a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-mobile-menu, .tp-postbox-details-input-eye span, .tp-product-action, .tp-product-action-2, .tp-product-add-cart-btn-large-wrapper, .tp-product-category-thumb a img, .tp-product-details-review-input-eye span, .tp-product-details-tab-line, .tp-product-details-thumb-wrapper .nav-tabs .nav-link:after, .tp-product-list-thumb a img, .tp-product-sm-item-5, .tp-product-sm-thumb-5 img, .tp-product-tab-2 .nav-tabs .nav-link .tp-product-tab-tooltip, .tp-product-tab-line, .tp-product-tag-2 a:after, .tp-product-thumb img, .tp-product-thumb-2 img, .tp-product-tooltip, .tp-profile-input-eye span, .tp-pulse-border:after, .tp-pulse-border:before, .tp-return-customer-forgot a:after, .tp-search-area, .tp-shop-widget-categories ul li a span, .tp-shop-widget-categories ul li a:after, .tp-shop-widget-checkbox-circle-number, .tp-swiper-dot .swiper-pagination-bullet, .tp-swiper-dot-border .swiper-pagination-bullet, .tp-swiper-scrollbar, .tp-tab-line, .tp-work-icon span, .tp-work-item, .transition-3, a, button, input, li, p, select, textarea {
+    transition: all .3s ease-out 0s;
+}
+[type=button]:not(:disabled), [type=reset]:not(:disabled), [type=submit]:not(:disabled), button:not(:disabled) {
+    cursor: pointer;
+}
+a, button {
+    background: transparent;
+    border: none;
+    color: inherit;
+    outline: none;
+}
+
+button, select {
+    text-transform: none;
+}
+button, input, optgroup, select, textarea {
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    margin: 0;
+}
+button {
+    border-radius: 0;
+}
+.back-to-top-wrapper, .home-menu-thumb, .home-menu-thumb:after, .main-menu>nav>ul>li .tp-mega-menu, .main-menu>nav>ul>li.has-dropdown>a:after, .main-menu>nav>ul>li>.tp-submenu, .main-menu>nav>ul>li>.tp-submenu li.has-dropdown>a:after, .main-menu>nav>ul>li>a:before, .mean-container .mean-nav ul li>a.mean-expand i, .offcanvas__categoryssss ul li .mega-menu, .offcanvas__categoryssss ul li .mega-menu .mega-menu-brand a img, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .offcanvas__currency-list, .offcanvas__currency-selected-currency, .offcanvas__currency-selected-currency:after, .offcanvas__currency-selected-lang, .offcanvas__currency-selected-lang:after, .offcanvas__lang-list, .offcanvas__lang-selected-currency, .offcanvas__lang-selected-currency:after, .offcanvas__lang-selected-lang, .offcanvas__lang-selected-lang:after, .profile__main-thumb-edit label, .profile__tab .tp-tab-line, .shop-mega-menu-img img, .tp-accordion .accordion-button .tp-accordion-plus, .tp-accordion .accordion-button .tp-accordion-plus:after, .tp-accordion .accordion-button .tp-accordion-plus:before, .tp-blog-meta-2 a:after, .tp-blog-thumb-2 img, .tp-cart-checkout-shipping-option label:after, .tp-cart-checkout-shipping-option label:before, .tp-cart-minus, .tp-cart-plus, .tp-category-btn-2, .tp-category-btn-3, .tp-category-content-2 span, .tp-category-content-2:after, .tp-category-menu nav ul li a span, .tp-category-menu nav ul li.has-dropdown>a:not(.mega-menu-title):after, .tp-category-menu nav ul li:after, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-category-price-4, .tp-category-thumb-3:after, .tp-category-thumb-3:before, .tp-category-thumb-5, .tp-category-title-2, .tp-collection-hotspot-content, .tp-contact-btn, .tp-contact-input-eye span, .tp-coupon-info-details span, .tp-cta-thumb img, .tp-footer-widget-content ul li a:after, .tp-header-side-menu ul li .mega-menu, .tp-header-side-menu ul li .mega-menu .mega-menu-brand a img, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-history-nav-year:after, .tp-instagram-icon, .tp-instagram-icon-2, .tp-instagram-item-2:after, .tp-instagram-item:after, .tp-link-btn-2:after, .tp-link-btn-2:before, .tp-link-btn-line-2:after, .tp-link-btn-line:after, .tp-login-forgot a:after, .tp-login-input-eye span, .tp-login-mail:after, .tp-login-top p a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-mobile-menu, .tp-postbox-details-input-eye span, .tp-product-action, .tp-product-action-2, .tp-product-add-cart-btn-large-wrapper, .tp-product-category-thumb a img, .tp-product-details-review-input-eye span, .tp-product-details-tab-line, .tp-product-details-thumb-wrapper .nav-tabs .nav-link:after, .tp-product-list-thumb a img, .tp-product-sm-item-5, .tp-product-sm-thumb-5 img, .tp-product-tab-2 .nav-tabs .nav-link .tp-product-tab-tooltip, .tp-product-tab-line, .tp-product-tag-2 a:after, .tp-product-thumb img, .tp-product-thumb-2 img, .tp-product-tooltip, .tp-profile-input-eye span, .tp-pulse-border:after, .tp-pulse-border:before, .tp-return-customer-forgot a:after, .tp-search-area, .tp-shop-widget-categories ul li a span, .tp-shop-widget-categories ul li a:after, .tp-shop-widget-checkbox-circle-number, .tp-swiper-dot .swiper-pagination-bullet, .tp-swiper-dot-border .swiper-pagination-bullet, .tp-swiper-scrollbar, .tp-tab-line, .tp-work-icon span, .tp-work-item, .transition-3, a, button, input, li, p, select, textarea {
+    transition: all .3s ease-out 0s;
+}
+.fa-regular, .far {
+    font-family: Font Awesome\ 6 Pro;
+    font-weight: 400;
+}
+.fa, .fa-brands, .fa-duotone, .fa-light, .fa-regular, .fa-solid, .fa-thin, .fab, .fad, .fal, .far, .fas, .fat {
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+    display: var(--fa-display, inline-block);
+    font-style: normal;
+    font-variant: normal;
+    line-height: 1;
+    text-rendering: auto;
+}
+.tp-category-mobile-menu ul li .tp-mega-menu, .tp-category-mobile-menu ul li .tp-submenu {
+    box-shadow: none;
+    display: none;
+    min-width: 100%;
+    opacity: 1;
+    padding: 0;
+    position: static;
+    visibility: visible;
+}
+.tp-category-mobile-menu ul li ul {
+    padding: 0;
+}
+.tp-category-mobile-menu * li, .tp-category-mobile-menu * ul {
+    transition: none !important;
+}
+.tp-category-mobile-menu ul {
+    box-shadow: none;
+    padding: 15px 0 0;
+    position: static;
+}
+ol ol, ol ul, ul ol, ul ul {
+    margin-bottom: 0;
+}
+ul {
+    margin: 0;
+    padding: 0;
+}
+dl, ol, ul {
+    margin-bottom: 1rem;
+    margin-top: 0;
+}
+ol, ul {
+    padding-left: 2rem;
+}
+.tp-category-mobile-menu ul li .tp-mega-menu li, .tp-category-mobile-menu ul li .tp-submenu li {
+    display: block;
+    float: none;
+    padding: 0;
+    width: 100%;
+}
+.tp-category-mobile-menu ul li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+    width: 100%;
+}
+.tp-category-mobile-menu * li, .tp-category-mobile-menu * ul {
+    transition: none !important;
+}
+.tp-category-mobile-menu ul li:not(:last-child) a {
+    border-bottom: 1px solid rgba(1, 15, 28, .1);
+}
+.tp-category-mobile-menu ul li ul li a {
+    margin-left: auto;
+    padding: 10px 20px 10px 0;
+    text-shadow: none !important;
+    visibility: visible;
+    width: 93%;
+}
+.tp-category-mobile-menu ul li a {
+    color: var(--tp-common-black);
+    display: block;
+    font-size: 16px;
+    padding: 10px 20px 10px 0;
+    position: relative;
+}
+.pointer {
+    cursor: pointer;
+}
+a, button {
+    background: transparent;
+    border: none;
+    color: inherit;
+    outline: none;
+}
+a {
+    text-decoration: none;
+}
+.back-to-top-wrapper, .home-menu-thumb, .home-menu-thumb:after, .main-menu>nav>ul>li .tp-mega-menu, .main-menu>nav>ul>li.has-dropdown>a:after, .main-menu>nav>ul>li>.tp-submenu, .main-menu>nav>ul>li>.tp-submenu li.has-dropdown>a:after, .main-menu>nav>ul>li>a:before, .mean-container .mean-nav ul li>a.mean-expand i, .offcanvas__categoryssss ul li .mega-menu, .offcanvas__categoryssss ul li .mega-menu .mega-menu-brand a img, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .offcanvas__currency-list, .offcanvas__currency-selected-currency, .offcanvas__currency-selected-currency:after, .offcanvas__currency-selected-lang, .offcanvas__currency-selected-lang:after, .offcanvas__lang-list, .offcanvas__lang-selected-currency, .offcanvas__lang-selected-currency:after, .offcanvas__lang-selected-lang, .offcanvas__lang-selected-lang:after, .profile__main-thumb-edit label, .profile__tab .tp-tab-line, .shop-mega-menu-img img, .tp-accordion .accordion-button .tp-accordion-plus, .tp-accordion .accordion-button .tp-accordion-plus:after, .tp-accordion .accordion-button .tp-accordion-plus:before, .tp-blog-meta-2 a:after, .tp-blog-thumb-2 img, .tp-cart-checkout-shipping-option label:after, .tp-cart-checkout-shipping-option label:before, .tp-cart-minus, .tp-cart-plus, .tp-category-btn-2, .tp-category-btn-3, .tp-category-content-2 span, .tp-category-content-2:after, .tp-category-menu nav ul li a span, .tp-category-menu nav ul li.has-dropdown>a:not(.mega-menu-title):after, .tp-category-menu nav ul li:after, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-category-price-4, .tp-category-thumb-3:after, .tp-category-thumb-3:before, .tp-category-thumb-5, .tp-category-title-2, .tp-collection-hotspot-content, .tp-contact-btn, .tp-contact-input-eye span, .tp-coupon-info-details span, .tp-cta-thumb img, .tp-footer-widget-content ul li a:after, .tp-header-side-menu ul li .mega-menu, .tp-header-side-menu ul li .mega-menu .mega-menu-brand a img, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-history-nav-year:after, .tp-instagram-icon, .tp-instagram-icon-2, .tp-instagram-item-2:after, .tp-instagram-item:after, .tp-link-btn-2:after, .tp-link-btn-2:before, .tp-link-btn-line-2:after, .tp-link-btn-line:after, .tp-login-forgot a:after, .tp-login-input-eye span, .tp-login-mail:after, .tp-login-top p a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-mobile-menu, .tp-postbox-details-input-eye span, .tp-product-action, .tp-product-action-2, .tp-product-add-cart-btn-large-wrapper, .tp-product-category-thumb a img, .tp-product-details-review-input-eye span, .tp-product-details-tab-line, .tp-product-details-thumb-wrapper .nav-tabs .nav-link:after, .tp-product-list-thumb a img, .tp-product-sm-item-5, .tp-product-sm-thumb-5 img, .tp-product-tab-2 .nav-tabs .nav-link .tp-product-tab-tooltip, .tp-product-tab-line, .tp-product-tag-2 a:after, .tp-product-thumb img, .tp-product-thumb-2 img, .tp-product-tooltip, .tp-profile-input-eye span, .tp-pulse-border:after, .tp-pulse-border:before, .tp-return-customer-forgot a:after, .tp-search-area, .tp-shop-widget-categories ul li a span, .tp-shop-widget-categories ul li a:after, .tp-shop-widget-checkbox-circle-number, .tp-swiper-dot .swiper-pagination-bullet, .tp-swiper-dot-border .swiper-pagination-bullet, .tp-swiper-scrollbar, .tp-tab-line, .tp-work-icon span, .tp-work-item, .transition-3, a, button, input, li, p, select, textarea {
+    transition: all .3s ease-out 0s;
+}
+
+.tp-category-mobile-menu ul li .tp-mega-menu li, .tp-category-mobile-menu ul li .tp-submenu li {
+    display: block;
+    float: none;
+    padding: 0;
+    width: 100%;
+}
+.tp-category-mobile-menu ul li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+    width: 100%;
+}
+.tp-category-mobile-menu * li, .tp-category-mobile-menu * ul {
+    transition: none !important;
+}
+.tp-category-mobile-menu ul li:not(:last-child) a {
+    border-bottom: 1px solid rgba(1, 15, 28, .1);
+}
+.tp-category-mobile-menu ul li ul li a {
+    margin-left: auto;
+    padding: 10px 20px 10px 0;
+    text-shadow: none !important;
+    visibility: visible;
+    width: 93%;
+}
+.tp-category-mobile-menu ul li a {
+    color: var(--tp-common-black);
+    display: block;
+    font-size: 16px;
+    padding: 10px 20px 10px 0;
+    position: relative;
+}
+.pointer {
+    cursor: pointer;
+}
+a, button {
+    background: transparent;
+    border: none;
+    color: inherit;
+    outline: none;
+}
+a {
+    text-decoration: none;
+}
+.back-to-top-wrapper, .home-menu-thumb, .home-menu-thumb:after, .main-menu>nav>ul>li .tp-mega-menu, .main-menu>nav>ul>li.has-dropdown>a:after, .main-menu>nav>ul>li>.tp-submenu, .main-menu>nav>ul>li>.tp-submenu li.has-dropdown>a:after, .main-menu>nav>ul>li>a:before, .mean-container .mean-nav ul li>a.mean-expand i, .offcanvas__categoryssss ul li .mega-menu, .offcanvas__categoryssss ul li .mega-menu .mega-menu-brand a img, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .offcanvas__currency-list, .offcanvas__currency-selected-currency, .offcanvas__currency-selected-currency:after, .offcanvas__currency-selected-lang, .offcanvas__currency-selected-lang:after, .offcanvas__lang-list, .offcanvas__lang-selected-currency, .offcanvas__lang-selected-currency:after, .offcanvas__lang-selected-lang, .offcanvas__lang-selected-lang:after, .profile__main-thumb-edit label, .profile__tab .tp-tab-line, .shop-mega-menu-img img, .tp-accordion .accordion-button .tp-accordion-plus, .tp-accordion .accordion-button .tp-accordion-plus:after, .tp-accordion .accordion-button .tp-accordion-plus:before, .tp-blog-meta-2 a:after, .tp-blog-thumb-2 img, .tp-cart-checkout-shipping-option label:after, .tp-cart-checkout-shipping-option label:before, .tp-cart-minus, .tp-cart-plus, .tp-category-btn-2, .tp-category-btn-3, .tp-category-content-2 span, .tp-category-content-2:after, .tp-category-menu nav ul li a span, .tp-category-menu nav ul li.has-dropdown>a:not(.mega-menu-title):after, .tp-category-menu nav ul li:after, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-category-price-4, .tp-category-thumb-3:after, .tp-category-thumb-3:before, .tp-category-thumb-5, .tp-category-title-2, .tp-collection-hotspot-content, .tp-contact-btn, .tp-contact-input-eye span, .tp-coupon-info-details span, .tp-cta-thumb img, .tp-footer-widget-content ul li a:after, .tp-header-side-menu ul li .mega-menu, .tp-header-side-menu ul li .mega-menu .mega-menu-brand a img, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-history-nav-year:after, .tp-instagram-icon, .tp-instagram-icon-2, .tp-instagram-item-2:after, .tp-instagram-item:after, .tp-link-btn-2:after, .tp-link-btn-2:before, .tp-link-btn-line-2:after, .tp-link-btn-line:after, .tp-login-forgot a:after, .tp-login-input-eye span, .tp-login-mail:after, .tp-login-top p a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-mobile-menu, .tp-postbox-details-input-eye span, .tp-product-action, .tp-product-action-2, .tp-product-add-cart-btn-large-wrapper, .tp-product-category-thumb a img, .tp-product-details-review-input-eye span, .tp-product-details-tab-line, .tp-product-details-thumb-wrapper .nav-tabs .nav-link:after, .tp-product-list-thumb a img, .tp-product-sm-item-5, .tp-product-sm-thumb-5 img, .tp-product-tab-2 .nav-tabs .nav-link .tp-product-tab-tooltip, .tp-product-tab-line, .tp-product-tag-2 a:after, .tp-product-thumb img, .tp-product-thumb-2 img, .tp-product-tooltip, .tp-profile-input-eye span, .tp-pulse-border:after, .tp-pulse-border:before, .tp-return-customer-forgot a:after, .tp-search-area, .tp-shop-widget-categories ul li a span, .tp-shop-widget-categories ul li a:after, .tp-shop-widget-checkbox-circle-number, .tp-swiper-dot .swiper-pagination-bullet, .tp-swiper-dot-border .swiper-pagination-bullet, .tp-swiper-scrollbar, .tp-tab-line, .tp-work-icon span, .tp-work-item, .transition-3, a, button, input, li, p, select, textarea {
+    transition: all .3s ease-out 0s;
+}
+a {
+    color: rgba(var(--bs-link-color-rgb), var(--bs-link-opacity, 1));
+    text-decoration: underline;
+}
+.tp-category-mobile-menu ul li .tp-mega-menu li, .tp-category-mobile-menu ul li .tp-submenu li {
+    display: block;
+    float: none;
+    padding: 0;
+    width: 100%;
+}
+.tp-category-mobile-menu ul li:last-child {
+    border-bottom: 0;
+}
+.tp-category-mobile-menu ul li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+    width: 100%;
+}
+.tp-category-mobile-menu * li, .tp-category-mobile-menu * ul {
+    transition: none !important;
+}
+.tp-category-mobile-menu ul li:not(:last-child) a {
+    border-bottom: 1px solid rgba(1, 15, 28, .1);
+}
+
+.tp-category-mobile-menu ul li ul li a {
+    margin-left: auto;
+    padding: 10px 20px 10px 0;
+    text-shadow: none !important;
+    visibility: visible;
+    width: 93%;
+}
+.tp-category-mobile-menu ul li a {
+    color: var(--tp-common-black);
+    display: block;
+    font-size: 16px;
+    padding: 10px 20px 10px 0;
+    position: relative;
+}
+.pointer {
+    cursor: pointer;
+}
+a, button {
+    background: transparent;
+    border: none;
+    color: inherit;
+    outline: none;
+}
+a {
+    text-decoration: none;
+}
+.back-to-top-wrapper, .home-menu-thumb, .home-menu-thumb:after, .main-menu>nav>ul>li .tp-mega-menu, .main-menu>nav>ul>li.has-dropdown>a:after, .main-menu>nav>ul>li>.tp-submenu, .main-menu>nav>ul>li>.tp-submenu li.has-dropdown>a:after, .main-menu>nav>ul>li>a:before, .mean-container .mean-nav ul li>a.mean-expand i, .offcanvas__categoryssss ul li .mega-menu, .offcanvas__categoryssss ul li .mega-menu .mega-menu-brand a img, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .offcanvas__currency-list, .offcanvas__currency-selected-currency, .offcanvas__currency-selected-currency:after, .offcanvas__currency-selected-lang, .offcanvas__currency-selected-lang:after, .offcanvas__lang-list, .offcanvas__lang-selected-currency, .offcanvas__lang-selected-currency:after, .offcanvas__lang-selected-lang, .offcanvas__lang-selected-lang:after, .profile__main-thumb-edit label, .profile__tab .tp-tab-line, .shop-mega-menu-img img, .tp-accordion .accordion-button .tp-accordion-plus, .tp-accordion .accordion-button .tp-accordion-plus:after, .tp-accordion .accordion-button .tp-accordion-plus:before, .tp-blog-meta-2 a:after, .tp-blog-thumb-2 img, .tp-cart-checkout-shipping-option label:after, .tp-cart-checkout-shipping-option label:before, .tp-cart-minus, .tp-cart-plus, .tp-category-btn-2, .tp-category-btn-3, .tp-category-content-2 span, .tp-category-content-2:after, .tp-category-menu nav ul li a span, .tp-category-menu nav ul li.has-dropdown>a:not(.mega-menu-title):after, .tp-category-menu nav ul li:after, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-category-price-4, .tp-category-thumb-3:after, .tp-category-thumb-3:before, .tp-category-thumb-5, .tp-category-title-2, .tp-collection-hotspot-content, .tp-contact-btn, .tp-contact-input-eye span, .tp-coupon-info-details span, .tp-cta-thumb img, .tp-footer-widget-content ul li a:after, .tp-header-side-menu ul li .mega-menu, .tp-header-side-menu ul li .mega-menu .mega-menu-brand a img, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-history-nav-year:after, .tp-instagram-icon, .tp-instagram-icon-2, .tp-instagram-item-2:after, .tp-instagram-item:after, .tp-link-btn-2:after, .tp-link-btn-2:before, .tp-link-btn-line-2:after, .tp-link-btn-line:after, .tp-login-forgot a:after, .tp-login-input-eye span, .tp-login-mail:after, .tp-login-top p a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-mobile-menu, .tp-postbox-details-input-eye span, .tp-product-action, .tp-product-action-2, .tp-product-add-cart-btn-large-wrapper, .tp-product-category-thumb a img, .tp-product-details-review-input-eye span, .tp-product-details-tab-line, .tp-product-details-thumb-wrapper .nav-tabs .nav-link:after, .tp-product-list-thumb a img, .tp-product-sm-item-5, .tp-product-sm-thumb-5 img, .tp-product-tab-2 .nav-tabs .nav-link .tp-product-tab-tooltip, .tp-product-tab-line, .tp-product-tag-2 a:after, .tp-product-thumb img, .tp-product-thumb-2 img, .tp-product-tooltip, .tp-profile-input-eye span, .tp-pulse-border:after, .tp-pulse-border:before, .tp-return-customer-forgot a:after, .tp-search-area, .tp-shop-widget-categories ul li a span, .tp-shop-widget-categories ul li a:after, .tp-shop-widget-checkbox-circle-number, .tp-swiper-dot .swiper-pagination-bullet, .tp-swiper-dot-border .swiper-pagination-bullet, .tp-swiper-scrollbar, .tp-tab-line, .tp-work-icon span, .tp-work-item, .transition-3, a, button, input, li, p, select, textarea {
+    transition: all .3s ease-out 0s;
+}
+a {
+    color: rgba(var(--bs-link-color-rgb), var(--bs-link-opacity, 1));
+    text-decoration: underline;
+}
+.tp-category-mobile-menu ul li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+    width: 100%;
+}
+
+.tp-category-mobile-menu * li, .tp-category-mobile-menu * ul {
+    transition: none !important;
+}
+.tp-category-mobile-menu ul li:not(:last-child) a {
+    border-bottom: 1px solid rgba(1, 15, 28, .1);
+}
+.tp-category-mobile-menu ul li a {
+    color: var(--tp-common-black);
+    display: block;
+    font-size: 16px;
+    padding: 10px 20px 10px 0;
+    position: relative;
+}
+.pointer {
+    cursor: pointer;
+}
+a, button {
+    background: transparent;
+    border: none;
+    color: inherit;
+    outline: none;
+}
+a {
+    text-decoration: none;
+}
+.back-to-top-wrapper, .home-menu-thumb, .home-menu-thumb:after, .main-menu>nav>ul>li .tp-mega-menu, .main-menu>nav>ul>li.has-dropdown>a:after, .main-menu>nav>ul>li>.tp-submenu, .main-menu>nav>ul>li>.tp-submenu li.has-dropdown>a:after, .main-menu>nav>ul>li>a:before, .mean-container .mean-nav ul li>a.mean-expand i, .offcanvas__categoryssss ul li .mega-menu, .offcanvas__categoryssss ul li .mega-menu .mega-menu-brand a img, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .offcanvas__currency-list, .offcanvas__currency-selected-currency, .offcanvas__currency-selected-currency:after, .offcanvas__currency-selected-lang, .offcanvas__currency-selected-lang:after, .offcanvas__lang-list, .offcanvas__lang-selected-currency, .offcanvas__lang-selected-currency:after, .offcanvas__lang-selected-lang, .offcanvas__lang-selected-lang:after, .profile__main-thumb-edit label, .profile__tab .tp-tab-line, .shop-mega-menu-img img, .tp-accordion .accordion-button .tp-accordion-plus, .tp-accordion .accordion-button .tp-accordion-plus:after, .tp-accordion .accordion-button .tp-accordion-plus:before, .tp-blog-meta-2 a:after, .tp-blog-thumb-2 img, .tp-cart-checkout-shipping-option label:after, .tp-cart-checkout-shipping-option label:before, .tp-cart-minus, .tp-cart-plus, .tp-category-btn-2, .tp-category-btn-3, .tp-category-content-2 span, .tp-category-content-2:after, .tp-category-menu nav ul li a span, .tp-category-menu nav ul li.has-dropdown>a:not(.mega-menu-title):after, .tp-category-menu nav ul li:after, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-category-price-4, .tp-category-thumb-3:after, .tp-category-thumb-3:before, .tp-category-thumb-5, .tp-category-title-2, .tp-collection-hotspot-content, .tp-contact-btn, .tp-contact-input-eye span, .tp-coupon-info-details span, .tp-cta-thumb img, .tp-footer-widget-content ul li a:after, .tp-header-side-menu ul li .mega-menu, .tp-header-side-menu ul li .mega-menu .mega-menu-brand a img, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-history-nav-year:after, .tp-instagram-icon, .tp-instagram-icon-2, .tp-instagram-item-2:after, .tp-instagram-item:after, .tp-link-btn-2:after, .tp-link-btn-2:before, .tp-link-btn-line-2:after, .tp-link-btn-line:after, .tp-login-forgot a:after, .tp-login-input-eye span, .tp-login-mail:after, .tp-login-top p a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-mobile-menu, .tp-postbox-details-input-eye span, .tp-product-action, .tp-product-action-2, .tp-product-add-cart-btn-large-wrapper, .tp-product-category-thumb a img, .tp-product-details-review-input-eye span, .tp-product-details-tab-line, .tp-product-details-thumb-wrapper .nav-tabs .nav-link:after, .tp-product-list-thumb a img, .tp-product-sm-item-5, .tp-product-sm-thumb-5 img, .tp-product-tab-2 .nav-tabs .nav-link .tp-product-tab-tooltip, .tp-product-tab-line, .tp-product-tag-2 a:after, .tp-product-thumb img, .tp-product-thumb-2 img, .tp-product-tooltip, .tp-profile-input-eye span, .tp-pulse-border:after, .tp-pulse-border:before, .tp-return-customer-forgot a:after, .tp-search-area, .tp-shop-widget-categories ul li a span, .tp-shop-widget-categories ul li a:after, .tp-shop-widget-checkbox-circle-number, .tp-swiper-dot .swiper-pagination-bullet, .tp-swiper-dot-border .swiper-pagination-bullet, .tp-swiper-scrollbar, .tp-tab-line, .tp-work-icon span, .tp-work-item, .transition-3, a, button, input, li, p, select, textarea {
+    transition: all .3s ease-out 0s;
+}
+.tp-category-mobile-menu ul li img {
+    max-width: 100%;
+}
+
+img, svg {
+    vertical-align: middle;
+}
+.tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn {
+    border: 1px solid rgba(1, 15, 28, .12);
+    color: #7f8387;
+    font-size: 16px;
+    height: 30px;
+    line-height: 28px;
+    position: absolute;
+    right: 0;
+    text-align: center;
+    top: 50%;
+    transition: background-color .3s ease-in-out, border-color .3s ease-in-out, color .3s ease-in-out;
+    width: 30px;
+    z-index: 1;
+}
+
+.breadcrumb__list span:not(:last-child):after, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-collection-countdown .tp-product-countdown ul li:not(:last-child):after, .tp-feature-border-5 .row [class*=col-] .tp-feature-item-5:after, .tp-featured-slider-arrow button:not(:last-child):after, .tp-header-search-input-5 span, .tp-header-search-input-box-5 button, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-offcanvas-category-toggle:after, .tp-postbox-details-meta span:not(:last-child):after, .tp-product-tab-2 .nav-tabs .nav-link:not(:first-child):after, .tp-sidebar-search-input button, .tp-testimonial-arrow-5 button:not(:last-child):after {
+    transform: translateY(-50%);
+}
+.offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-collection-countdown .tp-product-countdown ul li:not(:last-child):after, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-offcanvas-category-toggle:after {
+    font-family: var(--tp-ff-fontawesome);
+}
+.back-to-top-wrapper, .home-menu-thumb, .home-menu-thumb:after, .main-menu>nav>ul>li .tp-mega-menu, .main-menu>nav>ul>li.has-dropdown>a:after, .main-menu>nav>ul>li>.tp-submenu, .main-menu>nav>ul>li>.tp-submenu li.has-dropdown>a:after, .main-menu>nav>ul>li>a:before, .mean-container .mean-nav ul li>a.mean-expand i, .offcanvas__categoryssss ul li .mega-menu, .offcanvas__categoryssss ul li .mega-menu .mega-menu-brand a img, .offcanvas__categoryssss ul li.has-dropdown>a .dropdown-toggle-btn, .offcanvas__currency-list, .offcanvas__currency-selected-currency, .offcanvas__currency-selected-currency:after, .offcanvas__currency-selected-lang, .offcanvas__currency-selected-lang:after, .offcanvas__lang-list, .offcanvas__lang-selected-currency, .offcanvas__lang-selected-currency:after, .offcanvas__lang-selected-lang, .offcanvas__lang-selected-lang:after, .profile__main-thumb-edit label, .profile__tab .tp-tab-line, .shop-mega-menu-img img, .tp-accordion .accordion-button .tp-accordion-plus, .tp-accordion .accordion-button .tp-accordion-plus:after, .tp-accordion .accordion-button .tp-accordion-plus:before, .tp-blog-meta-2 a:after, .tp-blog-thumb-2 img, .tp-cart-checkout-shipping-option label:after, .tp-cart-checkout-shipping-option label:before, .tp-cart-minus, .tp-cart-plus, .tp-category-btn-2, .tp-category-btn-3, .tp-category-content-2 span, .tp-category-content-2:after, .tp-category-menu nav ul li a span, .tp-category-menu nav ul li.has-dropdown>a:not(.mega-menu-title):after, .tp-category-menu nav ul li:after, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn, .tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-category-price-4, .tp-category-thumb-3:after, .tp-category-thumb-3:before, .tp-category-thumb-5, .tp-category-title-2, .tp-collection-hotspot-content, .tp-contact-btn, .tp-contact-input-eye span, .tp-coupon-info-details span, .tp-cta-thumb img, .tp-footer-widget-content ul li a:after, .tp-header-side-menu ul li .mega-menu, .tp-header-side-menu ul li .mega-menu .mega-menu-brand a img, .tp-header-side-menu ul li.has-dropdown>a:after, .tp-history-nav-year:after, .tp-instagram-icon, .tp-instagram-icon-2, .tp-instagram-item-2:after, .tp-instagram-item:after, .tp-link-btn-2:after, .tp-link-btn-2:before, .tp-link-btn-line-2:after, .tp-link-btn-line:after, .tp-login-forgot a:after, .tp-login-input-eye span, .tp-login-mail:after, .tp-login-top p a:after, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn, .tp-main-menu-mobile ul li.has-dropdown>a .dropdown-toggle-btn i, .tp-mobile-menu, .tp-postbox-details-input-eye span, .tp-product-action, .tp-product-action-2, .tp-product-add-cart-btn-large-wrapper, .tp-product-category-thumb a img, .tp-product-details-review-input-eye span, .tp-product-details-tab-line, .tp-product-details-thumb-wrapper .nav-tabs .nav-link:after, .tp-product-list-thumb a img, .tp-product-sm-item-5, .tp-product-sm-thumb-5 img, .tp-product-tab-2 .nav-tabs .nav-link .tp-product-tab-tooltip, .tp-product-tab-line, .tp-product-tag-2 a:after, .tp-product-thumb img, .tp-product-thumb-2 img, .tp-product-tooltip, .tp-profile-input-eye span, .tp-pulse-border:after, .tp-pulse-border:before, .tp-return-customer-forgot a:after, .tp-search-area, .tp-shop-widget-categories ul li a span, .tp-shop-widget-categories ul li a:after, .tp-shop-widget-checkbox-circle-number, .tp-swiper-dot .swiper-pagination-bullet, .tp-swiper-dot-border .swiper-pagination-bullet, .tp-swiper-scrollbar, .tp-tab-line, .tp-work-icon span, .tp-work-item, .transition-3, a, button, input, li, p, select, textarea {
+    transition: all .3s ease-out 0s;
+}
+[type=button]:not(:disabled), [type=reset]:not(:disabled), [type=submit]:not(:disabled), button:not(:disabled) {
+    cursor: pointer;
+}
+a, button {
+    background: transparent;
+    border: none;
+    color: inherit;
+    outline: none;
+}
+[type=button], [type=reset], [type=submit], button {
+    -webkit-appearance: button;
+}
+button, select {
+    text-transform: none;
+}
+button, input, optgroup, select, textarea {
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    margin: 0;
+}
+button {
+    border-radius: 0;
+}
+.fa-regular, .far {
+    font-family: Font Awesome\ 6 Pro;
+    font-weight: 400;
+}
+
+.tp-category-mobile-menu ul li .tp-mega-menu, .tp-category-mobile-menu ul li .tp-submenu {
+    box-shadow: none;
+    display: none;
+    min-width: 100%;
+    opacity: 1;
+    padding: 0;
+    position: static;
+    visibility: visible;
+}
+.tp-category-mobile-menu ul li .tp-mega-menu li, .tp-category-mobile-menu ul li .tp-submenu li {
+    display: block;
+    float: none;
+    padding: 0;
+    width: 100%;
+}
+.tp-category-mobile-menu ul li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+    width: 100%;
+}
+.tp-category-mobile-menu * li, .tp-category-mobile-menu * ul {
+    transition: none !important;
+}
+.tp-category-mobile-menu ul li:not(:last-child) a {
+    border-bottom: 1px solid rgba(1, 15, 28, .1);
+}
+
+.tp-category-mobile-menu ul li ul li a {
+    margin-left: auto;
+    padding: 10px 20px 10px 0;
+    text-shadow: none !important;
+    visibility: visible;
+    width: 93%;
+}
+.tp-category-mobile-menu ul li a {
+    color: var(--tp-common-black);
+    display: block;
+    font-size: 16px;
+    padding: 10px 20px 10px 0;
+    position: relative;
+}
+.pointer {
+    cursor: pointer;
+}
+a, button {
+    background: transparent;
+    border: none;
+    color: inherit;
+    outline: none;
+}
+a {
+    text-decoration: none;
+}
+.tp-category-mobile-menu ul li .tp-mega-menu li, .tp-category-mobile-menu ul li .tp-submenu li {
+    display: block;
+    float: none;
+    padding: 0;
+    width: 100%;
+}
+.tp-category-mobile-menu ul li:last-child {
+    border-bottom: 0;
+}
+.tp-category-mobile-menu ul li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+    width: 100%;
+}
+.tp-category-mobile-menu * li, .tp-category-mobile-menu * ul {
+    transition: none !important;
+}
+
+.tp-category-mobile-menu ul li:not(:last-child) a {
+    border-bottom: 1px solid rgba(1, 15, 28, .1);
+}
+
+.tp-category-mobile-menu ul li ul li a {
+    margin-left: auto;
+    padding: 10px 20px 10px 0;
+    text-shadow: none !important;
+    visibility: visible;
+    width: 93%;
+}
+.tp-category-mobile-menu ul li a {
+    color: var(--tp-common-black);
+    display: block;
+    font-size: 16px;
+    padding: 10px 20px 10px 0;
+    position: relative;
+}
+.pointer {
+    cursor: pointer;
+}
+a, button {
+    background: transparent;
+    border: none;
+    color: inherit;
+    outline: none;
+}
+a {
+    text-decoration: none;
+}
+.tp-category-mobile-menu ul li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+    width: 100%;
+}
+.tp-category-mobile-menu * li, .tp-category-mobile-menu * ul {
+    transition: none !important;
+}
+.tp-category-mobile-menu ul li:not(:last-child) a {
+    border-bottom: 1px solid rgba(1, 15, 28, .1);
+}
+
+.tp-category-mobile-menu ul li a {
+    color: var(--tp-common-black);
+    display: block;
+    font-size: 16px;
+    padding: 10px 20px 10px 0;
+    position: relative;
+}
+.pointer {
+    cursor: pointer;
+}
+a, button {
+    background: transparent;
+    border: none;
+    color: inherit;
+    outline: none;
+}
+a {
+    text-decoration: none;
+}
+.tp-category-mobile-menu ul li img {
+    max-width: 100%;
+}
+img, svg {
+    vertical-align: middle;
+}
+.tp-category-mobile-menu ul li.has-dropdown>a .dropdown-toggle-btn {
+    border: 1px solid rgba(1, 15, 28, .12);
+    color: #7f8387;
+    font-size: 16px;
+    height: 30px;
+    line-height: 28px;
+    position: absolute;
+    right: 0;
+    text-align: center;
+    top: 50%;
+    transition: background-color .3s ease-in-out, border-color .3s ease-in-out, color .3s ease-in-out;
+    width: 30px;
+    z-index: 1;
+}
+.tp-category-mobile-menu ul li .tp-mega-menu, .tp-category-mobile-menu ul li .tp-submenu {
+    box-shadow: none;
+    display: none;
+    min-width: 100%;
+    opacity: 1;
+    padding: 0;
+    position: static;
+    visibility: visible;
+}
+
+.tp-category-mobile-menu ul li ul {
+    padding: 0;
+}
+.tp-category-mobile-menu * li, .tp-category-mobile-menu * ul {
+    transition: none !important;
+}
+.tp-category-mobile-menu ul {
+    box-shadow: none;
+    padding: 15px 0 0;
+    position: static;
+}
+ol ol, ol ul, ul ol, ul ul {
+    margin-bottom: 0;
+}
+ul {
+    margin: 0;
+    padding: 0;
+}
+dl, ol, ul {
+    margin-bottom: 1rem;
+    margin-top: 0;
+}
+ol, ul {
+    padding-left: 2rem;
+}
+.tp-checkout-input input, .tp-checkout-input textarea {
+    background: #fff;
+    border: 1px solid #d5d8db;
+    color: var(--tp-common-black);
+    height: 50px;
+    width: 100%;
+}
+.tp-checkout-input {
+    margin-bottom: 20px;
+}
+.tp-checkout-input input, .tp-checkout-input textarea {
+    background: #fff;
+    border: 1px solid #d5d8db;
+    color: var(--tp-common-black);
+    height: 50px;
+    width: 100%;
+}
+.tp-checkout-input .nice-select.open .list {
+    transform: scale(1) translateY(0);
+}
+.tp-checkout-input .nice-select .list {
+    border-radius: 0;
+    margin-top: 0;
+    padding: 12px 0;
+    transform: scale(.9) translateY(0);
+    transform-origin: center center;
+    width: 100%;
+}
+.nice-select.open .list {
+    opacity: 1;
+    pointer-events: auto;
+    transform: scale(1) translateY(0);
+}
+.nice-select .list {
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 0 1px rgba(68, 68, 68, .11);
+    box-sizing: border-box;
+    left: 0;
+    margin-top: 4px;
+    opacity: 0;
+    overflow: hidden;
+    padding: 0;
+    pointer-events: none;
+    position: absolute;
+    top: 100%;
+    transform: scale(.75) translateY(-21px);
+    transform-origin: 50% 0;
+    transition: all .2s cubic-bezier(.5,0,0,1.25), opacity .15s ease-out;
+    z-index: 9;
+}
+.tp-checkout-input .nice-select.open .list {
+    transform: scale(1) translateY(0);
+}
+.tp-checkout-input .nice-select .list {
+    border-radius: 0;
+    margin-top: 0;
+    padding: 12px 0;
+    transform: scale(.9) translateY(0);
+    transform-origin: center center;
+    width: 100%;
+}
+.nice-select.open .list {
+    opacity: 1;
+    pointer-events: auto;
+    transform: scale(1) translateY(0);
+}
+.nice-select .list {
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 0 1px rgba(68, 68, 68, .11);
+    box-sizing: border-box;
+    left: 0;
+    margin-top: 4px;
+    opacity: 0;
+    overflow: hidden;
+    padding: 0;
+    pointer-events: none;
+    position: absolute;
+    top: 100%;
+    transform: scale(.75) translateY(-21px);
+    transform-origin: 50% 0;
+    transition: all .2s cubic-bezier(.5,0,0,1.25), opacity .15s ease-out;
+    z-index: 9;
+}
+.tp-checkout-input .nice-select {
+    border: 1px solid #d5d8db;
+    border-radius: 0;
+    color: var(--tp-common-black);
+    float: none;
+    height: 50px;
+    line-height: 48px;
+    padding: 0 26px;
+}
+.nice-select {
+    -webkit-tap-highlight-color: transparent;
+    background-color: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 5px;
+    box-sizing: border-box;
+    clear: both;
+    cursor: pointer;
+    display: block;
+    float: left;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 400;
+    height: 42px;
+    line-height: 40px;
+    outline: none;
+    padding-left: 18px;
+    padding-right: 30px;
+    position: relative;
+    text-align: left !important;
+    transition: all .2s ease-in-out;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    white-space: nowrap;
+    width: auto;
+}
+.tp-checkout-input label {
+    color: var(--tp-common-black);
+    font-weight: 500;
+}
+.tp-checkout-input {
+    margin-bottom: 20px;
+}
+.tp-checkout-place {
+    padding: 44px 50px 50px;
+}
+.white-bg {
+    background-color: var(--tp-common-white);
+}.tp-checkout-input textarea {
+    height: 200px;
+    resize: none;
+}
+
+textarea {
+    line-height: 1.4;
+    padding-bottom: 17px;
+    padding-top: 17px;
+}.tp-checkout-input textarea {
+    height: 200px;
+    resize: none;
+}
+.tp-checkout-input input, .tp-checkout-input textarea {
+    background: #fff;
+    border: 1px solid #d5d8db;
+    color: var(--tp-common-black);
+    height: 50px;
+    width: 100%;
+}
+.tp-order-info-list ul li.tp-order-info-list-header h4 {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 0;
+}
+h4 {
+    font-size: 24px;
+}
+h1, h2, h3, h4, h5, h6 {
+    color: var(--tp-heading-primary);
+    font-family: var(--tp-ff-heading);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-top: 0;
+    transition: color .3s ease-out 0s;
+}
+.tp-order-info-list ul li:not(:last-child) {
+    border-bottom: 1px solid #e0e2e3;
+}
+.tp-order-info-list ul li {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 15px 0;
+}.tp-checkout-payment {
+    border-bottom: 1px solid #e0e2e3;
+    margin-bottom: 24px;
+    padding-bottom: 26px;
+}.tp-checkout-payment-item:not(:last-child) {
+    margin-bottom: 10px;
+}.tp-checkout-payment-item label {
+    color: var(--tp-common-black);
+    font-size: 14px;
+    font-weight: 500;
+    padding-left: 27px;
+    position: relative;
+}
+
+label {
+    display: inline-block;
+}.tp-checkout-option label {
+    color: #55585b;
+    font-size: 15px;
+    padding-left: 26px;
+    position: relative;
+    z-index: 1;
+}.tp-checkout-btn {
+    background-color: chartreuse;
+    color: var(--tp-common-white);
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 500;
+    height: 50px;
+    line-height: 50px;
+    padding: 0 30px;
+    text-align: center;
+}
+
+.w-100 {
+    width: 100% !important;
+}.align-items-end {
+    align-items: flex-end !important;
+}
+.flex-column {
+    flex-direction: column !important;
+}
+.d-flex {
+    display: flex !important;
+}.tp-order-info-list ul li:not(:last-child) {
+    border-bottom: 1px solid #e0e2e3;
+}
+.tp-order-info-list ul li {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 15px 0;
+}.tp-order-info-list ul li span {
+    color: var(--tp-common-black);
+    font-size: 15px;
+}.tp-checkout-payment{
+    color: black;
+}.tp-checkout-option label:hover {
+    cursor: pointer;
+}
+
+.tp-checkout-option label {
+    color: #55585b;
+    font-size: 15px;
+    padding-left: 26px;
+    position: relative;
+    z-index: 1;
+}
+label {
+    display: inline-block;
+}
+
+
+[type=button]:not(:disabled), [type=reset]:not(:disabled), [type=submit]:not(:disabled), button:not(:disabled) {
+    cursor: pointer;
+}
+button:hover {
+    cursor: pointer;
+}
+.tp-checkout-btn {
+     
+    color: #55585b;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 500;
+    height: 50px;
+    line-height: 50px;
+    padding: 0 30px;
+    text-align: center;
+}

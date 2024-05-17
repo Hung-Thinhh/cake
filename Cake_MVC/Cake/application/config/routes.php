@@ -68,4 +68,4 @@ $route['chitietsp/(:any)']['GET'] = 'chitietsp/index/$1';
 $route['addCard/(:any)']['POST'] = 'chitietsp/addCard/$1';
 // xem cart
 $route['cart']['GET'] = 'cart/index';
-
+$route['checkout']['GET'] = 'checkout/index';
