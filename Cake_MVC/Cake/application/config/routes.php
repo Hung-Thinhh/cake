@@ -68,4 +68,13 @@ $route['chitietsp/(:any)']['GET'] = 'chitietsp/index/$1';
 $route['addCard/(:any)']['POST'] = 'chitietsp/addCard/$1';
 // xem cart
 $route['cart']['GET'] = 'cart/index';
+$route['cart/remove/(:any)']['POST'] = 'cart/remove/$1';
+$route['cart/removeAll']['POST'] = 'cart/removeAll';
 $route['checkout']['GET'] = 'checkout/index';
+$route['checkout/succsess']['GET'] = 'checkout/succsess';
+$route['checkout/order']['POST'] = 'checkout/order';
+
+// list sp
+$route['collection/(:num)']['GET'] = 'collection/index/$1';
+$route['collection']['GET'] = 'collection/index';
+$route['collection/sort']['GET'] = 'collection/sort';

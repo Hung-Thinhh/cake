@@ -35,4 +35,24 @@ class CartModel extends CI_Model
         $query = $this->db->get();
         return $query->result();
     }
+    public function removeCart($id,$iduser)
+    { $this->db->where('id_sp', $id);
+        $this->db->where('id_user', $iduser);
+        $this->db->delete('cart');
+        if ($this->db->affected_rows() > 0) {
+            return true; // Trả về true nếu có bản ghi bị xóa
+        } else {
+            return false; // Trả về false nếu không có bản ghi bị xóa
+        }
+    }
+    public function removeAllCart($iduser)
+    { 
+        $this->db->where('id_user', $iduser);
+        $this->db->delete('cart');
+        if ($this->db->affected_rows() > 0) {
+            return true; // Trả về true nếu có bản ghi bị xóa
+        } else {
+            return false; // Trả về false nếu không có bản ghi bị xóa
+        }
+    }
 }

@@ -1,3 +1,19 @@
+input[type=email], input[type=number], input[type=password], input[type=tel], input[type=text], input[type=url], textarea {
+    background-color: #fff;
+    border: 1px solid #e0e2e3;
+    color: #010f1c;
+    font-size: 14px;
+    height: 56px;
+    line-height: 56px;
+    outline: none;
+    padding-left: 26px;
+    padding-right: 26px;
+    width: 100%;
+}
+input[type=email]:focus, input[type=number]:focus, input[type=password]:focus, input[type=tel]:focus, input[type=text]:focus, input[type=url]:focus, textarea:focus {
+    border-color: #010f1c;
+}
+
 .sanpham_info_top {
     display: flex;
     padding: 0 50px;
@@ -8,9 +24,10 @@
 }
 .name_sanpham{
     margin: 20px 0;
+    color: #000;
 }
 .info_top_image {
-    width: 50%;
+    width: 55%;
     display: flex;
     gap: 20px;
     position: sticky;
@@ -32,34 +49,38 @@
 }
 
 
-img {
+.info_top_image_full img {
     width: 100%;
+    background-color: #f7f7f7;
 }
 
 .info_top_right {
-    width: 50%;
+    width: 45%;
 }
 
 .info_top_right{
     padding-left: 20px;
 }
 .price_sanpham{
-    
+    color: #000;
     font-weight: 600;
     font-size: 25px;
-    margin: 10px 0;
+    margin: 15px 0;
 }
 hr{
     border: 0;
     border-top: 0.5px solid #ccc;
 }
+.group-btn{
+    gap: 20px;
+    align-items: center;
+}
 .count_sanpham{
     display: flex;
-    border: 1px solid #ccc;
+    border: 1px solid #fff;
     width: fit-content;
-    margin-top: 20px;
-    margin-bottom: 20px;
     width: 30%;
+    background: #f3f5f6;
 }
 ._plus,.plus{
     width: 50%;
@@ -72,14 +93,17 @@ hr{
     transition: all 0.2s ease;
 }
 .count_sanpham button:hover{
-    background-color: #d2d1d1;
+    background-color: #efeeee;
 }
 .count_sanpham input{
-    outline: 0;
-    border: 0;
-    width: 50px;
+    outline: 0!important;
+    border: 0!important;
+    width: 60px !important;
     text-align: center;
     margin: 0;
+    padding: 0 !important;
+    font-size: 16px!important;
+    background: #f3f5f6!important;
 }
 .painted_sanpham{
     margin-top: 20px;
@@ -144,82 +168,26 @@ hr{
     height: 100%;
 }
 .add_cart {
-    margin-top: 20px;
     display: flex;
     justify-content: left;
     align-items: center;
     background-color: #fff;
+    width: 70%;
 }
 .add_cart input{
     background-color: #fff;
-    padding: 11px 140px;
+    padding: 11px 0;
     font-size: 20px;
+    width: 100%;
+    outline: none;
+    border: 1px solid #ccc;
     
 }
 .add_cart  :hover{
     background-color: #ff4282;
     color: #fff; 
 }
-.splienquan_wrap{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: space-around;
-    padding: 0 20px;
-margin-top: 40px;
-}
-.splienquan_item{
-    width:17% ;
-    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
-    padding: 10px;
-}
-.pic_container img{
-    width:80% ;
-    display: block;
-    margin: 0 auto;
-}
-.pic_container img:hover{
-    animation: menu 0.5s ease-in-out;
-}
-.namecake a{
-    text-transform: capitalize;
-    text-decoration: none ;
-    color: #3494e0;
- font-family: sans-serif;
- font-size: 20px;
-}
-.namecake{
-    margin-top: 20px;
 
-}
-.splienquan_head{
-    text-align: center;
-    font-size: 30px;
-    font-weight: bold;
-    font-family: 'Quicksand', sans-serif!important;
-
-}
-.splienquan_container{
-    
-    margin-top: 100px;
-}
-.splienquan_head:hover,.namecake a:hover{
-    color: #66a55f;
-}
-.pic_container img:hover{
-    animation: menu 0.5s ease-in-out;
-}
-@keyframes menu{
-    from{
-        opacity: 0.4;
-    }
-    to{
-        opacity: 1;
-    }
-}
-.sizecake{
-    display: flex;
-}
 .star i{
     color: #ffb21d;
     }
@@ -233,10 +201,7 @@ margin-top: 40px;
     line-height: 1;
 
 }
-.group-btn{
-    gap: 20px;
 
-}
 .mua{
     background-color: #fddee6;
     padding: 13px ;
@@ -417,21 +382,7 @@ textarea {
     height: 56px;
 }
 
-input[type=email], input[type=number], input[type=password], input[type=tel], input[type=text], input[type=url], textarea {
-    background-color: #fff;
-    border: 1px solid #e0e2e3;
-    color: #010f1c;
-    font-size: 14px;
-    height: 56px;
-    line-height: 56px;
-    outline: none;
-    padding-left: 26px;
-    padding-right: 26px;
-    width: 100%;
-}
-input[type=email]:focus, input[type=number]:focus, input[type=password]:focus, input[type=tel]:focus, input[type=text]:focus, input[type=url]:focus, textarea:focus {
-    border-color: #010f1c;
-}
+
 .tp-product-details-review-input-title label {
     background-color: #fff;
     color: #010f1c;
@@ -459,4 +410,52 @@ input[type=email]:focus, input[type=number]:focus, input[type=password]:focus, i
     font-weight: 500;
     padding: 9px 45px;
 }
+
+/* share */
+.tp-product-details-social {
+    margin-bottom: 22px;
+}
+.tp-product-details-social span {
+    color: #010f1c;
+    font-size: 15px;
+    margin-right: 2px;
+}
+.tp-product-details-social a {
+    border: 1px solid #e6e7e8;
+    border-radius: 50%;
+    display: inline-block;
+    height: 38px;
+    line-height: 36px;
+    margin-right: 3px;
+    text-align: center;
+    transition: all .2s linear 0s;
+    width: 38px;
+}
+.tp-product-details-social a:hover {
+    background-color: #678e61;
+    border-color: #678e61;
+    color: #fff;
+}
+.mb-15 {
+    margin-bottom: 15px;
+}
+.tp-product-details-msg ul li {
+    font-size: 15px;
+    list-style: none;
+    padding-left: 25px;
+    position: relative;
+}
+.tp-product-details-msg ul li:after {
+    color: #fff;
+    content: url(https://shofi-grocery.vercel.app/images/product/icons/check-3.svg);
+    height: 18px;
+    left: 0;
+    line-height: 16px;
+    position: absolute;
+    text-align: center;
+    top: 4px;
+    transition: all .2s linear 0s;
+    width: 18px;
+}
+
 

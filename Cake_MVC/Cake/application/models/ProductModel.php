@@ -35,4 +35,42 @@ class ProductModel extends CI_Model
         $query = $this->db->get();
         return $query->result();
     }
+    public function getAllProduct($page, $count)
+    {
+        $S = ($page - 1) * $count;
+        $result = $this->db
+            ->select('*')
+            ->from('sanpham')
+            ->order_by('id', 'DESC')
+            ->limit($count, $S)
+            ->get()
+            ->result();
+        $rowCount = $this->db
+            ->count_all_results('sanpham');
+            return array('result' => $result, 'rowCount' => $rowCount);
+    }
+    public function countAllProduct(){
+        return $this->db->count_all('sanpham');
+    }
+    public function countAllProductByCate($id){
+        $this->db->where('id_loai',$id);
+        $this->db->from('sanpham');
+        return $this->db->count_all_results();
+    }
+
+    public function getAllProductPagination($limit,$start){
+        $this->db->limit($limit,$start);
+        $query = $this->db->get_where('sanpham',['trangthai'=>0]);
+        return $query->result();
+    }
+    public function getAllProductSortLowPagination($limit,$start){
+        $this->db->limit($limit,$start);
+        $query = $this->db->select('*')
+                  ->from('sanpham')
+                  ->where('trangthai', 0)
+                  ->order_by('gia', 'ASC')
+                  ->get();
+        return $query->result();
+    }
+
 }

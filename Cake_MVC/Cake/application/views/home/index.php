@@ -55,6 +55,7 @@
         
         <?php 
         $data['data'] = $getnewsp['result'];
+        $data['layout'] = 4;
         $this->load->view('component/listProduct',$data); 
         ?>
         </div>

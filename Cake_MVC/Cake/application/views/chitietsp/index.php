@@ -16,9 +16,9 @@ $mota = $product->mota;
 
     <div class="sanpham_info_top">
       <div class="info_top_image">
-        <div class="info_top_image_list">
+        <!-- <div class="info_top_image_list">
           <img src="../../../public/img/img/<?php echo $producTen ?>" alt="" />
-        </div>
+        </div> -->
         <div class="info_top_image_full">
           <img src="../../../public/img/img/<?php echo $producTen ?>" alt="" />
 
@@ -39,7 +39,7 @@ $mota = $product->mota;
         </div>
         <p class="price_sanpham"><?php echo number_format($productGia) . ' VND' ?></p>
         <form id="myForm">
-          <div class="soluong">
+          <div class="soluong  mt-3">
             <p>Số Lượng</p>
             <div class="group-btn d-flex">
               <div class="count_sanpham">
@@ -74,12 +74,23 @@ $mota = $product->mota;
           <input type="hidden" id="id" name="id" value="<?php echo $productId ?>">
 
         </form>
-        <div class="painted_sanpham">
-          <p class="painted_sanpham_head">Mô tả</p>
-          <div class="painted_sanpham_content">
-            <?php echo $mota ?>
-          </div>
+        <div class="tp-product-details-social mt-4">
+          <span>Share: </span>
+          <a href="#">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#"><i class="fa-brands fa-vimeo-v"></i></a>
         </div>
+        <div class="tp-product-details-msg mb-15">
+          <ul>
+            <li>15 hours easy returns</li>
+            <li>Order yours before 2.30pm for same day dispatch</li>
+          </ul>
+        </div>
+
+    
       </div>
     </div>
 
@@ -268,9 +279,9 @@ $mota = $product->mota;
       <div class="tp-section-title-wrapper-6 text-center mb-5 ">
         <h3 class="tp-section-title-6">Related Products</h3>
       </div>
-      <?php 
-       $data['data'] = $related;
-      $this->load->view('component/listProduct',$data); 
+      <?php
+      $data['data'] = $related;
+      $this->load->view('component/listProduct', $data);
       ?>
     </div>
 
@@ -287,7 +298,7 @@ $mota = $product->mota;
 
       const formData = new FormData(myForm); // Lấy dữ liệu từ form
 
-      fetch('http://localhost:3000/addCard/<?php echo $this->uri->segment(2) ?>', {
+      fetch('<?php echo base_url('addCard/'.$this->uri->segment(2))  ?>', {
           method: 'POST',
           body: formData
         })

@@ -97,7 +97,7 @@
                
               </div>
               <div class="cart">
-            <a href="./cart" class="show_cart"><i class="fa-solid fa-cart-plus"></i></a>
+            <a href="<?php echo base_url('cart') ?>" class="show_cart"><i class="fa-solid fa-cart-plus"></i></a>
           </div>
             <?php
           } else {
