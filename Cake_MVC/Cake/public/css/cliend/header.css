@@ -112,7 +112,7 @@ p{
 }
 .menu_item a, .menu_item p{
     color: #ef3570;
-    font-size: 21px;
+    font-size: 18px;
     cursor: pointer;
     transition: all 0.3s ease-in;
 }
