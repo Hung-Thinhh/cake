@@ -9,7 +9,7 @@
                 $productGia = $sp->gia;
                 $producTen = $sp->anh;
             ?>
-                <div class="<?php if($layout == 3){echo 'col-xl-4 col-md-6 col-sm-6';}else{echo 'col-xl-3 col-lg-4 col-sm-6 ';}?>">
+                <div class="<?php if('$layout &&' == 3){echo 'col-xl-4 col-md-6 col-sm-6';}else{echo 'col-xl-3 col-lg-4 col-sm-6 ';}?>">
                     <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;"><!--[-->
                         <div class="tp-product-item-5 position-relative white-bg mb-5">
                             <div class="tp-product-thumb-5 w-img mb-3"><a href="<?php echo base_url('chitietsp/'.$productId)  ?>" class=""><img src="../../../public/img/img/<?php echo $producTen ?>" alt="product-image"></a>
