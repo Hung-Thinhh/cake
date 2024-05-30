@@ -49,6 +49,7 @@ class ProductModel extends CI_Model
             ->count_all_results('sanpham');
             return array('result' => $result, 'rowCount' => $rowCount);
     }
+ 
     public function countAllProduct(){
         return $this->db->count_all('sanpham');
     }
@@ -63,6 +64,30 @@ class ProductModel extends CI_Model
         $query = $this->db->get_where('sanpham',['trangthai'=>0]);
         return $query->result();
     }
+    
+    public function getAllProductByCatePagination($id,$limit,$start){
+        $this->db->limit($limit,$start);
+        $query = $this->db->select('loai.mota as titleloai,sanpham.*')
+        ->from('loai')
+        ->join('sanpham','sanpham.id_loai = loai.id')
+        ->where('loai.id',$id)
+        ->where('sanpham.trangthai =', 0) 
+        ->get();
+        return $query->result();
+
+    }
+    public function getAllProductByCatePaginationGia($type,$id,$limit,$start){
+        $this->db->limit($limit,$start);
+        $query = $this->db->select('loai.mota as titleloai,sanpham.*')
+        ->from('loai')
+        ->join('sanpham','sanpham.id_loai = loai.id')
+        ->where('loai.id',$id)
+        ->where('sanpham.trangthai =', 0) 
+        ->order_by('gia',$type)
+        ->get();
+        return $query->result();
+
+    }
     public function getAllProductSortLowPagination($limit,$start){
         $this->db->limit($limit,$start);
         $query = $this->db->select('*')
@@ -71,6 +96,10 @@ class ProductModel extends CI_Model
                   ->order_by('gia', 'ASC')
                   ->get();
         return $query->result();
+    }
+    public function getCateTitle($id){
+        $query = $this->db->get_where('loai',['id'=>$id]);
+        return $title=$query->row()->mota;
     }
 
 }

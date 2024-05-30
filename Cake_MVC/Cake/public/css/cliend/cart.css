@@ -12,7 +12,9 @@
 .cart_container{
     text-align: center;
 }
-
+.tp-cart-area{
+    min-height: 300px;
+}
 .menu_cart{
     display: flex;
     justify-content: space-between;
@@ -453,6 +455,15 @@ tbody, td, tfoot, th, thead, tr {
     padding: 10px 30px;
     text-align: center;
     width: 100% !important;
+    transition: 0.2s all ease-in-out;
+}
+.back{
+    width: auto !important;
+    font-size: 20px;
+}
+.tp-cart-checkout-btn:hover {
+    background-color: #678e61;
+    color: #fff;
 }
 
 

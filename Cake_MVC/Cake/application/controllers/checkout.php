@@ -45,7 +45,7 @@ class Checkout extends CI_Controller
         $insertedId = $this->CheckoutModel->addOrder($data);
         if ($insertedId) {
             $productInfo = json_decode($this->input->post('info_item'), true);
-            if (count($productInfo) > 1) {
+            if (count($productInfo) >= 1) {
                 $success = true;
                 foreach ($productInfo as $item) {
                     $data = array(

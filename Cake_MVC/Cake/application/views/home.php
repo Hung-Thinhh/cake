@@ -12,7 +12,7 @@ defined('BASEPATH') or exit('No direct script access allowed');
 
 <body>
 	<div class="slider" style="margin-top: 100px;">
-		<img src="../../public/img/title.png" alt="" style="width: 100%;">
+		<img src="<?php echo base_url('/') ?>/public/img/title.png" alt="" style="width: 100%;">
 	</div>
 </body>
 

@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../../public/css/cliend/checkout.css">
+<link rel="stylesheet" href="<?php echo base_url('/') ?>/public/css/cliend/checkout.css">
 <div class="checkout_container">
     <section class="breadcrumb__area include-bg pt-5 pb-5" style="background-color: rgb(239, 241, 245);">
         <div class="container">

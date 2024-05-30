@@ -1,5 +1,5 @@
-<script src="../../MDB/js/mdb.umd.min.js"></script>
-<link rel="stylesheet" type="text/css" href="../../public/css/cliend/footer.css">
+<script src="<?php echo base_url('/') ?>/MDB/js/mdb.umd.min.js"></script>
+<link rel="stylesheet" type="text/css" href="<?php echo base_url('/') ?>/public/css/cliend/footer.css">
 <div class="footer">
     <!-- <div class="gt footer-item">
             <div class="head-footer">

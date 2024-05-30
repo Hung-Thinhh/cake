@@ -78,3 +78,5 @@ $route['checkout/order']['POST'] = 'checkout/order';
 $route['collection/(:num)']['GET'] = 'collection/index/$1';
 $route['collection']['GET'] = 'collection/index';
 $route['collection/sort']['GET'] = 'collection/sort';
+$route['category/(:any)/(:any)/(:any)']['GET'] = 'collection/category/$1/$2/$3';
+$route['category/']['GET'] = 'collection/category/index';
