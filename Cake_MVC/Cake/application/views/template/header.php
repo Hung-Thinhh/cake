@@ -21,6 +21,7 @@
 <body>
   <div class="banhkem fix">
 
+
     <div>
       <div class="tim">
         <div class="logo">
@@ -57,16 +58,22 @@
             <a href="index.php?blocks=thongtin">Tuyển dụng</a>
           </div>
         </div>
-        <div class="search">
-          <form action="index.php">
-            <div class="kiem">
-              <input type="hidden" name="blocks" value="search">
-              <input class="timkim timkim-input" type="text" name="search" placeholder="Tìm kiếm sản phẩm..." />
-              <button class="timkim timkim-btn">
-                <i class="fa-solid fa-magnifying-glass"></i>
-              </button>
-            </div>
-          </form>
+        <div class="col-xxl-4 d-none d-xxl-block">
+          <div class="tp-header-search-5">
+            <form>
+              <div class="tp-header-search-input-box-5">
+                <div class="tp-header-search-input-5"><input type="text" placeholder="Search for products keywords ..."
+                    value=""><span class="tp-header-search-icon-5"><svg width="18" height="18" viewBox="0 0 18 18"
+                      fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M8.11111 15.2222C12.0385 15.2222 15.2222 12.0385 15.2222 8.11111C15.2222 4.18375 12.0385 1 8.11111 1C4.18375 1 1 4.18375 1 8.11111C1 12.0385 4.18375 15.2222 8.11111 15.2222Z"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      <path d="M16.9995 17L13.1328 13.1333" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></span></div><button type="submit">Search</button>
+              </div>
+            </form>
+          </div>
         </div>
         <?php
         if ($this->session->userdata('user')) {
@@ -74,6 +81,9 @@
 
           // if (mysqli_fetch_assoc($result)['quyen'] == 1) {
           if (true) {
+            ?>
+
+
             ?>
 
 
@@ -101,10 +111,14 @@
                 <a href="<?php echo base_url('cart') ?>" class="show_cart"><i class="fa-solid fa-cart-plus"></i></a>
               </div>
               <?php
+                <a href="<?php echo base_url('cart') ?>" class="show_cart"><i class="fa-solid fa-cart-plus"></i></a>
+              </div>
+              <?php
           } else {
             header('location:./admin.php');
           }
         } else {
+          ?>
           ?>
             <div class="dk">
               <div class="group_auth">
@@ -120,13 +134,18 @@
 
             </div>
             <?php
+            <?php
         }
+        ?>
+
+        </div>
         ?>
 
         </div>
 
       </div>
     </div>
+  </div>
   </div>
 </body>
 

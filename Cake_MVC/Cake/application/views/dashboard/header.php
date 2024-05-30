@@ -53,8 +53,8 @@
                             </a>
                         </div>
                     </div>
-                    <a href="#" class="list-group-item list-group-item-action py-2 " data-mdb-ripple-init="">
-                        <i class="fas fa-chart-area fa-fw me-3"></i><span>Website traffic </span>
+                    <a href="loai" class="list-group-item list-group-item-action py-2 " data-mdb-ripple-init="">
+                        <i class="fas fa-chart-area fa-fw me-3"></i><span>Loại </span>
                     </a>
                     <a href="#" class="list-group-item list-group-item-action py-2" data-mdb-ripple-init="" style=""><i
                             class="fas fa-lock fa-fw me-3"></i><span>Password</span></a>

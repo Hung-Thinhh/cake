@@ -25,16 +25,13 @@
         <thead class="bg-light">
             <tr>
                 <th>ID</th>
-                <th>Name</th>
-                <th>Price</th>
-                <th>Status</th>
-                <th>Position</th>
-                <th>Actions</th>
+                <th>TÊN LOẠI</th>
+                <th>ACTIONS</th>
             </tr>
         </thead>
         <tbody>
             <?php
-            foreach ($product as $key => $pro) {
+            foreach ($loai as $key => $pro) {
             ?>
                 <tr>
                     <td>
@@ -44,17 +41,17 @@
                         <div class="d-flex align-items-center">
                             <img src="https://mdbootstrap.com/img/new/avatars/8.jpg" alt="" style="width: 45px; height: 45px" class="rounded-circle" />
                             <div class="ms-3">
-                                <p class="fw-bold mb-1"><?php echo $pro->ten_sp ?></p>
+                                <p class="fw-bold mb-1"><?php echo $pro->ten_loai ?></p>
                             </div>
                         </div>
                     </td>
-                    <td>
-                        <p class="fw-normal mb-1"><?php echo $pro->gia ?></p>
-                    </td>
-                    <td>
+                    <!-- <td>
+                        <p class="fw-normal mb-1"><?php echo $pro->email ?></p>
+                    </td> -->
+                    <!-- <td>
                         <span class="badge badge-success rounded-pill d-inline">Active</span>
-                    </td>
-                    <td>Senior</td>
+                    </td> -->
+                    <!-- <td>Senior</td> -->
                     <td>
                         <button type="button" class="btn btn-link btn-sm btn-rounded">
                             <a href="<?php echo base_url('product/edit/' . $pro->id) ?>">Edit</a>

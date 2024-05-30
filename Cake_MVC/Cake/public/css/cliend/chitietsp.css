@@ -44,8 +44,12 @@ input[type=email]:focus, input[type=number]:focus, input[type=password]:focus, i
 }
 
 .info_top_image_full {
-    width: 90%;
+    height: 320px;
+    width: 300px;
     position: relative;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px ;
 }
 
 
