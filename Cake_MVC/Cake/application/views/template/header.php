@@ -20,7 +20,8 @@
 
 <body>
   <div class="banhkem fix">
-  
+
+
     <div>
       <div class="tim">
         <div class="logo">
@@ -57,15 +58,22 @@
             <a href="index.php?blocks=thongtin">Tuyển dụng</a>
           </div>
         </div>
-        <div class="search">
-          <form action="<?php echo base_url('/search') ?>" method="GET">
-            <div class="kiem">
-              <input class="timkim timkim-input" type="text" name="keyword" placeholder="Tìm kiếm sản phẩm..." />
-              <button class="timkim timkim-btn" type="submit">
-                <i class="fa-solid fa-magnifying-glass"></i>
-              </button>
-            </div>
-          </form>
+        <div class="col-xxl-4 d-none d-xxl-block">
+          <div class="tp-header-search-5">
+            <form  action="<?php echo base_url('/search') ?>" method="GET">
+              <div class="tp-header-search-input-box-5">
+                <div class="tp-header-search-input-5"><input type="text" placeholder="Search for products keywords ..."
+                    value="" name="keyword"><span class="tp-header-search-icon-5"><svg width="18" height="18" viewBox="0 0 18 18"
+                      fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M8.11111 15.2222C12.0385 15.2222 15.2222 12.0385 15.2222 8.11111C15.2222 4.18375 12.0385 1 8.11111 1C4.18375 1 1 4.18375 1 8.11111C1 12.0385 4.18375 15.2222 8.11111 15.2222Z"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      <path d="M16.9995 17L13.1328 13.1333" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></span></div><button type="submit">Search</button>
+              </div>
+            </form>
+          </div>
         </div>
         <?php
         if ($this->session->userdata('user')) {
@@ -73,37 +81,42 @@
 
           // if (mysqli_fetch_assoc($result)['quyen'] == 1) {
           if (true) {
-        ?>
-            
-              
+            ?>
+
+
+            ?>
+
+
             <div class="dk">
               <div class="group_auth">
                 <p>
                   <i class="fa-solid fa-user"></i>
                 </p>
                 <div class="dropdown group_auth">
-                <a class="nav-link dropdown-toggle hidden-arrow  d-flex align-items-center" id="dropdownMenuButton" data-mdb-dropdown-init data-mdb-ripple-init aria-expanded="false">
-                 
-                  <span><?php echo $this->session->userdata('user')['username']; ?></span>
-                </a>
-                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownMenuLink">
-                  <li><a class="dropdown-item" href="#">My profile</a></li>
-                  <li><a class="dropdown-item" href="#">Settings</a></li>
-                  <li><a class="dropdown-item" href="<?php echo base_url('logout') ?>">Logout</a></li>
-                </ul>
-              </div>
-            
-               
+                  <a class="nav-link dropdown-toggle hidden-arrow  d-flex align-items-center" id="dropdownMenuButton"
+                    data-mdb-dropdown-init data-mdb-ripple-init aria-expanded="false">
+
+                    <span><?php echo $this->session->userdata('user')['username']; ?></span>
+                  </a>
+                  <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownMenuLink">
+                    <li><a class="dropdown-item" href="<?php echo base_url('profile') ?>">My profile</a></li>
+                    <li><a class="dropdown-item" href="#">Settings</a></li>
+                    <li><a class="dropdown-item" href="<?php echo base_url('logout') ?>">Logout</a></li>
+                  </ul>
+                </div>
+
+
               </div>
               <div class="cart">
-            <a href="<?php echo base_url('cart') ?>" class="show_cart"><i class="fa-solid fa-cart-plus"></i></a>
-          </div>
-            <?php
-          } else {
+                <a href="<?php echo base_url('cart') ?>" class="show_cart"><i class="fa-solid fa-cart-plus"></i></a>
+              </div>
+              <?php
+              
             header('location:./admin.php');
           }
         } else {
-            ?>
+          ?>
+          ?>
             <div class="dk">
               <div class="group_auth">
                 <p>
@@ -117,15 +130,20 @@
               </div>
 
             </div>
-          <?php
+            <?php
+            <?php
         }
-          ?>
-          
-            </div>
+        ?>
+
+        </div>
+        ?>
+
+        </div>
 
       </div>
     </div>
-    </div>
+  </div>
+  </div>
 </body>
 
 </html>

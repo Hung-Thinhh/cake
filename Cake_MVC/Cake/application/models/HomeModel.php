@@ -13,7 +13,7 @@ class HomeModel extends CI_Model
             ->result();
         $rowCount = $this->db
             ->count_all_results('sanpham');
-            return array('result' => $result, 'rowCount' => $rowCount);
+        return array('result' => $result, 'rowCount' => $rowCount);
     }
     public function getTopRated()
     {
