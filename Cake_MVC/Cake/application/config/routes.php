@@ -61,6 +61,20 @@ $route['logout']['GET'] = 'dashboardAdmin/logout';
 $route['product']['GET'] = 'product/index';
 $route['product/edit/(:any)']['GET'] = 'product/edit/$1';
 $route['product/update/(:any)']['POST'] = 'product/update/$1';
+//user
+$route['user']['GET'] = 'user/index';
+$route['user/edit/(:any)']['GET'] = 'user/edit/$1';
+$route['user/update/(:any)']['POST'] = 'user/update/$1';
+//loai
+$route['loai']['GET'] = 'loai/index';
+$route['loai/edit/(:any)']['GET'] = 'loai/edit/$1';
+$route['loai/update/(:any)']['POST'] = 'loai/update/$1';
+//donhang
+$route['donhang']['GET'] = 'donhang/index';
+$route['donhang/edit/(:any)']['GET'] = 'donhang/edit/$1';
+$route['donhang/update/(:any)']['POST'] = 'donhang/update/$1';
+
+
 // chi tiết sp
 $route['chitietsp/(:any)']['GET'] = 'chitietsp/index/$1';
 
