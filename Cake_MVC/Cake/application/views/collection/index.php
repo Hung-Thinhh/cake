@@ -32,7 +32,7 @@
                                 </div>
                             </div>
                         </div> -->
-                        <div class="tp-shop-widget mb-50">
+                        <!-- <div class="tp-shop-widget mb-50">
                             <h3 class="tp-shop-widget-title">Product Status</h3>
                             <div class="tp-shop-widget-content">
                                 <div class="tp-shop-widget-checkbox">
@@ -42,7 +42,7 @@
                                     </ul>
                                 </div>
                             </div>
-                        </div>
+                        </div> -->
                         <div class="tp-shop-widget mb-50">
                             <h3 class="tp-shop-widget-title">Categories</h3>
                             <div class="tp-shop-widget-content">
@@ -60,7 +60,8 @@
                         </div>
 
                         <div class="tp-shop-widget mb-50">
-                            <h3 class="tp-shop-widget-title">Reset Filter</h3><button class="tp-btn"> Reset Filter </button>
+                        <h3 class="tp-shop-widget-title">Reset Filter</h3><button class="tp-btn"> <a href="<?php echo base_url('/collection')?>"> Reset Filter </a> </button>
+
                         </div>
                     </div>
                 </div>

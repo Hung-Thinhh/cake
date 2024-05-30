@@ -77,6 +77,8 @@ $route['checkout/order']['POST'] = 'checkout/order';
 // list sp
 $route['collection/(:num)']['GET'] = 'collection/index/$1';
 $route['collection']['GET'] = 'collection/index';
+$route['search/(:num)']['GET'] = 'search/index/$1';
+$route['search']['GET'] = 'search/index';
 $route['collection/sort']['GET'] = 'collection/sort';
 $route['category/(:any)/(:any)/(:any)']['GET'] = 'collection/category/$1/$2/$3';
-$route['category/']['GET'] = 'collection/category/index';
+$route['category/(:any)/(:any)']['GET'] = 'collection/category/$1/$2';

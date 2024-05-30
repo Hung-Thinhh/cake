@@ -7,6 +7,8 @@ class Login extends CI_Controller
     {
         parent::__construct();
         $this->load->model('LoginModel');
+        if($this->session->userdata('user')){
+        redirect(base_url('/'));}
     }
 
     public function index()

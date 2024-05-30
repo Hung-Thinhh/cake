@@ -12,6 +12,8 @@ class Home extends CI_Controller {
 		// $this->load->view('home/slider');
 		$this->load->model('HomeModel');
 		$data['getnewsp'] = $this->HomeModel->getcc(1,8);
+		$data['getSpBanchay'] = $this->HomeModel->getTopRated();
+		$data['getSpHangdau'] = $this->HomeModel->getSelling();
 		$this->load->view('home/index',$data);
 		$this->load->view('template/footer');
 	}

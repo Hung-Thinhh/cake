@@ -58,11 +58,10 @@
           </div>
         </div>
         <div class="search">
-          <form action="index.php">
+          <form action="<?php echo base_url('/search') ?>" method="GET">
             <div class="kiem">
-              <input type="hidden" name="blocks" value="search">
-              <input class="timkim timkim-input" type="text" name="search" placeholder="Tìm kiếm sản phẩm..." />
-              <button class="timkim timkim-btn">
+              <input class="timkim timkim-input" type="text" name="keyword" placeholder="Tìm kiếm sản phẩm..." />
+              <button class="timkim timkim-btn" type="submit">
                 <i class="fa-solid fa-magnifying-glass"></i>
               </button>
             </div>

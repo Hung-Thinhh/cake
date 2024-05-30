@@ -21,20 +21,18 @@ document.addEventListener("DOMContentLoaded", function () {
         total_gia = n * parseFloat(count_input.value);
         console.log(total_gia)
   
-        price_sanpham.innerText = total_gia.toLocaleString() + ' VND'
+        // price_sanpham.innerText = total_gia.toLocaleString() + ' VND'
     });
   
     _plus.addEventListener("click", function () {
-      if (count_input.value >= 1) {
+      if (count_input.value > 1) {
         _plus.style.display = "block";
         const current = Number(count_input.value);
         count_input.value = current - 1;
           total_gia = n * parseFloat(count_input.value);
           console.log(total_gia)
-        price_sanpham.innerText = total_gia.toLocaleString() + ' VND'
-      } else {
-        _plus.style.display = "none";
-      }
+        // price_sanpham.innerText = total_gia.toLocaleString() + ' VND'
+      } 
     });
   
     count_input.addEventListener("input", function () {

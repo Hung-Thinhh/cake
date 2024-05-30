@@ -44,6 +44,8 @@ class Category extends CI_Controller
         $this->data["links"] = $this->pagination->create_links(); //tự động tạo links phân trang dựa vào trang hiện tại
         $this->data['getallsp'] = $this->ProductModel->getAllProductByCatePagination($id, $config["per_page"], (intval($this->page) - 1) * $config["per_page"]);
         //pagination
+        $this->data['getCate'] = ($this->ProductModel->getCategory());
+
         $this->load->view('template/header');
         $this->load->view('collection/index', $this->data);
         $this->load->view('template/footer');

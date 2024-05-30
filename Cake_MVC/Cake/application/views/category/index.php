@@ -32,7 +32,7 @@
                                 </div>
                             </div>
                         </div> -->
-                        <div class="tp-shop-widget mb-50">
+                        <!-- <div class="tp-shop-widget mb-50">
                             <h3 class="tp-shop-widget-title">Product Status</h3>
                             <div class="tp-shop-widget-content">
                                 <div class="tp-shop-widget-checkbox">
@@ -42,25 +42,38 @@
                                     </ul>
                                 </div>
                             </div>
-                        </div>
+                        </div> -->
                         <div class="tp-shop-widget mb-50">
                             <h3 class="tp-shop-widget-title">Categories</h3>
                             <div class="tp-shop-widget-content">
                                 <div class="tp-shop-widget-categories">
                                     <ul>
-                                        <li><a class="pointer active">Frozen Foods <span>5</span></a></li>
-                                        <li><a class="pointer">Meat and Fish <span>2</span></a></li>
-                                        <li><a class="pointer">Milk &amp; Dairy <span>2</span></a></li>
-                                        <li><a class="pointer">Beverages <span>3</span></a></li>
-                                        <li><a class="pointer">Vegetables <span>2</span></a></li>
-                                        <li><a class="pointer">Fruits <span>3</span></a></li>
+                                        <?php foreach ($getCate as $cate) {
+                                            $idloai = $cate->id;
+                                            $tenloai = $cate->ten_loai;
+                                            $mota = $cate->mota;
+                                            if ($mota == $this->uri->segment(3)) {
+                                                // echo $tenloai;
+                                        ?>
+                                                <li><a class="pointer active" href="<?php echo base_url('/').'category/'.$idloai.'/'.$mota.'/'?>"><?php echo $tenloai ?> <span>5</span></a></li>
+
+
+                                            <?php
+                                            } else {
+                                            ?>
+                                                <li><a class="pointer" href="<?php echo base_url('/').'category/'.$idloai.'/'.$mota?>"><?php echo $tenloai ?> <span>5</span></a></li>
+
+                                        <?php
+                                            }
+                                        }
+                                        ?>
                                     </ul>
                                 </div>
                             </div>
                         </div>
 
                         <div class="tp-shop-widget mb-50">
-                            <h3 class="tp-shop-widget-title">Reset Filter</h3><button class="tp-btn"> Reset Filter </button>
+                            <h3 class="tp-shop-widget-title">Reset Filter</h3><button class="tp-btn"> <a href="<?php echo base_url('/collection')?>"> Reset Filter </a> </button>
                         </div>
                     </div>
                 </div>
@@ -173,32 +186,5 @@
                 // getSort(i);
             });
         };
-        sort[2].onClick = function() {
-            console.log('hahahah');
-        };
-        const getSort = (type) => {
-            fetch(`<?php echo base_url('collection/sort') ?>?sort=${type}`, {
-                    method: 'GET',
-                })
-                .then(function(response) {
-                    return response.json(); // Chuyển đổi phản hồi thành đối tượng JSON
-                })
-                .then(function(data) {
-                    if (data.status === 'success') {
-
-                        alert(data.message);
-                        document.querySelector('.tp-shop-item-primary').innerHTML =
-                            data.data
-                        document.querySelector('.tp-shop-pagination').innerHTML =
-                            data.links
-
-                    } else {
-                        console.log(data.message);
-                        console.log(data.id);
-                        alert(data.message);
-
-                    }
-                });
-        }
     </script>
 </div>

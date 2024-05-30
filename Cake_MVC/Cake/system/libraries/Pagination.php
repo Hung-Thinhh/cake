@@ -488,8 +488,13 @@ class CI_Pagination
 			$this->cur_page = $this->CI->uri->segment($this->uri_segment);
 
 			// Remove any specified prefix/suffix from the segment.
-			if ($this->prefix !== '' or $this->suffix !== '') {
-				$this->cur_page = str_replace(array($this->prefix, $this->suffix), '', $this->cur_page);
+			if ($this->cur_page !== null) {
+				if ($this->prefix !== '' || $this->suffix !== '') {
+					$this->cur_page = str_replace(array($this->prefix, $this->suffix), '', $this->cur_page);
+				}
+			} else {
+				// Xử lý khi $this->cur_page là null, ví dụ: gán giá trị mặc định
+				$this->cur_page =0;
 			}
 		} else {
 			$this->cur_page = (string) $this->cur_page;
@@ -524,7 +529,7 @@ class CI_Pagination
 
 		// Calculate the start and end numbers. These determine
 		// which number to start and end the digit links with.
-		$start	= (($this->cur_page - $this->num_links) > 0) ? $this->cur_page - ($this->num_links - 1) : 1;
+		$start = ((intval($this->cur_page) - intval($this->num_links)) > 0) ? intval($this->cur_page) - (intval($this->num_links) - 1) : 1;
 		$end	= (($this->cur_page + $this->num_links) < $num_pages) ? $this->cur_page + $this->num_links : $num_pages;
 
 		// And here we go...

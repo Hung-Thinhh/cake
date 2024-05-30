@@ -90,7 +90,7 @@ $mota = $product->mota;
           </ul>
         </div>
 
-    
+
       </div>
     </div>
 
@@ -280,7 +280,7 @@ $mota = $product->mota;
         <h3 class="tp-section-title-6">Related Products</h3>
       </div>
       <?php
-        $data['layout'] = 4;
+      $data['layout'] = 4;
       $data['data'] = $related;
       $this->load->view('component/listProduct', $data);
       ?>
@@ -292,6 +292,46 @@ $mota = $product->mota;
 <script src="<?php echo base_url('/') ?>/public/js/cliend/chitietsp.js"></script>
 
 <script>
+  document.querySelector('.mua').onclick = () => {
+    console.log('aoaokaokaio');
+    listProduct = []
+    const id = <?php echo $productId ?>;
+    const name = document.querySelector('.name_sanpham').innerHTML;
+    const price = document.querySelector('.price_sanpham').innerHTML;
+    const count = document.querySelector('.count_input').value;
+    const product = {
+      id,
+      name,
+      price,
+      count
+    }
+    console.log(product)
+    listProduct.push(product)
+    console.log(listProduct)
+
+    function formatCurrency(amount) {
+      // Chuyển số thành chuỗi và thêm dấu phẩy ngăn cách hàng nghìn
+      const formattedAmount = amount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+
+      // Thêm chữ VND vào cuối chuỗi
+      const formattedCurrency = formattedAmount + ' VND';
+
+      return formattedCurrency;
+    }
+
+    // Chuyển số 50000 thành chuỗi theo định dạng '500,000 VND'
+    const amount = Number(count)*<?php echo $productGia ?>;
+    const formattedAmount = formatCurrency(amount);
+    console.log(formattedAmount); // Output: "500,000 VND"
+    html = {
+      listProduct: listProduct,
+      total: formattedAmount
+    }
+    console.log(html)
+    localStorage.setItem('checkout', JSON.stringify(html));
+    console.log("mới click")
+    window.location.href = '<?php echo base_url('checkout') ?>';
+  }
   document.addEventListener('DOMContentLoaded', function() {
     const myForm = document.getElementById('myForm');
     myForm.addEventListener('submit', function(event) {
@@ -299,7 +339,7 @@ $mota = $product->mota;
 
       const formData = new FormData(myForm); // Lấy dữ liệu từ form
 
-      fetch('<?php echo base_url('addCard/'.$this->uri->segment(2))  ?>', {
+      fetch('<?php echo base_url('addCard/' . $this->uri->segment(2))  ?>', {
           method: 'POST',
           body: formData
         })
@@ -320,5 +360,6 @@ $mota = $product->mota;
         });
 
     });
+
   });
 </script>

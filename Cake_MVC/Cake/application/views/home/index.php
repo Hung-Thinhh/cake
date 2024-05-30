@@ -48,16 +48,16 @@
         </div>
     </div>
 </div>
-<main class="newsanpham">
+<main class="newsanpham mt-5">
     <div class="newsanpham_container container">
         <p class="newsanpham_head mb-4">New Products</p>
         <div class="newsanpham_wrap mb-5">
-        
-        <?php 
-        $data['data'] = $getnewsp['result'];
-        $data['layout'] = 4;
-        $this->load->view('component/listProduct',$data); 
-        ?>
+
+            <?php
+            $data['data'] = $getnewsp['result'];
+            $data['layout'] = 4;
+            $this->load->view('component/listProduct', $data);
+            ?>
         </div>
         <!-- <div class="newsanpham_btn">
             <a href="./index.php?blocks=menusp&fill=sanphammoi">Xem Thêm</a>
@@ -72,8 +72,8 @@
                 <div class="tp-product-side-banner text-center mb-5" style="background-color:#eeebe4;" data-bg-color="#EEEBE4">
                     <div class="tp-product-side-banner-content">
                         <div class="tp-product-side-banner-subtitle mb-3"><img src="https://shofi-grocery.vercel.app/images/product/side/pre-title.png" alt=""></div>
-                        <h3 class="tp-product-side-banner-title"> Get Up to 26% Off Vegetables </h3>
-                        <div class="tp-product-side-banner-btn mb-4"><a href="/shop" class="tp-btn-green tp-btn-green-sm"> Shop Now <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <h3 class="tp-product-side-banner-title"> Giảm lên đến 17% cho các loại bánh Socola </h3>
+                        <div class="tp-product-side-banner-btn mb-4"><a href="/collection" class="tp-btn-green tp-btn-green-sm"> Xem ngay <svg width="17" height="15" viewBox="0 0 17 15" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <path d="M16 7.49976L1 7.49976" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
                                     <path d="M9.9502 1.47541L16.0002 7.49941L9.9502 13.5244" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
                                 </svg></a></div>
@@ -83,80 +83,63 @@
             </div>
             <div class="col-xl-4 col-lg-4 col-md-6">
                 <div class="tp-product-sm-wrapper-5 mb-5">
-                    <h3 class="tp-product-sm-section-title"> Top Selling Products <svg width="82" height="22" viewBox="0 0 82 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <h3 class="tp-product-sm-section-title"> Sản phẩm bán chạy <svg width="82" height="22" viewBox="0 0 82 22" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M81 14.5798C0.890564 -8.05914 -5.81154 0.0503902 5.00322 21" stroke="currentColor" stroke-opacity="0.3" stroke-width="2" stroke-miterlimit="3.8637" stroke-linecap="round"></path>
                         </svg></h3>
-                    <div class="tp-product-sm-item-wrapper-5 is-translate-24 ms-3"><!--[-->
-                        <div class="tp-product-sm-item-5 d-flex align-items-center">
-                            <div class="tp-product-sm-thumb-5 "><a href="/product-details/1" class=""><img src="https://shofi-grocery.vercel.app/images/product/product-1.jpg" alt="product-image"></a></div>
-                            <div class="tp-product-sm-content-5">
-                                <div class="tp-product-sm-tag-5"><span><a href="#">Baby Food</a></span></div>
-                                <h4 class="tp-product-sm-title-5"><a href="/product-details/1" class="">Ergonomic Linen Pants</a></h4>
-                                <div class="tp-product-sm-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
-                                <div class="tp-product-sm-price-wrapper-5"><span class="tp-product-sm-price-5"> $25</span></div>
+                    <div class="tp-product-sm-item-wrapper-5 is-translate-24 ms-3">
+
+                        <?php foreach ($getSpBanchay as $sp) {
+                            $productId = $sp->id;
+                            $productName = $sp->ten_sp;
+                            $productGia = $sp->gia;
+                            $producTen = $sp->anh;
+                        ?>
+                            <div class="tp-product-sm-item-5 d-flex align-items-center">
+                                <div class="tp-product-sm-thumb-5 "><a href="<?php echo base_url('chitietsp/'.$productId)  ?>" class=""><img src="<?php echo base_url('/') ?>/public/img/img/<?php echo $producTen ?>" alt="product-image"></a></div>
+                                <div class="tp-product-sm-content-5">
+                                    <!-- <div class="tp-product-sm-tag-5"><span><a href="#">Baby Food</a></span></div> -->
+                                    <h4 class="tp-product-sm-title-5"><a href="<?php echo base_url('chitietsp/'.$productId)  ?>" class=""><?php echo $productName?></a></h4>
+                                    <div class="tp-product-sm-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
+                                    <div class="tp-product-sm-price-wrapper-5"><span class="tp-product-sm-price-5"> <?php echo number_format($productGia) . ' VND' ?></span></div>
+                                </div>
                             </div>
-                        </div>
-                        <div class="tp-product-sm-item-5 d-flex align-items-center">
-                            <div class="tp-product-sm-thumb-5 "><a href="/product-details/3" class=""><img src="https://shofi-grocery.vercel.app/images/product/product-3.jpg" alt="product-image"></a></div>
-                            <div class="tp-product-sm-content-5">
-                                <div class="tp-product-sm-tag-5"><span><a href="#">Meat</a></span></div>
-                                <h4 class="tp-product-sm-title-5"><a href="/product-details/3" class="">Marshmallow Candy White</a></h4>
-                                <div class="tp-product-sm-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
-                                <div class="tp-product-sm-price-wrapper-5"><span class="tp-product-sm-price-5"> $50</span></div>
-                            </div>
-                        </div>
-                        <div class="tp-product-sm-item-5 d-flex align-items-center">
-                            <div class="tp-product-sm-thumb-5 "><a href="/product-details/5" class=""><img src="https://shofi-grocery.vercel.app/images/product/product-5.jpg" alt="product-image"></a></div>
-                            <div class="tp-product-sm-content-5">
-                                <div class="tp-product-sm-tag-5"><span><a href="#">Milk</a></span></div>
-                                <h4 class="tp-product-sm-title-5"><a href="/product-details/5" class="">Chocolate Protein Booster</a></h4>
-                                <div class="tp-product-sm-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
-                                <div class="tp-product-sm-price-wrapper-5"><span class="tp-product-sm-price-5"> $65</span></div>
-                            </div>
-                        </div><!--]-->
+                        <?php
+                        }
+                        ?>
                     </div>
                 </div>
             </div>
             <div class="col-xl-4 col-lg-4 col-md-6">
                 <div class="tp-product-sm-wrapper-5 mb-60">
-                    <h3 class="tp-product-sm-section-title"> Top Rated Products <svg width="82" height="22" viewBox="0 0 82 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <h3 class="tp-product-sm-section-title"> Sản phẩm hàng đầu <svg width="82" height="22" viewBox="0 0 82 22" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M81 14.5798C0.890564 -8.05914 -5.81154 0.0503902 5.00322 21" stroke="currentColor" stroke-opacity="0.3" stroke-width="2" stroke-miterlimit="3.8637" stroke-linecap="round"></path>
                         </svg></h3>
-                    <div class="tp-product-sm-item-wrapper-5"><!--[-->
-                        <div class="tp-product-sm-item-5 d-flex align-items-center">
-                            <div class="tp-product-sm-thumb-5 "><a href="/product-details/17" class=""><img src="https://shofi-grocery.vercel.app/images/product/product-17.jpg" alt="product-image"></a></div>
-                            <div class="tp-product-sm-content-5">
-                                <div class="tp-product-sm-tag-5"><span><a href="#">Seafood</a></span></div>
-                                <h4 class="tp-product-sm-title-5"><a href="/product-details/17" class="">Frozen Spinach</a></h4>
-                                <div class="tp-product-sm-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
-                                <div class="tp-product-sm-price-wrapper-5"><span class="tp-product-sm-price-5"> $60</span></div>
+                    <div class="tp-product-sm-item-wrapper-5">
+                    <?php foreach ($getSpHangdau as $sp) {
+                            $productId = $sp->id;
+                            $productName = $sp->ten_sp;
+                            $productGia = $sp->gia;
+                            $producTen = $sp->anh;
+                        ?>
+                            <div class="tp-product-sm-item-5 d-flex align-items-center">
+                                <div class="tp-product-sm-thumb-5 "><a href="<?php echo base_url('chitietsp/'.$productId)  ?>" class=""><img src="<?php echo base_url('/') ?>/public/img/img/<?php echo $producTen ?>" alt="product-image"></a></div>
+                                <div class="tp-product-sm-content-5">
+                                    <!-- <div class="tp-product-sm-tag-5"><span><a href="#">Baby Food</a></span></div> -->
+                                    <h4 class="tp-product-sm-title-5"><a href="<?php echo base_url('chitietsp/'.$productId)  ?>" class=""><?php echo $productName?></a></h4>
+                                    <div class="tp-product-sm-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
+                                    <div class="tp-product-sm-price-wrapper-5"><span class="tp-product-sm-price-5"> <?php echo number_format($productGia) . ' VND' ?></span></div>
+                                </div>
                             </div>
-                        </div>
-                        <div class="tp-product-sm-item-5 d-flex align-items-center">
-                            <div class="tp-product-sm-thumb-5 "><a href="/product-details/13" class=""><img src="https://shofi-grocery.vercel.app/images/product/product-13.jpg" alt="product-image"></a></div>
-                            <div class="tp-product-sm-content-5">
-                                <div class="tp-product-sm-tag-5"><span><a href="#">Strawberry</a></span></div>
-                                <h4 class="tp-product-sm-title-5"><a href="/product-details/13" class="">Mangosteen Organic</a></h4>
-                                <div class="tp-product-sm-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
-                                <div class="tp-product-sm-price-wrapper-5"><span class="tp-product-sm-price-5"> $78</span></div>
-                            </div>
-                        </div>
-                        <div class="tp-product-sm-item-5 d-flex align-items-center">
-                            <div class="tp-product-sm-thumb-5 "><a href="/product-details/9" class=""><img src="https://shofi-grocery.vercel.app/images/product/product-9.jpg" alt="product-image"></a></div>
-                            <div class="tp-product-sm-content-5">
-                                <div class="tp-product-sm-tag-5"><span><a href="#">Tomato</a></span></div>
-                                <h4 class="tp-product-sm-title-5"><a href="/product-details/9" class="">Soda Water Maker</a></h4>
-                                <div class="tp-product-sm-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
-                                <div class="tp-product-sm-price-wrapper-5"><span class="tp-product-sm-price-5"> $55</span></div>
-                            </div>
-                        </div><!--]-->
+                        <?php
+                        }
+                        ?>
                     </div>
                 </div>
             </div>
         </div>
     </div>
 </section>
-<section class="tp-best-seller-area pt-110 pb-5">
+<!-- <section class="tp-best-seller-area pt-110 pb-5">
     <div class="container">
         <div class="row">
             <div class="col-xl-3 col-lg-4 col-md-5 col-sm-7">
@@ -186,7 +169,7 @@
                             <div class="carousel-inner">
                                 <div class="carousel-item active " data-mdb-interval="10000">
                                     <div class="carousel-item-main">
-                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;"><!--[-->
+                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;">
                                             <div class="tp-product-item-5 position-relative white-bg mb-40">
                                                 <div class="tp-product-thumb-5 w-img mb-3"><a href="/product-details/16" class=""><img src="https://shofi-grocery.vercel.app/images/product/product-9.jpg" alt="product-image"></a>
                                                     <div class="tp-product-action-2 tp-product-action-5 tp-product-action-greenStyle">
@@ -197,7 +180,7 @@
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M5.15374 18.0409C5.04074 18.0409 4.94874 18.1329 4.94874 18.2459C4.94874 18.4729 5.35974 18.4729 5.35974 18.2459C5.35974 18.1329 5.26674 18.0409 5.15374 18.0409ZM5.15374 19.5409C4.43974 19.5409 3.85974 18.9599 3.85974 18.2459C3.85974 17.5319 4.43974 16.9519 5.15374 16.9519C5.86774 16.9519 6.44874 17.5319 6.44874 18.2459C6.44874 18.9599 5.86774 19.5409 5.15374 19.5409Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.435 17.702C16.736 17.702 16.98 17.945 16.98 18.246C16.98 18.547 16.736 18.791 16.435 18.791C16.133 18.791 15.89 18.547 15.89 18.246C15.89 17.945 16.133 17.702 16.435 17.702Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.434 18.0409C16.322 18.0409 16.23 18.1329 16.23 18.2459C16.231 18.4749 16.641 18.4729 16.64 18.2459C16.64 18.1329 16.547 18.0409 16.434 18.0409ZM16.434 19.5409C15.72 19.5409 15.14 18.9599 15.14 18.2459C15.14 17.5319 15.72 16.9519 16.434 16.9519C17.149 16.9519 17.73 17.5319 17.73 18.2459C17.73 18.9599 17.149 19.5409 16.434 19.5409Z" fill="currentColor"></path>
-                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><!----><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M9.99938 5.64111C8.66938 5.64111 7.58838 6.72311 7.58838 8.05311C7.58838 9.38211 8.66938 10.4631 9.99938 10.4631C11.3294 10.4631 12.4114 9.38211 12.4114 8.05311C12.4114 6.72311 11.3294 5.64111 9.99938 5.64111ZM9.99938 11.9631C7.84238 11.9631 6.08838 10.2091 6.08838 8.05311C6.08838 5.89611 7.84238 4.14111 9.99938 4.14111C12.1564 4.14111 13.9114 5.89611 13.9114 8.05311C13.9114 10.2091 12.1564 11.9631 9.99938 11.9631Z" fill="currentColor"></path>
                                                                     <g mask="url(#mask0_1211_721)">
                                                                         <path fill-rule="evenodd" clip-rule="evenodd" d="M1.56975 8.05226C3.42975 12.1613 6.56275 14.6043 9.99975 14.6053C13.4368 14.6043 16.5697 12.1613 18.4298 8.05226C16.5697 3.94426 13.4368 1.50126 9.99975 1.50026C6.56375 1.50126 3.42975 3.94426 1.56975 8.05226ZM10.0017 16.1053H9.99775H9.99675C5.86075 16.1023 2.14675 13.2033 0.06075 8.34826C-0.02025 8.15926 -0.02025 7.94526 0.06075 7.75626C2.14675 2.90226 5.86175 0.00326172 9.99675 0.000261719C9.99875 -0.000738281 9.99875 -0.000738281 9.99975 0.000261719C10.0017 -0.000738281 10.0017 -0.000738281 10.0028 0.000261719C14.1388 0.00326172 17.8527 2.90226 19.9387 7.75626C20.0208 7.94526 20.0208 8.15926 19.9387 8.34826C17.8537 13.2033 14.1388 16.1023 10.0028 16.1053H10.0017Z" fill="currentColor"></path>
@@ -219,9 +202,9 @@
                                                     <div class="tp-product-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
                                                     <div class="tp-product-price-wrapper-5"><span class="tp-product-price-5 new-price">$45.00</span></div>
                                                 </div>
-                                            </div><!--]--><!---->
+                                            </div>
                                         </div>
-                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;"><!--[-->
+                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;">
                                             <div class="tp-product-item-5 position-relative white-bg mb-40">
                                                 <div class="tp-product-thumb-5 w-img mb-3"><a href="/product-details/16" class=""><img src="https://shofi-grocery.vercel.app/images/product/product-9.jpg" alt="product-image"></a>
                                                     <div class="tp-product-action-2 tp-product-action-5 tp-product-action-greenStyle">
@@ -232,7 +215,7 @@
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M5.15374 18.0409C5.04074 18.0409 4.94874 18.1329 4.94874 18.2459C4.94874 18.4729 5.35974 18.4729 5.35974 18.2459C5.35974 18.1329 5.26674 18.0409 5.15374 18.0409ZM5.15374 19.5409C4.43974 19.5409 3.85974 18.9599 3.85974 18.2459C3.85974 17.5319 4.43974 16.9519 5.15374 16.9519C5.86774 16.9519 6.44874 17.5319 6.44874 18.2459C6.44874 18.9599 5.86774 19.5409 5.15374 19.5409Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.435 17.702C16.736 17.702 16.98 17.945 16.98 18.246C16.98 18.547 16.736 18.791 16.435 18.791C16.133 18.791 15.89 18.547 15.89 18.246C15.89 17.945 16.133 17.702 16.435 17.702Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.434 18.0409C16.322 18.0409 16.23 18.1329 16.23 18.2459C16.231 18.4749 16.641 18.4729 16.64 18.2459C16.64 18.1329 16.547 18.0409 16.434 18.0409ZM16.434 19.5409C15.72 19.5409 15.14 18.9599 15.14 18.2459C15.14 17.5319 15.72 16.9519 16.434 16.9519C17.149 16.9519 17.73 17.5319 17.73 18.2459C17.73 18.9599 17.149 19.5409 16.434 19.5409Z" fill="currentColor"></path>
-                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><!----><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M9.99938 5.64111C8.66938 5.64111 7.58838 6.72311 7.58838 8.05311C7.58838 9.38211 8.66938 10.4631 9.99938 10.4631C11.3294 10.4631 12.4114 9.38211 12.4114 8.05311C12.4114 6.72311 11.3294 5.64111 9.99938 5.64111ZM9.99938 11.9631C7.84238 11.9631 6.08838 10.2091 6.08838 8.05311C6.08838 5.89611 7.84238 4.14111 9.99938 4.14111C12.1564 4.14111 13.9114 5.89611 13.9114 8.05311C13.9114 10.2091 12.1564 11.9631 9.99938 11.9631Z" fill="currentColor"></path>
                                                                     <g mask="url(#mask0_1211_721)">
                                                                         <path fill-rule="evenodd" clip-rule="evenodd" d="M1.56975 8.05226C3.42975 12.1613 6.56275 14.6043 9.99975 14.6053C13.4368 14.6043 16.5697 12.1613 18.4298 8.05226C16.5697 3.94426 13.4368 1.50126 9.99975 1.50026C6.56375 1.50126 3.42975 3.94426 1.56975 8.05226ZM10.0017 16.1053H9.99775H9.99675C5.86075 16.1023 2.14675 13.2033 0.06075 8.34826C-0.02025 8.15926 -0.02025 7.94526 0.06075 7.75626C2.14675 2.90226 5.86175 0.00326172 9.99675 0.000261719C9.99875 -0.000738281 9.99875 -0.000738281 9.99975 0.000261719C10.0017 -0.000738281 10.0017 -0.000738281 10.0028 0.000261719C14.1388 0.00326172 17.8527 2.90226 19.9387 7.75626C20.0208 7.94526 20.0208 8.15926 19.9387 8.34826C17.8537 13.2033 14.1388 16.1023 10.0028 16.1053H10.0017Z" fill="currentColor"></path>
@@ -254,9 +237,9 @@
                                                     <div class="tp-product-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
                                                     <div class="tp-product-price-wrapper-5"><span class="tp-product-price-5 new-price">$45.00</span></div>
                                                 </div>
-                                            </div><!--]--><!---->
+                                            </div>
                                         </div>
-                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;"><!--[-->
+                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;">
                                             <div class="tp-product-item-5 position-relative white-bg mb-40">
                                                 <div class="tp-product-thumb-5 w-img mb-3"><a href="/product-details/16" class=""><img src="https://shofi-grocery.vercel.app/images/product/product-9.jpg" alt="product-image"></a>
                                                     <div class="tp-product-action-2 tp-product-action-5 tp-product-action-greenStyle">
@@ -267,7 +250,7 @@
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M5.15374 18.0409C5.04074 18.0409 4.94874 18.1329 4.94874 18.2459C4.94874 18.4729 5.35974 18.4729 5.35974 18.2459C5.35974 18.1329 5.26674 18.0409 5.15374 18.0409ZM5.15374 19.5409C4.43974 19.5409 3.85974 18.9599 3.85974 18.2459C3.85974 17.5319 4.43974 16.9519 5.15374 16.9519C5.86774 16.9519 6.44874 17.5319 6.44874 18.2459C6.44874 18.9599 5.86774 19.5409 5.15374 19.5409Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.435 17.702C16.736 17.702 16.98 17.945 16.98 18.246C16.98 18.547 16.736 18.791 16.435 18.791C16.133 18.791 15.89 18.547 15.89 18.246C15.89 17.945 16.133 17.702 16.435 17.702Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.434 18.0409C16.322 18.0409 16.23 18.1329 16.23 18.2459C16.231 18.4749 16.641 18.4729 16.64 18.2459C16.64 18.1329 16.547 18.0409 16.434 18.0409ZM16.434 19.5409C15.72 19.5409 15.14 18.9599 15.14 18.2459C15.14 17.5319 15.72 16.9519 16.434 16.9519C17.149 16.9519 17.73 17.5319 17.73 18.2459C17.73 18.9599 17.149 19.5409 16.434 19.5409Z" fill="currentColor"></path>
-                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><!----><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M9.99938 5.64111C8.66938 5.64111 7.58838 6.72311 7.58838 8.05311C7.58838 9.38211 8.66938 10.4631 9.99938 10.4631C11.3294 10.4631 12.4114 9.38211 12.4114 8.05311C12.4114 6.72311 11.3294 5.64111 9.99938 5.64111ZM9.99938 11.9631C7.84238 11.9631 6.08838 10.2091 6.08838 8.05311C6.08838 5.89611 7.84238 4.14111 9.99938 4.14111C12.1564 4.14111 13.9114 5.89611 13.9114 8.05311C13.9114 10.2091 12.1564 11.9631 9.99938 11.9631Z" fill="currentColor"></path>
                                                                     <g mask="url(#mask0_1211_721)">
                                                                         <path fill-rule="evenodd" clip-rule="evenodd" d="M1.56975 8.05226C3.42975 12.1613 6.56275 14.6043 9.99975 14.6053C13.4368 14.6043 16.5697 12.1613 18.4298 8.05226C16.5697 3.94426 13.4368 1.50126 9.99975 1.50026C6.56375 1.50126 3.42975 3.94426 1.56975 8.05226ZM10.0017 16.1053H9.99775H9.99675C5.86075 16.1023 2.14675 13.2033 0.06075 8.34826C-0.02025 8.15926 -0.02025 7.94526 0.06075 7.75626C2.14675 2.90226 5.86175 0.00326172 9.99675 0.000261719C9.99875 -0.000738281 9.99875 -0.000738281 9.99975 0.000261719C10.0017 -0.000738281 10.0017 -0.000738281 10.0028 0.000261719C14.1388 0.00326172 17.8527 2.90226 19.9387 7.75626C20.0208 7.94526 20.0208 8.15926 19.9387 8.34826C17.8537 13.2033 14.1388 16.1023 10.0028 16.1053H10.0017Z" fill="currentColor"></path>
@@ -289,14 +272,14 @@
                                                     <div class="tp-product-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
                                                     <div class="tp-product-price-wrapper-5"><span class="tp-product-price-5 new-price">$45.00</span></div>
                                                 </div>
-                                            </div><!--]--><!---->
+                                            </div>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="carousel-item" data-mdb-interval="10000">
 
                                     <div class="carousel-item-main">
-                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;"><!--[-->
+                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;">
                                             <div class="tp-product-item-5 position-relative white-bg mb-40">
                                                 <div class="tp-product-thumb-5 w-img mb-3"><a href="/product-details/16" class=""><img src="https://shofi-grocery.vercel.app/images/product/product-9.jpg" alt="product-image"></a>
                                                     <div class="tp-product-action-2 tp-product-action-5 tp-product-action-greenStyle">
@@ -307,7 +290,7 @@
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M5.15374 18.0409C5.04074 18.0409 4.94874 18.1329 4.94874 18.2459C4.94874 18.4729 5.35974 18.4729 5.35974 18.2459C5.35974 18.1329 5.26674 18.0409 5.15374 18.0409ZM5.15374 19.5409C4.43974 19.5409 3.85974 18.9599 3.85974 18.2459C3.85974 17.5319 4.43974 16.9519 5.15374 16.9519C5.86774 16.9519 6.44874 17.5319 6.44874 18.2459C6.44874 18.9599 5.86774 19.5409 5.15374 19.5409Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.435 17.702C16.736 17.702 16.98 17.945 16.98 18.246C16.98 18.547 16.736 18.791 16.435 18.791C16.133 18.791 15.89 18.547 15.89 18.246C15.89 17.945 16.133 17.702 16.435 17.702Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.434 18.0409C16.322 18.0409 16.23 18.1329 16.23 18.2459C16.231 18.4749 16.641 18.4729 16.64 18.2459C16.64 18.1329 16.547 18.0409 16.434 18.0409ZM16.434 19.5409C15.72 19.5409 15.14 18.9599 15.14 18.2459C15.14 17.5319 15.72 16.9519 16.434 16.9519C17.149 16.9519 17.73 17.5319 17.73 18.2459C17.73 18.9599 17.149 19.5409 16.434 19.5409Z" fill="currentColor"></path>
-                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><!----><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M9.99938 5.64111C8.66938 5.64111 7.58838 6.72311 7.58838 8.05311C7.58838 9.38211 8.66938 10.4631 9.99938 10.4631C11.3294 10.4631 12.4114 9.38211 12.4114 8.05311C12.4114 6.72311 11.3294 5.64111 9.99938 5.64111ZM9.99938 11.9631C7.84238 11.9631 6.08838 10.2091 6.08838 8.05311C6.08838 5.89611 7.84238 4.14111 9.99938 4.14111C12.1564 4.14111 13.9114 5.89611 13.9114 8.05311C13.9114 10.2091 12.1564 11.9631 9.99938 11.9631Z" fill="currentColor"></path>
                                                                     <g mask="url(#mask0_1211_721)">
                                                                         <path fill-rule="evenodd" clip-rule="evenodd" d="M1.56975 8.05226C3.42975 12.1613 6.56275 14.6043 9.99975 14.6053C13.4368 14.6043 16.5697 12.1613 18.4298 8.05226C16.5697 3.94426 13.4368 1.50126 9.99975 1.50026C6.56375 1.50126 3.42975 3.94426 1.56975 8.05226ZM10.0017 16.1053H9.99775H9.99675C5.86075 16.1023 2.14675 13.2033 0.06075 8.34826C-0.02025 8.15926 -0.02025 7.94526 0.06075 7.75626C2.14675 2.90226 5.86175 0.00326172 9.99675 0.000261719C9.99875 -0.000738281 9.99875 -0.000738281 9.99975 0.000261719C10.0017 -0.000738281 10.0017 -0.000738281 10.0028 0.000261719C14.1388 0.00326172 17.8527 2.90226 19.9387 7.75626C20.0208 7.94526 20.0208 8.15926 19.9387 8.34826C17.8537 13.2033 14.1388 16.1023 10.0028 16.1053H10.0017Z" fill="currentColor"></path>
@@ -329,9 +312,9 @@
                                                     <div class="tp-product-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
                                                     <div class="tp-product-price-wrapper-5"><span class="tp-product-price-5 new-price">$45.00</span></div>
                                                 </div>
-                                            </div><!--]--><!---->
+                                            </div>
                                         </div>
-                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;"><!--[-->
+                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;">
                                             <div class="tp-product-item-5 position-relative white-bg mb-40">
                                                 <div class="tp-product-thumb-5 w-img mb-3"><a href="/product-details/16" class=""><img src="https://shofi-grocery.vercel.app/images/product/product-9.jpg" alt="product-image"></a>
                                                     <div class="tp-product-action-2 tp-product-action-5 tp-product-action-greenStyle">
@@ -342,7 +325,7 @@
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M5.15374 18.0409C5.04074 18.0409 4.94874 18.1329 4.94874 18.2459C4.94874 18.4729 5.35974 18.4729 5.35974 18.2459C5.35974 18.1329 5.26674 18.0409 5.15374 18.0409ZM5.15374 19.5409C4.43974 19.5409 3.85974 18.9599 3.85974 18.2459C3.85974 17.5319 4.43974 16.9519 5.15374 16.9519C5.86774 16.9519 6.44874 17.5319 6.44874 18.2459C6.44874 18.9599 5.86774 19.5409 5.15374 19.5409Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.435 17.702C16.736 17.702 16.98 17.945 16.98 18.246C16.98 18.547 16.736 18.791 16.435 18.791C16.133 18.791 15.89 18.547 15.89 18.246C15.89 17.945 16.133 17.702 16.435 17.702Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.434 18.0409C16.322 18.0409 16.23 18.1329 16.23 18.2459C16.231 18.4749 16.641 18.4729 16.64 18.2459C16.64 18.1329 16.547 18.0409 16.434 18.0409ZM16.434 19.5409C15.72 19.5409 15.14 18.9599 15.14 18.2459C15.14 17.5319 15.72 16.9519 16.434 16.9519C17.149 16.9519 17.73 17.5319 17.73 18.2459C17.73 18.9599 17.149 19.5409 16.434 19.5409Z" fill="currentColor"></path>
-                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><!----><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M9.99938 5.64111C8.66938 5.64111 7.58838 6.72311 7.58838 8.05311C7.58838 9.38211 8.66938 10.4631 9.99938 10.4631C11.3294 10.4631 12.4114 9.38211 12.4114 8.05311C12.4114 6.72311 11.3294 5.64111 9.99938 5.64111ZM9.99938 11.9631C7.84238 11.9631 6.08838 10.2091 6.08838 8.05311C6.08838 5.89611 7.84238 4.14111 9.99938 4.14111C12.1564 4.14111 13.9114 5.89611 13.9114 8.05311C13.9114 10.2091 12.1564 11.9631 9.99938 11.9631Z" fill="currentColor"></path>
                                                                     <g mask="url(#mask0_1211_721)">
                                                                         <path fill-rule="evenodd" clip-rule="evenodd" d="M1.56975 8.05226C3.42975 12.1613 6.56275 14.6043 9.99975 14.6053C13.4368 14.6043 16.5697 12.1613 18.4298 8.05226C16.5697 3.94426 13.4368 1.50126 9.99975 1.50026C6.56375 1.50126 3.42975 3.94426 1.56975 8.05226ZM10.0017 16.1053H9.99775H9.99675C5.86075 16.1023 2.14675 13.2033 0.06075 8.34826C-0.02025 8.15926 -0.02025 7.94526 0.06075 7.75626C2.14675 2.90226 5.86175 0.00326172 9.99675 0.000261719C9.99875 -0.000738281 9.99875 -0.000738281 9.99975 0.000261719C10.0017 -0.000738281 10.0017 -0.000738281 10.0028 0.000261719C14.1388 0.00326172 17.8527 2.90226 19.9387 7.75626C20.0208 7.94526 20.0208 8.15926 19.9387 8.34826C17.8537 13.2033 14.1388 16.1023 10.0028 16.1053H10.0017Z" fill="currentColor"></path>
@@ -364,9 +347,9 @@
                                                     <div class="tp-product-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
                                                     <div class="tp-product-price-wrapper-5"><span class="tp-product-price-5 new-price">$45.00</span></div>
                                                 </div>
-                                            </div><!--]--><!---->
+                                            </div>
                                         </div>
-                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;"><!--[-->
+                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;">
                                             <div class="tp-product-item-5 position-relative white-bg mb-40">
                                                 <div class="tp-product-thumb-5 w-img mb-3"><a href="/product-details/16" class=""><img src="https://shofi-grocery.vercel.app/images/product/product-9.jpg" alt="product-image"></a>
                                                     <div class="tp-product-action-2 tp-product-action-5 tp-product-action-greenStyle">
@@ -377,7 +360,7 @@
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M5.15374 18.0409C5.04074 18.0409 4.94874 18.1329 4.94874 18.2459C4.94874 18.4729 5.35974 18.4729 5.35974 18.2459C5.35974 18.1329 5.26674 18.0409 5.15374 18.0409ZM5.15374 19.5409C4.43974 19.5409 3.85974 18.9599 3.85974 18.2459C3.85974 17.5319 4.43974 16.9519 5.15374 16.9519C5.86774 16.9519 6.44874 17.5319 6.44874 18.2459C6.44874 18.9599 5.86774 19.5409 5.15374 19.5409Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.435 17.702C16.736 17.702 16.98 17.945 16.98 18.246C16.98 18.547 16.736 18.791 16.435 18.791C16.133 18.791 15.89 18.547 15.89 18.246C15.89 17.945 16.133 17.702 16.435 17.702Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.434 18.0409C16.322 18.0409 16.23 18.1329 16.23 18.2459C16.231 18.4749 16.641 18.4729 16.64 18.2459C16.64 18.1329 16.547 18.0409 16.434 18.0409ZM16.434 19.5409C15.72 19.5409 15.14 18.9599 15.14 18.2459C15.14 17.5319 15.72 16.9519 16.434 16.9519C17.149 16.9519 17.73 17.5319 17.73 18.2459C17.73 18.9599 17.149 19.5409 16.434 19.5409Z" fill="currentColor"></path>
-                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><!----><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M9.99938 5.64111C8.66938 5.64111 7.58838 6.72311 7.58838 8.05311C7.58838 9.38211 8.66938 10.4631 9.99938 10.4631C11.3294 10.4631 12.4114 9.38211 12.4114 8.05311C12.4114 6.72311 11.3294 5.64111 9.99938 5.64111ZM9.99938 11.9631C7.84238 11.9631 6.08838 10.2091 6.08838 8.05311C6.08838 5.89611 7.84238 4.14111 9.99938 4.14111C12.1564 4.14111 13.9114 5.89611 13.9114 8.05311C13.9114 10.2091 12.1564 11.9631 9.99938 11.9631Z" fill="currentColor"></path>
                                                                     <g mask="url(#mask0_1211_721)">
                                                                         <path fill-rule="evenodd" clip-rule="evenodd" d="M1.56975 8.05226C3.42975 12.1613 6.56275 14.6043 9.99975 14.6053C13.4368 14.6043 16.5697 12.1613 18.4298 8.05226C16.5697 3.94426 13.4368 1.50126 9.99975 1.50026C6.56375 1.50126 3.42975 3.94426 1.56975 8.05226ZM10.0017 16.1053H9.99775H9.99675C5.86075 16.1023 2.14675 13.2033 0.06075 8.34826C-0.02025 8.15926 -0.02025 7.94526 0.06075 7.75626C2.14675 2.90226 5.86175 0.00326172 9.99675 0.000261719C9.99875 -0.000738281 9.99875 -0.000738281 9.99975 0.000261719C10.0017 -0.000738281 10.0017 -0.000738281 10.0028 0.000261719C14.1388 0.00326172 17.8527 2.90226 19.9387 7.75626C20.0208 7.94526 20.0208 8.15926 19.9387 8.34826C17.8537 13.2033 14.1388 16.1023 10.0028 16.1053H10.0017Z" fill="currentColor"></path>
@@ -399,13 +382,13 @@
                                                     <div class="tp-product-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
                                                     <div class="tp-product-price-wrapper-5"><span class="tp-product-price-5 new-price">$45.00</span></div>
                                                 </div>
-                                            </div><!--]--><!---->
+                                            </div>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="carousel-item" data-mdb-interval="10000">
                                     <div class="carousel-item-main">
-                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;"><!--[-->
+                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;">
                                             <div class="tp-product-item-5 position-relative white-bg mb-40">
                                                 <div class="tp-product-thumb-5 w-img mb-3"><a href="/product-details/16" class=""><img src="https://shofi-grocery.vercel.app/images/product/product-9.jpg" alt="product-image"></a>
                                                     <div class="tp-product-action-2 tp-product-action-5 tp-product-action-greenStyle">
@@ -416,7 +399,7 @@
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M5.15374 18.0409C5.04074 18.0409 4.94874 18.1329 4.94874 18.2459C4.94874 18.4729 5.35974 18.4729 5.35974 18.2459C5.35974 18.1329 5.26674 18.0409 5.15374 18.0409ZM5.15374 19.5409C4.43974 19.5409 3.85974 18.9599 3.85974 18.2459C3.85974 17.5319 4.43974 16.9519 5.15374 16.9519C5.86774 16.9519 6.44874 17.5319 6.44874 18.2459C6.44874 18.9599 5.86774 19.5409 5.15374 19.5409Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.435 17.702C16.736 17.702 16.98 17.945 16.98 18.246C16.98 18.547 16.736 18.791 16.435 18.791C16.133 18.791 15.89 18.547 15.89 18.246C15.89 17.945 16.133 17.702 16.435 17.702Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.434 18.0409C16.322 18.0409 16.23 18.1329 16.23 18.2459C16.231 18.4749 16.641 18.4729 16.64 18.2459C16.64 18.1329 16.547 18.0409 16.434 18.0409ZM16.434 19.5409C15.72 19.5409 15.14 18.9599 15.14 18.2459C15.14 17.5319 15.72 16.9519 16.434 16.9519C17.149 16.9519 17.73 17.5319 17.73 18.2459C17.73 18.9599 17.149 19.5409 16.434 19.5409Z" fill="currentColor"></path>
-                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><!----><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M9.99938 5.64111C8.66938 5.64111 7.58838 6.72311 7.58838 8.05311C7.58838 9.38211 8.66938 10.4631 9.99938 10.4631C11.3294 10.4631 12.4114 9.38211 12.4114 8.05311C12.4114 6.72311 11.3294 5.64111 9.99938 5.64111ZM9.99938 11.9631C7.84238 11.9631 6.08838 10.2091 6.08838 8.05311C6.08838 5.89611 7.84238 4.14111 9.99938 4.14111C12.1564 4.14111 13.9114 5.89611 13.9114 8.05311C13.9114 10.2091 12.1564 11.9631 9.99938 11.9631Z" fill="currentColor"></path>
                                                                     <g mask="url(#mask0_1211_721)">
                                                                         <path fill-rule="evenodd" clip-rule="evenodd" d="M1.56975 8.05226C3.42975 12.1613 6.56275 14.6043 9.99975 14.6053C13.4368 14.6043 16.5697 12.1613 18.4298 8.05226C16.5697 3.94426 13.4368 1.50126 9.99975 1.50026C6.56375 1.50126 3.42975 3.94426 1.56975 8.05226ZM10.0017 16.1053H9.99775H9.99675C5.86075 16.1023 2.14675 13.2033 0.06075 8.34826C-0.02025 8.15926 -0.02025 7.94526 0.06075 7.75626C2.14675 2.90226 5.86175 0.00326172 9.99675 0.000261719C9.99875 -0.000738281 9.99875 -0.000738281 9.99975 0.000261719C10.0017 -0.000738281 10.0017 -0.000738281 10.0028 0.000261719C14.1388 0.00326172 17.8527 2.90226 19.9387 7.75626C20.0208 7.94526 20.0208 8.15926 19.9387 8.34826C17.8537 13.2033 14.1388 16.1023 10.0028 16.1053H10.0017Z" fill="currentColor"></path>
@@ -438,9 +421,9 @@
                                                     <div class="tp-product-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
                                                     <div class="tp-product-price-wrapper-5"><span class="tp-product-price-5 new-price">$45.00</span></div>
                                                 </div>
-                                            </div><!--]--><!---->
+                                            </div>
                                         </div>
-                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;"><!--[-->
+                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;">
                                             <div class="tp-product-item-5 position-relative white-bg mb-40">
                                                 <div class="tp-product-thumb-5 w-img mb-3"><a href="/product-details/16" class=""><img src="https://shofi-grocery.vercel.app/images/product/product-9.jpg" alt="product-image"></a>
                                                     <div class="tp-product-action-2 tp-product-action-5 tp-product-action-greenStyle">
@@ -451,7 +434,7 @@
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M5.15374 18.0409C5.04074 18.0409 4.94874 18.1329 4.94874 18.2459C4.94874 18.4729 5.35974 18.4729 5.35974 18.2459C5.35974 18.1329 5.26674 18.0409 5.15374 18.0409ZM5.15374 19.5409C4.43974 19.5409 3.85974 18.9599 3.85974 18.2459C3.85974 17.5319 4.43974 16.9519 5.15374 16.9519C5.86774 16.9519 6.44874 17.5319 6.44874 18.2459C6.44874 18.9599 5.86774 19.5409 5.15374 19.5409Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.435 17.702C16.736 17.702 16.98 17.945 16.98 18.246C16.98 18.547 16.736 18.791 16.435 18.791C16.133 18.791 15.89 18.547 15.89 18.246C15.89 17.945 16.133 17.702 16.435 17.702Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.434 18.0409C16.322 18.0409 16.23 18.1329 16.23 18.2459C16.231 18.4749 16.641 18.4729 16.64 18.2459C16.64 18.1329 16.547 18.0409 16.434 18.0409ZM16.434 19.5409C15.72 19.5409 15.14 18.9599 15.14 18.2459C15.14 17.5319 15.72 16.9519 16.434 16.9519C17.149 16.9519 17.73 17.5319 17.73 18.2459C17.73 18.9599 17.149 19.5409 16.434 19.5409Z" fill="currentColor"></path>
-                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><!----><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M9.99938 5.64111C8.66938 5.64111 7.58838 6.72311 7.58838 8.05311C7.58838 9.38211 8.66938 10.4631 9.99938 10.4631C11.3294 10.4631 12.4114 9.38211 12.4114 8.05311C12.4114 6.72311 11.3294 5.64111 9.99938 5.64111ZM9.99938 11.9631C7.84238 11.9631 6.08838 10.2091 6.08838 8.05311C6.08838 5.89611 7.84238 4.14111 9.99938 4.14111C12.1564 4.14111 13.9114 5.89611 13.9114 8.05311C13.9114 10.2091 12.1564 11.9631 9.99938 11.9631Z" fill="currentColor"></path>
                                                                     <g mask="url(#mask0_1211_721)">
                                                                         <path fill-rule="evenodd" clip-rule="evenodd" d="M1.56975 8.05226C3.42975 12.1613 6.56275 14.6043 9.99975 14.6053C13.4368 14.6043 16.5697 12.1613 18.4298 8.05226C16.5697 3.94426 13.4368 1.50126 9.99975 1.50026C6.56375 1.50126 3.42975 3.94426 1.56975 8.05226ZM10.0017 16.1053H9.99775H9.99675C5.86075 16.1023 2.14675 13.2033 0.06075 8.34826C-0.02025 8.15926 -0.02025 7.94526 0.06075 7.75626C2.14675 2.90226 5.86175 0.00326172 9.99675 0.000261719C9.99875 -0.000738281 9.99875 -0.000738281 9.99975 0.000261719C10.0017 -0.000738281 10.0017 -0.000738281 10.0028 0.000261719C14.1388 0.00326172 17.8527 2.90226 19.9387 7.75626C20.0208 7.94526 20.0208 8.15926 19.9387 8.34826C17.8537 13.2033 14.1388 16.1023 10.0028 16.1053H10.0017Z" fill="currentColor"></path>
@@ -473,9 +456,9 @@
                                                     <div class="tp-product-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
                                                     <div class="tp-product-price-wrapper-5"><span class="tp-product-price-5 new-price">$45.00</span></div>
                                                 </div>
-                                            </div><!--]--><!---->
+                                            </div>
                                         </div>
-                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;"><!--[-->
+                                        <div class="swiper-slide tp-best-item-5" style="width: 306px; margin-right: 24px;">
                                             <div class="tp-product-item-5 position-relative white-bg mb-40">
                                                 <div class="tp-product-thumb-5 w-img mb-3"><a href="/product-details/16" class=""><img src="https://shofi-grocery.vercel.app/images/product/product-9.jpg" alt="product-image"></a>
                                                     <div class="tp-product-action-2 tp-product-action-5 tp-product-action-greenStyle">
@@ -486,7 +469,7 @@
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M5.15374 18.0409C5.04074 18.0409 4.94874 18.1329 4.94874 18.2459C4.94874 18.4729 5.35974 18.4729 5.35974 18.2459C5.35974 18.1329 5.26674 18.0409 5.15374 18.0409ZM5.15374 19.5409C4.43974 19.5409 3.85974 18.9599 3.85974 18.2459C3.85974 17.5319 4.43974 16.9519 5.15374 16.9519C5.86774 16.9519 6.44874 17.5319 6.44874 18.2459C6.44874 18.9599 5.86774 19.5409 5.15374 19.5409Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.435 17.702C16.736 17.702 16.98 17.945 16.98 18.246C16.98 18.547 16.736 18.791 16.435 18.791C16.133 18.791 15.89 18.547 15.89 18.246C15.89 17.945 16.133 17.702 16.435 17.702Z" fill="currentColor"></path>
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M16.434 18.0409C16.322 18.0409 16.23 18.1329 16.23 18.2459C16.231 18.4749 16.641 18.4729 16.64 18.2459C16.64 18.1329 16.547 18.0409 16.434 18.0409ZM16.434 19.5409C15.72 19.5409 15.14 18.9599 15.14 18.2459C15.14 17.5319 15.72 16.9519 16.434 16.9519C17.149 16.9519 17.73 17.5319 17.73 18.2459C17.73 18.9599 17.149 19.5409 16.434 19.5409Z" fill="currentColor"></path>
-                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><!----><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                </svg><span class="tp-product-tooltip tp-product-tooltip-right">Add to Cart</span></button><button type="button" class="tp-product-action-btn-2 tp-product-quick-view-btn" data-bs-toggle="modal" data-bs-target="#product-modal-641e887d05f9ee1717e1348a"><svg width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M9.99938 5.64111C8.66938 5.64111 7.58838 6.72311 7.58838 8.05311C7.58838 9.38211 8.66938 10.4631 9.99938 10.4631C11.3294 10.4631 12.4114 9.38211 12.4114 8.05311C12.4114 6.72311 11.3294 5.64111 9.99938 5.64111ZM9.99938 11.9631C7.84238 11.9631 6.08838 10.2091 6.08838 8.05311C6.08838 5.89611 7.84238 4.14111 9.99938 4.14111C12.1564 4.14111 13.9114 5.89611 13.9114 8.05311C13.9114 10.2091 12.1564 11.9631 9.99938 11.9631Z" fill="currentColor"></path>
                                                                     <g mask="url(#mask0_1211_721)">
                                                                         <path fill-rule="evenodd" clip-rule="evenodd" d="M1.56975 8.05226C3.42975 12.1613 6.56275 14.6043 9.99975 14.6053C13.4368 14.6043 16.5697 12.1613 18.4298 8.05226C16.5697 3.94426 13.4368 1.50126 9.99975 1.50026C6.56375 1.50126 3.42975 3.94426 1.56975 8.05226ZM10.0017 16.1053H9.99775H9.99675C5.86075 16.1023 2.14675 13.2033 0.06075 8.34826C-0.02025 8.15926 -0.02025 7.94526 0.06075 7.75626C2.14675 2.90226 5.86175 0.00326172 9.99675 0.000261719C9.99875 -0.000738281 9.99875 -0.000738281 9.99975 0.000261719C10.0017 -0.000738281 10.0017 -0.000738281 10.0028 0.000261719C14.1388 0.00326172 17.8527 2.90226 19.9387 7.75626C20.0208 7.94526 20.0208 8.15926 19.9387 8.34826C17.8537 13.2033 14.1388 16.1023 10.0028 16.1053H10.0017Z" fill="currentColor"></path>
@@ -508,7 +491,7 @@
                                                     <div class="tp-product-rating-5"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star-half-stroke"></i></span></div>
                                                     <div class="tp-product-price-wrapper-5"><span class="tp-product-price-5 new-price">$45.00</span></div>
                                                 </div>
-                                            </div><!--]--><!---->
+                                            </div>
                                         </div>
                                     </div>
                                 </div>
@@ -527,7 +510,7 @@
             </div>
         </div>
     </div>
-</section>
+</section> -->
 <section class="tp-feature-area tp-feature-border-5 pb-55">
     <div class="container">
         <div class="tp-feature-inner-5">
