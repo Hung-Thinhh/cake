@@ -6,8 +6,8 @@
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" rel="stylesheet" />
   <!-- MDB -->
-  <link rel="stylesheet" type="text/css" href="../../MDB/css/mdb.min.css">
-  <link rel="stylesheet" type="text/css" href="../../public/css/cliend/main.css">
+  <link rel="stylesheet" type="text/css" href="<?php echo base_url('/') ?>/MDB/css/mdb.min.css">
+  <link rel="stylesheet" type="text/css" href="<?php echo base_url('/') ?>/public/css/cliend/main.css">
 </head>
 <style>
 .remember{

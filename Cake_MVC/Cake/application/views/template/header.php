@@ -9,11 +9,11 @@
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" rel="stylesheet" />
   <!-- MDB -->
-  <link rel="stylesheet" type="text/css" href="../../MDB/css/mdb.min.css">
+  <link rel="stylesheet" type="text/css" href="<?php echo base_url('/') ?>/MDB/css/mdb.min.css">
   <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> -->
-  <link rel="stylesheet" type="text/css" href="../../public/css/cliend/header.css">
-  <link rel="stylesheet" type="text/css" href="../../public/css/cliend/main.css">
+  <link rel="stylesheet" type="text/css" href="<?php echo base_url('/') ?>/public/css/cliend/header.css">
+  <link rel="stylesheet" type="text/css" href="<?php echo base_url('/') ?>/public/css/cliend/main.css">
   <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> -->
 </head>
@@ -24,8 +24,8 @@
     <div>
       <div class="tim">
         <div class="logo">
-          <a href="../">
-            <img src="../../../public/img/img/logo.png" alt="">
+          <a href="<?php echo base_url('/') ?>">
+            <img src="<?php echo base_url('/') ?>/public/img/img/logo.png" alt="">
           </a>
         </div>
         <div class="menu">

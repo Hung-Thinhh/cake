@@ -1,10 +1,10 @@
-<link rel="stylesheet" href="../../../public/css/cliend/newsp.css">
-<link rel="stylesheet" href="../../../public/css/cliend/home.css">
+<link rel="stylesheet" href="<?php echo base_url('/') ?>/public/css/cliend/newsp.css">
+<link rel="stylesheet" href="<?php echo base_url('/') ?>/public/css/cliend/home.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 <div class="slider" style="margin-top: 100px;">
-    <img src="../../../public/img/title.png" alt="" style="width: 100%;">
+    <img src="<?php echo base_url('/') ?>/public/img/title.png" alt="" style="width: 100%;">
 </div>
 <div class="popular container">
     <div class="popular_container ">
