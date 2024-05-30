@@ -1,9 +1,9 @@
-<link rel="stylesheet" href="../../../public/css/cliend/collection.css">
+<link rel="stylesheet" href="<?php echo base_url('/') ?>/public/css/cliend/collection.css">
 
 <div class="collection">
 
 
-    <section class="breadcrumb__area include-bg pt-100 pb-50" style="">
+    <section class="breadcrumb__area include-bg pt-100 pb-50" >
         <div class="container">
             <div class="row">
                 <div class="col-xxl-12">
@@ -19,7 +19,7 @@
             <div class="row">
                 <div class="col-xl-3 col-lg-4">
                     <div class="tp-shop-sidebar mr-10">
-                        <div class="tp-shop-widget mb-35">
+                        <!-- <div class="tp-shop-widget mb-35">
                             <h3 class="tp-shop-widget-title no-border">Price Filter</h3>
                             <div class="tp-shop-widget-content">
                                 <div class="tp-shop-widget-checkbox">
@@ -31,7 +31,7 @@
                                     </ul>
                                 </div>
                             </div>
-                        </div>
+                        </div> -->
                         <div class="tp-shop-widget mb-50">
                             <h3 class="tp-shop-widget-title">Product Status</h3>
                             <div class="tp-shop-widget-content">

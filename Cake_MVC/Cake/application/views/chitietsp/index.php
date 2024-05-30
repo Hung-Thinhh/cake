@@ -6,7 +6,7 @@ $producTen = $product->anh;
 $mota = $product->mota;
 
 ?>
-<link rel="stylesheet" href="../../../public/css/cliend/chitietsp.css">
+<link rel="stylesheet" href="<?php echo base_url('/') ?>/public/css/cliend/chitietsp.css">
 <script src="https://cdn.jsdelivr.net/npm/bs5-lightbox@1.8.3/dist/index.bundle.min.js"></script>
 <div class="container">
   <div class="sanpham_info">
@@ -17,10 +17,10 @@ $mota = $product->mota;
     <div class="sanpham_info_top">
       <div class="info_top_image">
         <!-- <div class="info_top_image_list">
-          <img src="../../../public/img/img/<?php echo $producTen ?>" alt="" />
+          <img src="<?php echo base_url('/') ?>/public/img/img/<?php echo $producTen ?>" alt="" />
         </div> -->
         <div class="info_top_image_full">
-          <img src="../../../public/img/img/<?php echo $producTen ?>" alt="" />
+          <img src="<?php echo base_url('/') ?>/public/img/img/<?php echo $producTen ?>" alt="" />
 
         </div>
       </div>
@@ -280,6 +280,7 @@ $mota = $product->mota;
         <h3 class="tp-section-title-6">Related Products</h3>
       </div>
       <?php
+        $data['layout'] = 4;
       $data['data'] = $related;
       $this->load->view('component/listProduct', $data);
       ?>
@@ -288,7 +289,7 @@ $mota = $product->mota;
   </div>
 </div>
 
-<script src="../../../public/js/cliend/chitietsp.js"></script>
+<script src="<?php echo base_url('/') ?>/public/js/cliend/chitietsp.js"></script>
 
 <script>
   document.addEventListener('DOMContentLoaded', function() {

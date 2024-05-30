@@ -14,7 +14,7 @@
 
         ?> -->
 
-<link rel="stylesheet" href="../../../public/css/cliend/cart.css">
+<link rel="stylesheet" href="<?php echo base_url('/') ?>/public/css/cliend/cart.css">
 
 <div class="cart_container container">
     <div class="cart_one">
@@ -44,7 +44,7 @@
                                         $producSoluong = $sp->soluong;
                                     ?>
                                         <tr id='<?php echo $productId ?>'>
-                                            <td class="tp-cart-img"><a href="/product-details/13" class="" style="background-color: rgb(242, 243, 245); display: block;"><img src="../../../public/img/img/<?php echo $producImg ?>" alt=""></a></td>
+                                            <td class="tp-cart-img"><a href="/product-details/13" class="" style="background-color: rgb(242, 243, 245); display: block;"><img src="<?php echo base_url('/') ?>/public/img/img/<?php echo $producImg ?>" alt=""></a></td>
                                             <td class="tp-cart-title"><a href="/product-details/13" class=""> <?php echo $productName ?></a></td>
                                             <td class="tp-cart-price"><span><?php echo number_format($productGia) . ' VND' ?></span></td>
                                             <td class="tp-cart-quantity">
@@ -101,8 +101,9 @@
             </div>
         </section>
     <?php } else { ?>
-        <section class="tp-cart-area pb-120">
+        <section class="tp-cart-area pb-120 mb-5">
             <h3>Bạn chưa có sản phẩm nào</h3>
+            <a href="/" class="tp-cart-checkout-btn back mt-3">Tiếp tục mua sắm</a>
         </section>
     <?php
     }
@@ -221,7 +222,14 @@
                         console.log(data.message);
                         console.log(data.id);
                         alert(data.message);
-                        document.querySelector('tbody').removeChild(del.parentElement.parentElement);
+                        if(del_btn.length<=1){
+                            document.querySelector('.tp-cart-area').innerHTML = `<h3>Bạn chưa có sản phẩm nào</h3>
+                            <a href="/" class="tp-cart-checkout-btn back mt-3">Tiếp tục mua sắm</a>
+                            `
+                        }else{
+
+                            document.querySelector('tbody').removeChild(del.parentElement.parentElement);
+                        }
                     } else {
                         console.log(data.message);
                         console.log(data.id);
