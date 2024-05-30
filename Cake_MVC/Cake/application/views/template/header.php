@@ -20,7 +20,7 @@
 
 <body>
   <div class="banhkem fix">
-  
+
     <div>
       <div class="tim">
         <div class="logo">
@@ -74,37 +74,38 @@
 
           // if (mysqli_fetch_assoc($result)['quyen'] == 1) {
           if (true) {
-        ?>
-            
-              
+            ?>
+
+
             <div class="dk">
               <div class="group_auth">
                 <p>
                   <i class="fa-solid fa-user"></i>
                 </p>
                 <div class="dropdown group_auth">
-                <a class="nav-link dropdown-toggle hidden-arrow  d-flex align-items-center" id="dropdownMenuButton" data-mdb-dropdown-init data-mdb-ripple-init aria-expanded="false">
-                 
-                  <span><?php echo $this->session->userdata('user')['username']; ?></span>
-                </a>
-                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownMenuLink">
-                  <li><a class="dropdown-item" href="#">My profile</a></li>
-                  <li><a class="dropdown-item" href="#">Settings</a></li>
-                  <li><a class="dropdown-item" href="<?php echo base_url('logout') ?>">Logout</a></li>
-                </ul>
-              </div>
-            
-               
+                  <a class="nav-link dropdown-toggle hidden-arrow  d-flex align-items-center" id="dropdownMenuButton"
+                    data-mdb-dropdown-init data-mdb-ripple-init aria-expanded="false">
+
+                    <span><?php echo $this->session->userdata('user')['username']; ?></span>
+                  </a>
+                  <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownMenuLink">
+                    <li><a class="dropdown-item" href="<?php echo base_url('profile') ?>">My profile</a></li>
+                    <li><a class="dropdown-item" href="#">Settings</a></li>
+                    <li><a class="dropdown-item" href="<?php echo base_url('logout') ?>">Logout</a></li>
+                  </ul>
+                </div>
+
+
               </div>
               <div class="cart">
-            <a href="<?php echo base_url('cart') ?>" class="show_cart"><i class="fa-solid fa-cart-plus"></i></a>
-          </div>
-            <?php
+                <a href="<?php echo base_url('cart') ?>" class="show_cart"><i class="fa-solid fa-cart-plus"></i></a>
+              </div>
+              <?php
           } else {
             header('location:./admin.php');
           }
         } else {
-            ?>
+          ?>
             <div class="dk">
               <div class="group_auth">
                 <p>
@@ -118,15 +119,15 @@
               </div>
 
             </div>
-          <?php
+            <?php
         }
-          ?>
-          
-            </div>
+        ?>
+
+        </div>
 
       </div>
     </div>
-    </div>
+  </div>
 </body>
 
 </html>

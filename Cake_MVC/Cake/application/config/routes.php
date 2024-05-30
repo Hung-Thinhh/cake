@@ -1,5 +1,5 @@
 <?php
-defined('BASEPATH') OR exit('No direct script access allowed');
+defined('BASEPATH') or exit('No direct script access allowed');
 
 /*
 | -------------------------------------------------------------------------
@@ -80,3 +80,4 @@ $route['collection']['GET'] = 'collection/index';
 $route['collection/sort']['GET'] = 'collection/sort';
 $route['category/(:any)/(:any)/(:any)']['GET'] = 'collection/category/$1/$2/$3';
 $route['category/']['GET'] = 'collection/category/index';
+$route['profile']['GET'] = 'profile/index';
