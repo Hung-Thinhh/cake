@@ -44,15 +44,20 @@ input[type=email]:focus, input[type=number]:focus, input[type=password]:focus, i
 }
 
 .info_top_image_full {
-    height: 320px;
-    width: 300px;
+    height: 500px;
+    width: 500px;
     position: relative;
     display: flex;
     justify-content: center;
-    padding-top: 50px ;
+    /* padding-top: 50px ; */
 }
 
-
+.chitiet{
+    font-size: 15px!important;
+}
+.tab-pane{
+    font-size: 17px !important;
+}
 .info_top_image_full img {
     width: 100%;
     background-color: #f7f7f7;

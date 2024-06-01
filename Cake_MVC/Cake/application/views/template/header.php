@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
+  <script src="https://kit.fontawesome.com/0a44fda8eb.js" crossorigin="anonymous"></script>
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" rel="stylesheet" />
@@ -84,7 +85,7 @@
             ?>
 
 
-            ?>
+            
 
 
             <div class="dk">
@@ -112,11 +113,11 @@
               </div>
               <?php
               
-            header('location:./admin.php');
+            // header('location:./admin.php');
           }
         } else {
           ?>
-          ?>
+          
             <div class="dk">
               <div class="group_auth">
                 <p>
@@ -131,12 +132,12 @@
 
             </div>
             <?php
-            <?php
+           
         }
         ?>
 
         </div>
-        ?>
+        
 
         </div>
 

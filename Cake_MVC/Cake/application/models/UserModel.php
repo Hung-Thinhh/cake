@@ -6,6 +6,7 @@ class UserModel extends CI_Model
         $query = $this->db->get('user');
         return $query->result();
     }
+    
     public function getUserById($id)
     {
         $query = $this->db->get_where('user', ['id' => $id]);
@@ -19,5 +20,14 @@ class UserModel extends CI_Model
     public function updateUser($id,$data){
         $query = $this->db->update('user',$data,['id'=>$id]);
         return $query;
+    }
+    public function getMyorder($id){
+        $query = $this->db->select('*')
+            ->from('dondathang')
+            ->join('cthd', 'dondathang.id = cthd.id_hd')
+            ->join('sanpham', 'sanpham.id = cthd.id_sp')
+            ->where('dondathang.id_kh', $id)
+            ->get();
+        return $query->result();
     }
 }

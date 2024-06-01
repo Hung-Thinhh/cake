@@ -97,37 +97,19 @@ $mota = $product->mota;
     <div class="nav_product my-5">
       <ul class="nav nav-tabs nav-justified mb-3" id="ex1" role="tablist">
         <li class="nav-item" role="presentation">
-          <a data-mdb-tab-init class="nav-link active" id="ex3-tab-1" href="#ex3-tabs-1" role="tab" aria-controls="ex3-tabs-1" aria-selected="true">Mô Tả</a>
+          <a data-mdb-tab-init class="nav-link active chitiet" id="ex3-tab-1" href="#ex3-tabs-1" role="tab" aria-controls="ex3-tabs-1" aria-selected="true">Mô Tả</a>
         </li>
+      
         <li class="nav-item" role="presentation">
-          <a data-mdb-tab-init class="nav-link" id="ex3-tab-2" href="#ex3-tabs-2" role="tab" aria-controls="ex3-tabs-2" aria-selected="false">Thông Tin </a>
-        </li>
-        <li class="nav-item" role="presentation">
-          <a data-mdb-tab-init class="nav-link" id="ex3-tab-3" href="#ex3-tabs-3" role="tab" aria-controls="ex3-tabs-3" aria-selected="false">Đánh giá</a>
+          <a data-mdb-tab-init class="nav-link chitiet" id="ex3-tab-3" href="#ex3-tabs-3" role="tab" aria-controls="ex3-tabs-3" aria-selected="false">Đánh giá</a>
         </li>
       </ul>
 
       <div class="tab-content" id="ex2-content">
         <div class="tab-pane fade show active my-5" id="ex3-tabs-1" role="tabpanel" aria-labelledby="ex3-tab-1">
-          <p> Mô tả</p>
           <?php echo $mota ?>
         </div>
-        <div class="tab-pane fade my-5" id="ex3-tabs-2" role="tabpanel" aria-labelledby="ex3-tab-2">
-          <table class="table table-bordered">
-
-            <tbody>
-              <tr>
-                <th scope="row">Weight</th>
-                <td>Mark</td>
-              </tr>
-              <tr>
-                <th scope="row">Dimensions</th>
-                <td>Jacob</td>
-              </tr>
-
-            </tbody>
-          </table>
-        </div>
+       
         <div class="tab-pane fade my-5" id="ex3-tabs-3" role="tabpanel" aria-labelledby="ex3-tab-3">
           <div class="tp-product-details-bottom ">
             <div class="container">
@@ -176,9 +158,9 @@ $mota = $product->mota;
                       <div class="tab-pane fade active show" id="nav-review" role="tabpanel" aria-labelledby="nav-review-tab" tabindex="0">
                         <div class="tp-product-details-review-wrapper pt-5">
                           <div class="row">
-                            <div class="col-lg-6">
-                              <div class="tp-product-details-review-statics">
-                                <div class="tp-product-details-review-number d-inline-block mb-5">
+                            <div class="col-lg-12">
+                              <div class="tp-product-details-review-statics d-flex">
+                                <div class="tp-product-details-review-number col-sm-5 mb-5">
                                   <h3 class="tp-product-details-review-number-title">Customer reviews</h3>
                                   <div class="tp-product-details-review-summery d-flex align-items-center">
                                     <div class="tp-product-details-review-summery-value"><span>4.5</span></div>
@@ -209,7 +191,7 @@ $mota = $product->mota;
                                     </div>
                                   </div>
                                 </div>
-                                <div class="tp-product-details-review-list pr-110">
+                                <div class="tp-product-details-review-list pr-110 mx-5 col-sm-8">
                                   <h3 class="tp-product-details-review-title">Rating &amp; Review</h3>
                                   <div>
                                     <div class="tp-product-details-review-avater d-flex align-items-start">
@@ -226,39 +208,7 @@ $mota = $product->mota;
                                 </div>
                               </div>
                             </div>
-                            <div class="col-lg-6">
-                              <div class="tp-product-details-review-form">
-                                <h3 class="tp-product-details-review-form-title">Review this product</h3>
-                                <p>Your email address will not be published. Required fields are marked *</p>
-                                <form>
-                                  <div class="tp-product-details-review-form-rating d-flex align-items-center">
-                                    <p>Your Rating :</p>
-                                    <div class="tp-product-details-review-form-rating-icon d-flex align-items-center"><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span><span><i class="fa-solid fa-star"></i></span></div>
-                                  </div>
-                                  <div class="tp-product-details-review-input-wrapper">
-                                    <div class="tp-product-details-review-input-box">
-                                      <div class="tp-product-details-review-input"><textarea name="message" id="message" placeholder="Write your message here..."></textarea></div>
-                                      <div class="tp-product-details-review-input-title"><label for="message">Write Review</label></div>
-                                      <div style="color: red;"></div>
-                                    </div>
-                                    <div class="tp-product-details-review-input-box">
-                                      <div class="tp-product-details-review-input"><input name="name" id="name" type="text" placeholder="Shahnewaz Sakil"></div>
-                                      <div class="tp-product-details-review-input-title"><label for="name">Your Name</label></div>
-                                      <div style="color: red;"></div>
-                                    </div>
-                                    <div class="tp-product-details-review-input-box">
-                                      <div class="tp-product-details-review-input"><input name="email" id="email" type="email" placeholder="shofi@mail.com"></div>
-                                      <div class="tp-product-details-review-input-title"><label for="email">Your Email</label></div>
-                                      <div style="color: red;"></div>
-                                    </div>
-                                  </div>
-                                  <div class="tp-product-details-review-suggetions mb-20">
-                                    <div class="tp-product-details-review-remeber"><input id="remeber" type="checkbox"><label for="remeber">Save my name, email, and website in this browser for the next time I comment. </label></div>
-                                  </div>
-                                  <div class="tp-product-details-review-btn-wrapper"><button type="submit" class="tp-product-details-review-btn">Submit</button></div>
-                                </form>
-                              </div>
-                            </div>
+                          
                           </div>
                         </div>
                       </div>

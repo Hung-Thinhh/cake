@@ -54,7 +54,9 @@ $route['404_override'] = '';
 $route['translate_uri_dashes'] = FALSE;
 //login
 $route['login']['GET'] = 'login/index';
+$route['dangky']['GET'] = 'login/dangky';
 $route['login-user']['POST'] = 'login/login';
+$route['dangky-user']['POST'] = 'login/senddangky';
 
 $route['dashboard']['GET'] = 'dashboardAdmin/index';
 $route['logout']['GET'] = 'dashboardAdmin/logout';
@@ -99,3 +101,6 @@ $route['category/']['GET'] = 'collection/category/index';
 $route['category/(:any)/(:any)']['GET'] = 'collection/category/$1/$2';
 
 $route['profile']['GET'] = 'profile/index';
+$route['editprofile']['POST'] = 'profile/edit';
+$route['myOrders']['GET'] = 'profile/order';
+$route['changepass']['GET'] = 'profile/changepass';

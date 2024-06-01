@@ -109,7 +109,7 @@ p{
 }
 .menu_item a, .menu_item p{
     color: #ef3570;
-    font-size: 18px;
+    font-size: 16px;
     cursor: pointer;
     transition: all 0.3s ease-in;
 }
@@ -138,6 +138,7 @@ i{
 .group_auth{
     display: flex;
     align-items: center;
+    font-size: 14px;
 }
 .right_auth{
     display: flex;
