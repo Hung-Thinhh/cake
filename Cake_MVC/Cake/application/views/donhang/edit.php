@@ -1,33 +1,47 @@
+<div class="px-5 py-3" style=" margin: 68px auto; width:60%; box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;">
+    
+<div>
+        <span>Ngày đặt hàng :</span>
+        <span><?php echo $donhang[0]['Ngaydathang'] ?></span>
+    </div>
+    <div>
+        <span>tên khách hàng :</span>
+        <span><?php echo $donhang[0]['hoten'] ?></span>
+    </div>
+    <div>
+        <span>Địa chỉ :</span>
+        <span><?php echo $donhang[0]['diachi'] ?></span>
+    </div>
+    <div>
+        <span>Số điện thoại :</span>
+        <span><?php echo $donhang[0]['SDT'] ?></span>
+    </div>
+    <div>
+        <span>Tổng tiền :</span>
+        <span><?php echo number_format($donhang[0]['Tongtien']) . ' VND'  ?></span>
+    </div>
 
+    <table class="table">
+        <thead>
+            <tr>
+                <th scope="col">Ảnh</th>
+                <th scope="col">tên sản phẩm</th>
+                <th scope="col">Giá</th>
+                <th scope="col">Số lượng</th>
+            </tr>
+        </thead>
+        <tbody>
+            <?php  foreach ($donhang as $donhangs) {
+                foreach ($donhangs['items'] as $item) { ?>
+                <tr>
+                    <td><img style="width: 70px;" src="<?php echo base_url('/') ?>/public/img/img/<?php echo $item['anh'] ?>" alt=""></td>
+                    <td><?php echo $item['ten_sp']?></td>
+                    <td><?php echo number_format($item['gia']) . ' VND' ?></td>
+                    <td><?php echo $item['soluong']?></td>
+                <tr>
+                <?php }} ?>
 
-<main class="" style="margin: 68px;">
-    <form action="<?php echo base_url('product/update/'.$product->id) ?>" method="POST" enctype="multipart/form-data">
-        
-        <!-- 2 column grid layout with text inputs for the first and last names -->
-        <div class="row mb-4">
-            <div class="col">
-                <div class="form-outline" data-mdb-input-init>
-                    <input type="text" name="name" id="form12" class="form-control" value="<?php echo $product->ten_sp?>"/>
-                    <label class="form-label" for="form12">Tên sản phẩm</label>
-                </div>
-            </div>
-            <div class="col">
-                <div data-mdb-input-init class="form-outline">
-                    <input type="number" id="form6Example2" name="gia" class="form-control" value="<?php echo $product->gia?>"/>
-                    <label class="form-label" for="form6Example2">giá</label>
-                </div>
-            </div>
-        </div>
+        </tbody>
+    </table>
 
-        <!-- Message input -->
-        <div data-mdb-input-init class="form-outline mb-4">
-            <textarea class="form-control" id="form6Example7" rows="4" ><?php echo $product->mota?></textarea>
-            <label class="form-label" for="form6Example7">Mô tả</label>
-        </div>
-
-        
-
-        <!-- Submit button -->
-        <button data-mdb-ripple-init type="submit" class="btn btn-primary btn-block mb-4">Update</button>
-    </form>
-</main>
+</div>

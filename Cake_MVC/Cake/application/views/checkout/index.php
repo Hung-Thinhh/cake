@@ -76,9 +76,21 @@
                                     </li>
                                     <li class="tp-order-info-list-shipping"><span>Shipping</span>
                                         <div class="tp-order-info-list-shipping-item d-flex flex-column align-items-end">
-                                            <span><input id="flat_rate" type="radio" name="shipping"><label for="flat_rate">Flat rate:
-                                                    <span>$20.00</span></label></span><span><input id="local_pickup" type="radio" name="shipping"><label for="local_pickup">Local
-                                                    pickup: <span>$25.00</span></label></span><span><input id="free_shipping" type="radio" name="shipping"><label for="free_shipping">Free shipping</label></span>
+                                            <!-- <span>
+                                                <input id="flat_rate" type="radio" name="shipping">
+                                                <label for="flat_rate">Flat rate:
+                                                    <span>$20.00</span>
+                                                </label>
+                                            </span>
+                                            <span>
+                                                <input id="local_pickup" type="radio" name="shipping">
+                                                <label for="local_pickup">Local pickup: <span>$25.00</span>
+                                                </label>
+                                            </span> -->
+                                            <span>
+                                                <input id="free_shipping" type="radio" name="shipping">
+                                                <label for="free_shipping">Free shipping</label>
+                                            </span>
                                         </div>
                                     </li>
                                     <li class="tp-order-info-list-total"><span>Total</span><span class="total">$34.83</span></li>
@@ -171,6 +183,7 @@
                         console.log(data.message);
                         console.log(data.id);
                         alert(data.message);
+                        document.location ='<?php echo base_url('checkout/succsess');?>'
                     } else {
                         console.log(data.message);
                         console.log(data.id);

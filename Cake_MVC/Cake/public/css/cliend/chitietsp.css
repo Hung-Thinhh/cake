@@ -212,11 +212,12 @@ hr{
 }
 
 .mua{
-    background-color: #fddee6;
+    background-color: #ffc3d2;
     padding: 13px ;
     font-size: 20px;
     text-align: center;
     margin-top: 20px;
+    cursor: pointer;
 } 
 .mua:hover{
     background-color: #ff4282;

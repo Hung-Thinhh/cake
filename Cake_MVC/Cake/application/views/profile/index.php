@@ -9,13 +9,19 @@
                     <nav>
                         <div class="nav nav-tabs tp-tab-menu flex-column" id="profile-tab" role="tablist">
                             <button class="nav-link active" id="nav-profile-tab" data-bs-toggle="tab" data-bs-target="#nav-profile" type="button" role="tab" aria-controls="nav-profile" aria-selected="true">
+                                <a href="<?php echo base_url('profile');?>">
                                 <span>
                                     <i class="fa-regular fa-user"></i>
                                 </span>
                                 Profile
+                                </a>
                             </button>
-                            <button class="nav-link" id="nav-order-tab" data-bs-toggle="tab" data-bs-target="#nav-order" type="button" role="tab" aria-controls="nav-order" aria-selected="false" tabindex="-1"><span><i class="fa-regular fa-clipboard"></i></span> My Orders </button>
-                            <button class="nav-link" id="nav-password-tab" data-bs-toggle="tab" data-bs-target="#nav-password" type="button" role="tab" aria-controls="nav-password" aria-selected="false" tabindex="-1"><span><i class="fa-solid fa-lock"></i></span> Change Password </button>
+                            <button class="nav-link" id="nav-order-tab" data-bs-toggle="tab" data-bs-target="#nav-order" type="button" role="tab" aria-controls="nav-order" aria-selected="false" tabindex="-1">
+                               <a href="<?php echo base_url('myOrders');?>"> <span><i class="fa-regular fa-clipboard"></i></span> My Orders </a>
+                            </button>
+                            <button class="nav-link" id="nav-password-tab" data-bs-toggle="tab" data-bs-target="#nav-password" type="button" role="tab" aria-controls="nav-password" aria-selected="false" tabindex="-1">
+                                <a href="<?php echo base_url('changepass');?>"><span><i class="fa-solid fa-lock"></i></span> Change Password </a>
+                            </button>
                         </div>
                     </nav>
                 </div>

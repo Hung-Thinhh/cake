@@ -50,9 +50,7 @@
                                             <td class="tp-cart-quantity">
                                                 <div class="tp-product-quantity ">
                                                     <span class="tp-cart-minus">
-                                                        <svg width="10" height="2" viewBox="0 0 10 2" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                            <path d="M1 1H9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
-                                                        </svg>
+                                                    <i class="fa-solid fa-minus"></i>
                                                     </span>
                                                     <input class="tp-cart-input" type="text" v-model="7" id='<?php echo $productId ?>' value="<?php echo $producSoluong ?>">
                                                     <span class="tp-cart-plus">
@@ -88,8 +86,8 @@
                             <div class="tp-cart-checkout-shipping">
                                 <h4 class="tp-cart-checkout-shipping-title">Shipping</h4>
                                 <div class="tp-cart-checkout-shipping-option-wrapper">
-                                    <div class="tp-cart-checkout-shipping-option"><input id="flat_rate" type="radio" name="shipping"><label for="flat_rate">Flat rate: <span>$20.00</span></label></div>
-                                    <div class="tp-cart-checkout-shipping-option"><input id="local_pickup" type="radio" name="shipping"><label for="local_pickup">Local pickup: <span> $25.00</span></label></div>
+                                    <!-- <div class="tp-cart-checkout-shipping-option"><input id="flat_rate" type="radio" name="shipping"><label for="flat_rate">Flat rate: <span>$20.00</span></label></div>
+                                    <div class="tp-cart-checkout-shipping-option"><input id="local_pickup" type="radio" name="shipping"><label for="local_pickup">Local pickup: <span> $25.00</span></label></div> -->
                                     <div class="tp-cart-checkout-shipping-option"><input id="free_shipping" type="radio" name="shipping"><label for="free_shipping">Free shipping</label></div>
                                 </div>
                             </div>

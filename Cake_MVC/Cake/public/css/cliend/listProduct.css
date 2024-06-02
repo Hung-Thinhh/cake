@@ -102,7 +102,7 @@
 }
 
 .tp-product-rating-5 span:not(:last-child) {
-    margin-right: 2px;
+    /* margin-right: 2px; */
 }
 
 .tp-product-rating-5 span {

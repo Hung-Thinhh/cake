@@ -21,6 +21,21 @@ class ProductModel extends CI_Model
         $query = $this->db->update('sanpham', $data, ['id' => $id]);
         return $query;
     }
+    public function createProduct( $data)
+    {
+        $query = $this->db->insert('sanpham', $data);
+        return $query;
+    }
+    public function banProduct($id)
+    {
+        $query = $this->db->update('sanpham', ['trangthai'=>'1'], ['id' => $id]);
+        return $query;
+    }
+    public function unbanProduct($id)
+    {
+        $query = $this->db->update('sanpham', ['trangthai'=>'0'], ['id' => $id]);
+        return $query;
+    }
     public function getProductsByCategoryId($id_sanpham, $n)
     {
         $this->db->select('id_loai');

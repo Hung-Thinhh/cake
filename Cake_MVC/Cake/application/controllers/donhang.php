@@ -6,7 +6,7 @@ class Donhang extends CI_Controller
     public function __construct()
     {
         parent::__construct();
-        $this->load->model('donhangModel');
+        $this->load->model('DonhangModel');
         if (!$this->session->userdata('user')) {
             redirect(base_url('/login'));
         }
@@ -16,17 +16,14 @@ class Donhang extends CI_Controller
     {
 
         $this->load->view('dashboard/header');
-        $result['donhang'] = $this->donhangModel->getdonhang();
+        $result['donhang'] = $this->DonhangModel->getdonhang();
         $this->load->view('donhang/index', $result);
-        $this->load->view('donhang/create');
-        $this->load->view('template/footer');
     }
     public function edit($id)
     {
         $this->load->view('dashboard/header');
-        $result['donhang'] = $this->donhangModel->getdonhangById($id);
+        $result['donhang'] = $this->DonhangModel->getdonhangById($id);
         $this->load->view('donhang/edit', $result);
-        $this->load->view('template/footer');
     }
     public function update($id)
     {
@@ -51,5 +48,47 @@ class Donhang extends CI_Controller
         } else {
             $this->index();
         }
+    }
+    public function duyet($id)
+    {
+       
+           
+            $result = $this->DonhangModel->duyetDon($id);
+
+            if ($result) {
+                $response = array(
+                    'status' => 'success',
+                    'message' => 'Ban successfully'
+                );
+                echo json_encode($response);
+            } else {
+                $response = array(
+                    'status' => 'error',
+                    'message' => 'Ban error'
+                );
+                echo json_encode($response);
+            }
+        
+    }
+    public function kduyet($id)
+    {
+       
+           
+            $result = $this->DonhangModel->kduyetDon($id);
+
+            if ($result) {
+                $response = array(
+                    'status' => 'success',
+                    'message' => 'Unban successfully'
+                );
+                echo json_encode($response);
+            } else {
+                $response = array(
+                    'status' => 'error',
+                    'message' => 'Unban error'
+                );
+                echo json_encode($response);
+            }
+        
     }
 }
