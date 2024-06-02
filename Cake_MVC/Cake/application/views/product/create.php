@@ -12,7 +12,7 @@
             </div>
             <div class="col-sm-6">
                 <div data-mdb-input-init class="">
-                    <label class="form-label" for="form6Example2">giá</label>
+                    <label class="form-label" for="form6Example2">Giá</label>
                     <input type="number" id="form6Example2" name="gia" class="form-control" />
                 </div>
             </div>

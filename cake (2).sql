@@ -3,7 +3,11 @@
 -- https://www.phpmyadmin.net/
 --
 -- Máy chủ: 127.0.0.1
+<<<<<<< HEAD:cake (1).sql
 -- Thời gian đã tạo: Th6 02, 2024 lúc 12:18 PM
+=======
+-- Thời gian đã tạo: Th6 01, 2024 lúc 06:28 PM
+>>>>>>> a44f333684e49b3c50297fc190468d971de016c2:cake (2).sql
 -- Phiên bản máy phục vụ: 10.4.32-MariaDB
 -- Phiên bản PHP: 8.2.12
 
@@ -42,7 +46,12 @@ CREATE TABLE `cart` (
 INSERT INTO `cart` (`id`, `id_sp`, `soluong`, `id_Size`, `id_user`) VALUES
 (28, 34, 1, 1, 8),
 (29, 31, 10, 1, 8),
+<<<<<<< HEAD:cake (1).sql
 (38, 34, 1, 1, 9);
+=======
+(38, 34, 1, 1, 9),
+(46, 34, 1, 1, 6);
+>>>>>>> a44f333684e49b3c50297fc190468d971de016c2:cake (2).sql
 
 -- --------------------------------------------------------
 
@@ -63,6 +72,7 @@ CREATE TABLE `cthd` (
 INSERT INTO `cthd` (`id_hd`, `id_sp`, `soluong`) VALUES
 (53, 34, 2),
 (54, 19, 17),
+<<<<<<< HEAD:cake (1).sql
 (54, 28, 9),
 (55, 31, 5),
 (55, 34, 1),
@@ -98,6 +108,9 @@ INSERT INTO `cthd` (`id_hd`, `id_sp`, `soluong`) VALUES
 (80, 26, 1),
 (81, 26, 1),
 (82, 26, 1);
+=======
+(54, 28, 9);
+>>>>>>> a44f333684e49b3c50297fc190468d971de016c2:cake (2).sql
 
 -- --------------------------------------------------------
 
@@ -121,6 +134,7 @@ CREATE TABLE `dondathang` (
 --
 
 INSERT INTO `dondathang` (`id`, `id_kh`, `Tongtien`, `Ngaydathang`, `diachi`, `SDT`, `tinhtrang`, `hoten`) VALUES
+<<<<<<< HEAD:cake (1).sql
 (53, 6, '200000', '2024-05-30 10:19:36', 'VietNam', 909989898, 'Đã xác nhận', 'uu'),
 (54, 6, '2600000', '2024-05-31 00:01:52', 'VietNam', 0, 'Đã xác nhận', 'aa'),
 (55, 6, '600000', '2024-06-02 11:12:35', 'Hoa Qua Son', 909989898, 'chờ duyệt', 'thịnh'),
@@ -151,6 +165,10 @@ INSERT INTO `dondathang` (`id`, `id_kh`, `Tongtien`, `Ngaydathang`, `diachi`, `S
 (80, 6, '100000', '2024-06-02 11:58:23', 'aa', 909989898, 'chờ duyệt', 'dfgdfg'),
 (81, 6, '100000', '2024-06-02 11:59:18', 'can tho', 0, 'chờ duyệt', 'sd'),
 (82, 6, '100000', '2024-06-02 11:59:33', 'can tho', 0, 'chờ duyệt', 'sd');
+=======
+(53, 6, '200000', '2024-05-30 10:19:36', 'VietNam', 909989898, 'chờ duyệt', 'uu'),
+(54, 6, '2600000', '2024-05-31 00:01:52', 'VietNam', 0, 'chờ duyệt', 'aa');
+>>>>>>> a44f333684e49b3c50297fc190468d971de016c2:cake (2).sql
 
 -- --------------------------------------------------------
 
@@ -170,8 +188,12 @@ CREATE TABLE `loai` (
 
 INSERT INTO `loai` (`id`, `ten_loai`, `mota`) VALUES
 (1, 'Bánh sinh nhật', 'banhsinhnhat'),
+<<<<<<< HEAD:cake (1).sql
 (2, 'Phụ kiện ', 'phukien'),
 (3, 'mới hơn', '');
+=======
+(2, 'Phụ kiện ', 'phukien');
+>>>>>>> a44f333684e49b3c50297fc190468d971de016c2:cake (2).sql
 
 -- --------------------------------------------------------
 
@@ -320,6 +342,7 @@ CREATE TABLE `user` (
 --
 
 INSERT INTO `user` (`id`, `ten`, `pass`, `email`, `quyen`, `sdt`, `gioitinh`, `diachi`) VALUES
+<<<<<<< HEAD:cake (1).sql
 (1, 'long', '111', 'long@gmail.com', 0, 0, 0, ''),
 (3, 'dog', '$2y$10$qp6SGjXF91d6mll8/1iqueNW3GTy0lxikcopUil8l5gek8P9FmnpO', 'long@gmail.com', 0, 0, 0, ''),
 (4, 'h', '$2y$10$GyucNAC1tN8NeldkRaL7NuuJ3Xq/9rKTaZ9O1bEXoyGDG0CUbX0hm', 'h@gmail.com', 0, 0, 0, ''),
@@ -330,6 +353,17 @@ INSERT INTO `user` (`id`, `ten`, `pass`, `email`, `quyen`, `sdt`, `gioitinh`, `d
 (9, 'longf', '$2y$10$UiZe/tc5dWsTBgEomGvLh.PrcNjYrHQQibdKohAaS0.AstGTww8kq', 'nhthinh2101518@student.ctuet.edu.vn', 1, 0, 0, ''),
 (13, 'cc', '$2y$10$RmDA0ceXOlVrHSVj0BjmLeBA8zz.PsWiE4A5rVNqF.DuKROx78Bn.', '', 0, 1, 0, ''),
 (14, 'mm', '$2y$10$kTgRTI/4cmNX6m/gudvEwuS0Xfh7KucTItizOiiAYad2huy.ULk5y', '', 1, 3454643, 0, '');
+=======
+(1, 'long', '111', 'long', 0, 0, 0, ''),
+(3, 'dog', '$2y$10$qp6SGjXF91d6mll8/1iqueNW3GTy0lxikcopUil8l5gek8P9FmnpO', 'long@gmail.com', 0, 0, 0, ''),
+(4, 'h', '$2y$10$GyucNAC1tN8NeldkRaL7NuuJ3Xq/9rKTaZ9O1bEXoyGDG0CUbX0hm', 'h@gmail.com', 0, 0, 0, ''),
+(5, 'cho', '$2y$10$PcI7qs3i9nGrV3X2enNzMepeA0yeQfcGu83AR9Blbs0ACqbL5PVT2', 'cho@gmail.com', 0, 0, 0, ''),
+(6, 'nht', '$2y$10$w4JKr4QoEayhToQS4wN.bu4VDBKWQIkQFl2DutG2FZcSN/4ZRYBLi', 'hungthinhh2003@gmail.com', 0, 9568568, 0, 'ct'),
+(7, 'longdaide', '$2y$10$rx//D/MsVd8cuVUax53H4e1.zn2hwdpTx9eGYHruafPMVfU0E2T.a', 'long@gmail.com', 0, 0, 0, ''),
+(8, 'mxuyen', '$2y$10$j6Hz1Ns8Nsp5XkFh2.hauOiexLaMnXoPxaJEaqnlCXlFjhfuQKOdu', 'ahdldlkasj@gmail.com', 1, 0, 0, ''),
+(9, 'longf', '$2y$10$UiZe/tc5dWsTBgEomGvLh.PrcNjYrHQQibdKohAaS0.AstGTww8kq', 'nhthinh2101518@student.ctuet.edu.vn', 1, 0, 0, ''),
+(13, 'cc', '$2y$10$RmDA0ceXOlVrHSVj0BjmLeBA8zz.PsWiE4A5rVNqF.DuKROx78Bn.', '', 0, 1, 0, '');
+>>>>>>> a44f333684e49b3c50297fc190468d971de016c2:cake (2).sql
 
 --
 -- Chỉ mục cho các bảng đã đổ
@@ -399,18 +433,32 @@ ALTER TABLE `user`
 -- AUTO_INCREMENT cho bảng `cart`
 --
 ALTER TABLE `cart`
+<<<<<<< HEAD:cake (1).sql
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=50;
+=======
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=47;
+>>>>>>> a44f333684e49b3c50297fc190468d971de016c2:cake (2).sql
 
 --
 -- AUTO_INCREMENT cho bảng `dondathang`
 --
 ALTER TABLE `dondathang`
+<<<<<<< HEAD:cake (1).sql
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=83;
+=======
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=55;
+>>>>>>> a44f333684e49b3c50297fc190468d971de016c2:cake (2).sql
 
 --
 -- AUTO_INCREMENT cho bảng `loai`
 --
 ALTER TABLE `loai`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
+
+--
+-- AUTO_INCREMENT cho bảng `nhanxet`
+--
+ALTER TABLE `nhanxet`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
@@ -435,7 +483,11 @@ ALTER TABLE `size`
 -- AUTO_INCREMENT cho bảng `user`
 --
 ALTER TABLE `user`
+<<<<<<< HEAD:cake (1).sql
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=15;
+=======
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=14;
+>>>>>>> a44f333684e49b3c50297fc190468d971de016c2:cake (2).sql
 
 --
 -- Các ràng buộc cho các bảng đã đổ
