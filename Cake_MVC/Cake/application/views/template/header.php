@@ -32,8 +32,8 @@
         </div>
         <div class="menu">
           <div class="menu_item cake">
-            <p>Cake&Cream <i class="fa-solid fa-chevron-down"></i></p>
-            <div class="cake_more">
+            <a href="<?php echo base_url('collection')?>">Cake&Cream </a>
+            <!-- <div class="cake_more">
               <div class="cake-bd bb">
                 <a href="index.php?blocks=menusp&fill=banhsinhnhat">Bánh sinh nhật</a>
 
@@ -47,7 +47,7 @@
               <div class="bb">
                 <a href="index.php?blocks=menusp&fill=tatcasanpham">Tất cả sản phẩm</a>
               </div>
-            </div>
+            </div> -->
           </div>
           <div class="menu_item">
             <a href="index.php?blocks=thongtin">Tin tức & Khuyến mãi</a>
