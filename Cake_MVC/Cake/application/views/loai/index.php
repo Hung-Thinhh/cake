@@ -6,21 +6,9 @@
     }
     ?>
 
-    <button type="button" class="btn btn-primary" id="liveToastBtn">Show live toast</button>
+    
+    <button class="btn btn-primary mt-3"><a href="<?php echo base_url('loai/create') ?>" class="nav-link">Create Loai</a></button>
 
-    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11">
-        <div id="liveToast" class="toast hide" role="alert" aria-live="assertive" aria-atomic="true">
-            <div class="toast-header">
-                <img src="..." class="rounded me-2" alt="...">
-                <strong class="me-auto">Bootstrap</strong>
-                <small>11 mins ago</small>
-                <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
-            </div>
-            <div class="toast-body">
-                Hello, world! This is a toast message.
-            </div>
-        </div>
-    </div>
     <table class="table align-middle mb-0 bg-white">
         <thead class="bg-light">
             <tr>
@@ -35,11 +23,10 @@
             ?>
                 <tr>
                     <td>
-                        <p class="fw-normal mb-1"><?php echo $key ?></p>
+                        <p class="fw-normal mb-1"><?php echo $pro->id ?></p>
                     </td>
                     <td>
                         <div class="d-flex align-items-center">
-                            <img src="https://mdbootstrap.com/img/new/avatars/8.jpg" alt="" style="width: 45px; height: 45px" class="rounded-circle" />
                             <div class="ms-3">
                                 <p class="fw-bold mb-1"><?php echo $pro->ten_loai ?></p>
                             </div>
@@ -53,13 +40,11 @@
                     </td> -->
                     <!-- <td>Senior</td> -->
                     <td>
-                        <button type="button" class="btn btn-link btn-sm btn-rounded">
-                            <a href="<?php echo base_url('product/edit/' . $pro->id) ?>">Edit</a>
+                        <button type="button" class="btn btn-primary">
+                            <a class="nav-link" href="<?php echo base_url('loai/edit/' . $pro->id) ?>">Edit</a>
                         </button>
                         <!-- Button trigger modal -->
-                        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
-                            Edit
-                        </button>
+                       
 
                         <!-- Modal -->
                         <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">

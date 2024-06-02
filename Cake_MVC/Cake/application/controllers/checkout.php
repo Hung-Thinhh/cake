@@ -68,10 +68,11 @@ class Checkout extends CI_Controller
                             'message' => 'successfully'
                         );
                         echo json_encode($response);
+                        redirect('checkout/success', 'refresh');
                     }else{
                         $response = array(
                             'status' => 'error',
-                            'message' => 'error'
+                            'message' => 'k xoá dc'
                         );
                         echo json_encode($response);
                     }

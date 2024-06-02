@@ -14,9 +14,9 @@
                                 </span>
                                 Profile</a>
                             </button>
-                            <button class="nav-link active" id="nav-order-tab" data-bs-toggle="tab" data-bs-target="#nav-order" type="button" role="tab" aria-controls="nav-order" aria-selected="false" tabindex="-1">
+                            <button class="nav-link " id="nav-order-tab" data-bs-toggle="tab" data-bs-target="#nav-order" type="button" role="tab" aria-controls="nav-order" aria-selected="false" tabindex="-1">
                                 <a href="/myOrders"><span><i class="fa-regular fa-clipboard"></i></span> My Orders</a> </button>
-                            <button class="nav-link" id="nav-password-tab" data-bs-toggle="tab" data-bs-target="#nav-password" type="button" role="tab" aria-controls="nav-password" aria-selected="false" tabindex="-1">
+                            <button class="nav-link active" id="nav-password-tab" data-bs-toggle="tab" data-bs-target="#nav-password" type="button" role="tab" aria-controls="nav-password" aria-selected="false" tabindex="-1">
                                 <a href="/changepass"><span><i class="fa-solid fa-lock"></i></span> Change Password</a> 
                             </button>
                         </div>

@@ -166,9 +166,10 @@ section img, svg {
     font-size: 14px;
 }
 .tp-product-sm-title-5 {
-    font-size: 16px;
+    font-size: 20px;
     font-weight: 400;
-    margin-bottom: 14px;
+    color: #000;
+    /* margin-bottom: 14px; */
 }
 .tp-product-sm-rating-5 {
     align-items: center;
@@ -182,6 +183,10 @@ section img, svg {
 .tp-product-sm-rating-5 span {
     color: #ffb21d;
     font-size: 12px;
+}
+.tp-product-sm-rating-5 span i{
+    color: #ffb21d;
+    font-size: 12px!important;
 }
 .tp-product-sm-item-5:hover {
     border-color: #678e61;

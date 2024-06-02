@@ -30,15 +30,19 @@
             style="">
             <div class="position-sticky">
                 <div class="list-group list-group-flush mx-3 mt-4">
-                    <a href="/dashboard" class="list-group-item list-group-item-action py-2 active"
+                    <a href="/dashboard" class="list-group-item list-group-item-action py-2 <?php echo $this->uri->segment(1) == 'dashboard' ? 'active':''?>"
                         data-mdb-ripple-init="" aria-current="true">
                         <i class="fas fa-tachometer-alt fa-fw me-3"></i><span>Main dashboard</span>
                     </a>
-                    <div class="accordion-item">
+                    <a href="/product" class="list-group-item list-group-item-action py-2 <?php echo $this->uri->segment(1) == 'product' ? 'active':''?>" data-mdb-ripple-init=""
+                                    aria-current="true">
+                                    <i class="fas fa-tachometer-alt fa-fw me-3"></i><span>Product</span>
+                                </a>
+                    <!-- <div class="accordion-item">
                         <h2 class="accordion-header" id="headingTwo">
                             <div data-mdb-collapse-init class="accordion-button collapsed" data-mdb-toggle="collapse"
                                 data-mdb-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                                <a href="#" class="list-group-item list-group-item-action py-2" data-mdb-ripple-init=""
+                                <a href="/product" class="list-group-item list-group-item-action py-2 <?php echo $this->uri->segment(1) == 'product' ? 'active':''?>" data-mdb-ripple-init=""
                                     aria-current="true">
                                     <i class="fas fa-tachometer-alt fa-fw me-3"></i><span>Product</span>
                                 </a>
@@ -52,11 +56,11 @@
                                 Bánh
                             </a>
                         </div>
-                    </div>
-                    <a href="loai" class="list-group-item list-group-item-action py-2 " data-mdb-ripple-init="">
+                    </div> -->
+                    <a href="/loai" class="list-group-item list-group-item-action py-2 <?php echo $this->uri->segment(1) == 'loai' ? 'active':''?> " data-mdb-ripple-init="">
                         <i class="fas fa-chart-area fa-fw me-3"></i><span>Loại </span>
                     </a>
-                    <a href="#" class="list-group-item list-group-item-action py-2" data-mdb-ripple-init="" style=""><i
+                    <!-- <a href="#" class="list-group-item list-group-item-action py-2" data-mdb-ripple-init="" style=""><i
                             class="fas fa-lock fa-fw me-3"></i><span>Password</span></a>
                     <a href="#" class="list-group-item list-group-item-action py-2" data-mdb-ripple-init="" style=""><i
                             class="fas fa-chart-line fa-fw me-3"></i><span>Analytics</span></a>
@@ -69,15 +73,15 @@
                         <div class="ripple-wave active"
                             style="left: -31.2765px; top: -107.277px; height: 242.553px; width: 242.553px; transition-delay: 0s, 250ms; transition-duration: 500ms, 250ms;">
                         </div>
-                    </a>
-                    <a href="#" class="list-group-item list-group-item-action py-2 ripple-surface"
+                    </a> -->
+                    <a href="/donhang" class="list-group-item list-group-item-action py-2 ripple-surface <?php echo $this->uri->segment(1) == 'donhang' ? 'active':''?>"
                         data-mdb-ripple-init="" style="min-width: 208px;"><i
                             class="fas fa-chart-bar fa-fw me-3"></i><span>Orders</span>
                         <div class="ripple-wave active"
                             style="left: -119.906px; top: -147.906px; height: 329.812px; width: 329.812px; transition-delay: 0s, 250ms; transition-duration: 500ms, 250ms;">
                         </div>
                     </a>
-                    <a href="#" class="list-group-item list-group-item-action py-2 ripple-surface"
+                    <!-- <a href="#" class="list-group-item list-group-item-action py-2 ripple-surface"
                         data-mdb-ripple-init="" style="min-width: 208px;"><i
                             class="fas fa-globe fa-fw me-3"></i><span>International</span>
                         <div class="ripple-wave active"
@@ -87,11 +91,11 @@
                     <a href="#" class="list-group-item list-group-item-action py-2" data-mdb-ripple-init="" style=""><i
                             class="fas fa-building fa-fw me-3"></i><span>Partners</span></a>
                     <a href="#" class="list-group-item list-group-item-action py-2" data-mdb-ripple-init="" style=""><i
-                            class="fas fa-calendar fa-fw me-3"></i><span>Calendar</span></a>
-                    <a href="#" class="list-group-item list-group-item-action py-2" data-mdb-ripple-init="" style=""><i
+                            class="fas fa-calendar fa-fw me-3"></i><span>Calendar</span></a> -->
+                    <a href="user" class="list-group-item list-group-item-action py-2 <?php echo $this->uri->segment(1) == 'user' ? 'active':''?>" data-mdb-ripple-init="" style=""><i
                             class="fas fa-users fa-fw me-3"></i><span>Users</span></a>
-                    <a href="#" class="list-group-item list-group-item-action py-2" data-mdb-ripple-init="" style=""><i
-                            class="fas fa-money-bill fa-fw me-3"></i><span>Sales</span></a>
+                    <!-- <a href="#" class="list-group-item list-group-item-action py-2" data-mdb-ripple-init="" style=""><i
+                            class="fas fa-money-bill fa-fw me-3"></i><span>Sales</span></a> -->
                 </div>
             </div>
         </nav>
@@ -178,5 +182,10 @@
     </header>
 
 </body>
+<script>
+    if(<?php echo $this->uri->segment(1) == 'product'?>){
+        console.log('ok');
+    }
+</script>
 
 </html>

@@ -6,21 +6,7 @@
     }
     ?>
 
-    <button type="button" class="btn btn-primary" id="liveToastBtn">Show live toast</button>
-
-    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11">
-        <div id="liveToast" class="toast hide" role="alert" aria-live="assertive" aria-atomic="true">
-            <div class="toast-header">
-                <img src="..." class="rounded me-2" alt="...">
-                <strong class="me-auto">Bootstrap</strong>
-                <small>11 mins ago</small>
-                <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
-            </div>
-            <div class="toast-body">
-                Hello, world! This is a toast message.
-            </div>
-        </div>
-    </div>
+    
     <table class="table align-middle mb-0 bg-white">
         <thead class="bg-light">
             <tr>
@@ -28,10 +14,10 @@
                 <th>ID_KH</th>
                 <th>TỔNG TIỀN</th>
                 <th>NGÀY ĐẶT HÀNG</th>
-                <th>ĐỊA CHỈ</th>
+                <!-- <th>ĐỊA CHỈ</th> -->
                 <th>SĐT</th>
-                <th>TÌNH TRẠNG</th>
-                <th>ID_SP</th>
+                <!-- <th>TÌNH TRẠNG</th> -->
+                <!-- <th>ID_SP</th> -->
                 <th>ACTIONS</th>
             </tr>
         </thead>
@@ -41,48 +27,55 @@
                 ?>
                 <tr>
                     <td>
-                        <p class="fw-normal mb-1"><?php echo $key ?></p>
+                        <p class="fw-normal mb-1"><?php echo $pro->id ?></p>
                     </td>
                     <td>
                         <div class="d-flex align-items-center">
-                            <img src="https://mdbootstrap.com/img/new/avatars/8.jpg" alt=""
-                                style="width: 45px; height: 45px" class="rounded-circle" />
+                            
                             <div class="ms-3">
                                 <p class="fw-bold mb-1"><?php echo $pro->id_kh ?></p>
                             </div>
                         </div>
                     </td>
                     <td>
-                        <p class="fw-normal mb-1"><?php echo $pro->Tongtien ?></p>
+                        <p class="fw-normal mb-1"><?php echo number_format($pro->Tongtien) . ' VND' ?></p>
                     </td>
                     <td>
                         <p class="fw-normal mb-1"><?php echo $pro->Ngaydathang ?></p>
                     </td>
-                    <td>
+                    <!-- <td>
                         <p class="fw-normal mb-1"><?php echo $pro->diachi?></p>
-                    </td>
+                    </td> -->
                     <td>
                         <p class="fw-normal mb-1"><?php echo $pro->SDT ?></p>
                     </td>
-                    <td>
+                    <!-- <td>
                         <p class="fw-normal mb-1"><?php echo $pro->tinhtrang ?></p>
-                    </td>
-                    <td>
+                    </td> -->
+                    <!-- <td>
                         <p class="fw-normal mb-1"><?php echo $pro->id_sp?></p>
-                    </td>
-                    <td>
+                    </td> -->
+                    <!-- <td>
                         <span class="badge badge-success rounded-pill d-inline">Active</span>
-                    </td>
+                    </td> -->
                     <!-- <td>Senior</td> -->
                     <td>
+                        <?php if($pro->tinhtrang == 'chờ duyệt'){?>
                         <button type="button" class="btn btn-link btn-sm btn-rounded">
-                            <a href="<?php echo base_url('product/edit/' . $pro->id) ?>">Edit</a>
+                            <a href="<?php echo base_url('donhang/edit/' . $pro->id) ?>">Xem</a>
                         </button>
                         <!-- Button trigger modal -->
-                        <button type="button" class="btn btn-primary" data-bs-toggle="modal"
-                            data-bs-target="#staticBackdrop">
-                            Edit
+                        <button type="button" class="btn btn-primary duyet" id="<?php echo $pro->id?>">
+                           Duyệt
                         </button>
+                        <button type="button" class="btn btn-primary kduyet" id="<?php echo $pro->id?>">
+                           Từ chối
+                        </button>
+                        <?php }else{?>
+                            <button type="button" class="btn btn-link btn-sm btn-rounded">
+                            <a href="<?php echo base_url('donhang/edit/' . $pro->id) ?>">Xem</a>
+                        </button>
+                        <?php }?>
 
                         <!-- Modal -->
                         <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false"
@@ -112,4 +105,65 @@
             ?>
         </tbody>
     </table>
+    <script>
+                const duyet = document.querySelectorAll('.duyet')
+                duyet.forEach((del, index) => {
+                    del.addEventListener('click', function(event) {
+                        event.preventDefault(); // Ngăn chặn hành vi mặc định của form
+                        fetch(`<?php echo base_url('donhang/duyet/') ?>${del.id}`, {
+                                method: 'GET',
+                            })
+                            .then(function(response) {
+                                return response.json(); // Chuyển đổi phản hồi thành đối tượng JSON
+                            })
+                            .then(function(data) {
+                                if (data.status === 'success') {
+
+                                    alert(data.message);
+                                    window.location.reload();
+                                } else {
+                                    console.log(data.message);
+                                    console.log(data.id);
+                                    alert(data.message);
+
+                                }
+                            })
+
+                            .catch(function(error) {
+                                console.log(error); // In thông báo lỗi
+
+                                document.getElementById('result').innerHTML = 'Có lỗi xảy ra trong quá trình gửi yêu cầu.';
+                            });
+                    });
+                })
+                const kduyet = document.querySelectorAll('.kduyet')
+                kduyet.forEach((del, index) => {
+                    del.addEventListener('click', function(event) {
+                        event.preventDefault(); // Ngăn chặn hành vi mặc định của form
+                        fetch(`<?php echo base_url('donhang/kduyet/') ?>${del.id}`, {
+                                method: 'GET',
+                            })
+                            .then(function(response) {
+                                return response.json(); // Chuyển đổi phản hồi thành đối tượng JSON
+                            })
+
+                            .then(function(data) {
+                                if (data.status === 'success') {
+
+                                    alert(data.message);
+                                    window.location.reload();
+                                } else {
+
+                                    alert(data.message);
+
+                                }
+                            })
+                            .catch(function(error) {
+                                console.log(error); // In thông báo lỗi
+
+                                document.getElementById('result').innerHTML = 'Có lỗi xảy ra trong quá trình gửi yêu cầu.';
+                            });
+                    });
+                })
+            </script>
 </main>

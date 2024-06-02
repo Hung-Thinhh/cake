@@ -2,7 +2,7 @@
 class CartModel extends CI_Model
 {
 
-    public function addCart($id, $count,$iduser)
+    public function addCart($id, $count, $iduser)
     {
         $cart = $this->db->get_where('cart', ['id_user' => $iduser])->result_array();
 
@@ -35,8 +35,9 @@ class CartModel extends CI_Model
         $query = $this->db->get();
         return $query->result();
     }
-    public function removeCart($id,$iduser)
-    { $this->db->where('id_sp', $id);
+    public function removeCart($id, $iduser)
+    {
+        $this->db->where('id_sp', $id);
         $this->db->where('id_user', $iduser);
         $this->db->delete('cart');
         if ($this->db->affected_rows() > 0) {
@@ -46,13 +47,19 @@ class CartModel extends CI_Model
         }
     }
     public function removeAllCart($iduser)
-    { 
-        $this->db->where('id_user', $iduser);
-        $this->db->delete('cart');
-        if ($this->db->affected_rows() > 0) {
-            return true; // Trả về true nếu có bản ghi bị xóa
+    {
+       
+        $count =$this->db->get_where('cart', ['id_user' => $iduser])->result_array();
+        if (count($count) > 0) {
+            $this->db->where('id_user', $iduser);
+            $this->db->delete('cart');
+            if ($this->db->affected_rows() > 0) {
+                return true; // Trả về true nếu có bản ghi bị xóa
+            } else {
+                return false; // Trả về false nếu không có bản ghi bị xóa
+            }
         } else {
-            return false; // Trả về false nếu không có bản ghi bị xóa
+            return true;
         }
     }
 }

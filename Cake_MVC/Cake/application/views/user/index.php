@@ -27,7 +27,6 @@
                 <th>ID</th>
                 <th>Name</th>
                 <th>Email</th>
-                <th>Position</th>
                 <th>Quyền</th>
                 <th>Actions</th>
             </tr>
@@ -51,13 +50,15 @@
                     <td>
                         <p class="fw-normal mb-1"><?php echo $pro->email ?></p>
                     </td>
-                    <td>
-                        <span class="badge badge-success rounded-pill d-inline">Active</span>
-                    </td>
-                    <td>Senior</td>
+
+                    <td><?php if ($pro->quyen == 0) {
+                            echo 'Admin';
+                        } else {
+                            echo 'User';
+                        } ?></td>
                     <td>
                         <button type="button" class="btn btn-link btn-sm btn-rounded">
-                            <a href="<?php echo base_url('product/edit/' . $pro->id) ?>">Edit</a>
+                            <a href="<?php echo base_url('user/edit/' . $pro->id) ?>">Edit</a>
                         </button>
                         <!-- Button trigger modal -->
                         <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#staticBackdrop">

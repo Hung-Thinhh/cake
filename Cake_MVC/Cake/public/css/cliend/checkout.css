@@ -77,7 +77,7 @@ textarea {
     border: 1px solid #d5d8db;
     color: #010f1c;
     height: 50px;
-    width: 100%;
+    width: 100% !important;
 }
 .tp-checkout-input input:focus, .tp-checkout-input textarea:focus {
     border-color: #010f1c;

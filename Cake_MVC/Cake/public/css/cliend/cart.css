@@ -305,14 +305,14 @@ tbody, td, tfoot, th, thead, tr {
 .tp-product-quantity {
     border-radius: 20px;
     position: relative;
-    width: 100px;
+    width: 120px;
     margin: 10px 0;
 }
 .tp-cart-minus, .tp-cart-plus {
     color: #010f1c;
     display: inline-block;
     font-size: 16px;
-    left: 16px;
+    left: 8px;
     position: absolute;
     text-align: center;
     top: 50%;
@@ -320,7 +320,7 @@ tbody, td, tfoot, th, thead, tr {
 }
 .tp-cart-minus.tp-cart-plus, .tp-cart-plus.tp-cart-plus {
     left: auto;
-    right: 16px;
+    right: 32px;
 }
 .tp-cart-minus svg, .tp-cart-plus svg {
     transform: translateY(-2px);
@@ -328,6 +328,9 @@ tbody, td, tfoot, th, thead, tr {
 .tp-cart-minus:hover, .tp-cart-plus:hover {
     color: #808284;
     cursor: pointer;
+}
+.tp-cart-minus i{
+    font-size: 12px;
 }
 .tp-cart-input[type=text] {
     background-color: #fff;

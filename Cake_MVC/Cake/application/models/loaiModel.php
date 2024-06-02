@@ -20,4 +20,9 @@ class LoaiModel extends CI_Model
         $query = $this->db->update('loai',$data,['id'=>$id]);
         return $query;
     }
+    public function createloai( $data)
+    {
+        $query = $this->db->insert('loai', $data);
+        return $query;
+    }
 }
