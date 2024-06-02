@@ -27,9 +27,9 @@
                 <div class="profile__tab-content">
                     <div class="tab-content" id="profile-tabContent">
 
-                    <?php echo $user[0]['id']; ?>
                         <div class="tab-pane fade active show" id="nav-order" role="tabpanel" aria-labelledby="nav-order-tab">
                             <div class="profile__ticket table-responsive">
+                                <?php if ($user) {?>
                                 <table class="table">
                                     <thead>
                                         <tr>
@@ -42,58 +42,68 @@
                                     </thead>
                                     <tbody>
                                         <?php
-                                        foreach ($user as $order) {
-                                            $orderId = $order['id'];
-                                            if(count($order['items']) <= 1) {
-                                                foreach ($order['items'] as $item) {
-                                                    $productName = $item['ten_sp'];
-                                                    $productGia = $item['Tongtien'];
-                                                    $soluong = $item['soluong'];
-                                                    $tinhtrang = $item['tinhtrang'];
-                                                    ?>
-                                           
-                                             <tr>
-                                                <th scope="row"> <?php echo  $orderId ?></th>
-                                                <td data-info="title"><?php echo  $productName?></td>
-                                                <td data-info="title"><?php echo  number_format($productGia) . ' VND' ?></td>
-                                                <td data-info="status pending"><?php echo  $soluong ?></td>
-                                                <td><a href="#" class="tp-logout-btn"><?php echo  $tinhtrang ?></a></td>
-                                            </tr>
-                                           
-                                           
-                                        <?php
-                                              }}else{
-                                        ?>
-                                         <tr>
-                                            
-                                                <th scope="row"> <?php echo  $orderId ?></th>
-                                                <td data-info="title"><?php 
+                                        
+                                            foreach ($user as $order) {
+                                                $orderId = $order['id'];
+                                                if (count($order['items']) <= 1) {
                                                     foreach ($order['items'] as $item) {
                                                         $productName = $item['ten_sp'];
-                                                        echo '<div>'.$productName.'</div>';}
-                                                        ?>
-                                                </td>
-                                                <td data-info="title"><?php 
-                                                 foreach ($order['items'] as $item) {
-                                                    $productGia = $item['Tongtien'];
-
-                                                    echo  '<div>'.number_format($productGia) . ' VND'.'</div>';}
-                                                    ?>
-                                                    </td>
-                                                <td data-info="status pending"><?php
-                                                 foreach ($order['items'] as $item) {
-                                                    $soluong = $item['soluong'];
-
-                                                    echo  '<div>'.$soluong.'</div>' ;
-                                                }
-                                                ?></td>
-                                                <td><a href="#" class="tp-logout-btn"><?php echo  $tinhtrang ?></a></td>
-                                            </tr>
-                                            <?php
-                                              }}
+                                                        $productGia = $item['Tongtien'];
+                                                        $soluong = $item['soluong'];
+                                                        $tinhtrang = $item['tinhtrang'];
                                         ?>
+
+                                                        <tr>
+                                                            <th scope="row"> <?php echo  $orderId ?></th>
+                                                            <td data-info="title"><?php echo  $productName ?></td>
+                                                            <td data-info="title"><?php echo  number_format($productGia) . ' VND' ?></td>
+                                                            <td data-info="status pending"><?php echo  $soluong ?></td>
+                                                            <td><a href="#" class="tp-logout-btn"><?php echo  $tinhtrang ?></a></td>
+                                                        </tr>
+
+
+                                                    <?php
+                                                    }
+                                                } else {
+                                                    ?>
+                                                    <tr>
+
+                                                        <th scope="row"> <?php echo  $orderId ?></th>
+                                                        <td data-info="title"><?php
+                                                                                foreach ($order['items'] as $item) {
+                                                                                    $productName = $item['ten_sp'];
+                                                                                    echo '<div>' . $productName . '</div>';
+                                                                                }
+                                                                                ?>
+                                                        </td>
+                                                        <td data-info="title"><?php
+                                                                                foreach ($order['items'] as $item) {
+                                                                                    $productGia = $item['Tongtien'];
+
+                                                                                    echo  '<div>' . number_format($productGia) . ' VND' . '</div>';
+                                                                                }
+                                                                                ?>
+                                                        </td>
+                                                        <td data-info="status pending"><?php
+                                                                                        foreach ($order['items'] as $item) {
+                                                                                            $soluong = $item['soluong'];
+
+                                                                                            echo  '<div>' . $soluong . '</div>';
+                                                                                        }
+                                                                                        ?></td>
+                                                        <td><a href="#" class="tp-logout-btn"><?php echo  $tinhtrang ?></a></td>
+                                                    </tr>
+                                            <?php
+                                                
+                                            }
+                                        } 
+                                            ?>
+                                        
+
                                     </tbody>
                                 </table>
+                                <?php }else{ ?>
+                                    <h3>Không có đơn hàng</h3> <?php }?>
                             </div>
                         </div>
                         <div class="tab-pane fade" id="nav-notification" role="tabpanel" aria-labelledby="nav-notification-tab">
