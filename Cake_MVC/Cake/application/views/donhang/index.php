@@ -1,4 +1,4 @@
-<main class="" style="margin: 68px;">
+<main class="" style="margin: 115px;">
     <?php
     $message = $this->session->flashdata('message');
     if ($message) {

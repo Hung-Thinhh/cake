@@ -16,6 +16,24 @@
     <link rel="stylesheet" type="text/css" href="<?php echo base_url('/') ?>/public/css/dashboard/header.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+          .logo{
+    text-align: center;
+    flex: 0 0 auto;
+    width: 16.66666667%;
+}
+.logo a{
+    display: block;
+    width: 100%;
+
+}
+img {
+    width: 60%;
+}
+.tieude{
+    height: 100px;
+}
+    </style>
 </head>
 
 
@@ -26,8 +44,8 @@
     <!--Main Navigation-->
     <header>
 
-        <nav id="sidebarMenu" class="d-lg-block sidebar bg-white collapse" data-mdb-collapse-initialized="true"
-            style="">
+        <nav id="sidebarMenu" class="d-lg-block sidebar bg-white collapse " data-mdb-collapse-initialized="true"
+            style="margin-top: 50px;">
             <div class="position-sticky">
                 <div class="list-group list-group-flush mx-3 mt-4">
                     <a href="/dashboard" class="list-group-item list-group-item-action py-2 <?php echo $this->uri->segment(1) == 'dashboard' ? 'active':''?>"
@@ -100,7 +118,7 @@
             </div>
         </nav>
         <!-- Navbar -->
-        <nav id="main-navbar" class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+        <nav id="main-navbar" class="navbar navbar-expand-lg navbar-light bg-white fixed-top tieude">
             <!-- Container wrapper -->
             <div class="container-fluid px-5">
                 <!-- Toggle button -->
@@ -110,14 +128,15 @@
                 </button>
 
                 <!-- Brand -->
-                <a class="navbar-brand" href="#">
-                    <img src="https://mdbootstrap.com/img/logo/mdb-transaprent-noshadows.png" height="25" alt=""
-                        loading="lazy" />
-                </a>
+                <div class="logo">
+          <a href="<?php echo base_url('/') ?>">
+            <img src="<?php echo base_url('/') ?>/public/img/img/logo.png" alt="">
+          </a>
+        </div>
                 <!-- Search form -->
                 <form class="d-none d-md-flex input-group w-auto my-auto">
                     <input autocomplete="off" type="search" class="form-control rounded"
-                        placeholder='Search (ctrl + "/" to focus)' style="min-width: 225px" />
+                        placeholder='' style="min-width: 225px" />
                     <span class="input-group-text border-0"><i class="fas fa-search"></i></span>
                 </form>
 

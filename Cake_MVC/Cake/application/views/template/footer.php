@@ -34,7 +34,7 @@
                 <p><i class="fa-solid fa-envelope"></i> info@Cake&Cream.vn</p>
             </div>
         </div> -->
-    <div class="tp-footer-area tp-footer-style-2 tp-footer-style-5" style="background-color:#f4f7f9;">
+    <div class="tp-footer-area tp-footer-style-2 tp-footer-style-5" style="background-color:#f4f7f9; ">
         <div class="tp-footer-top pt-95 pb-45">
             <div class="container">
                 <div class="row">

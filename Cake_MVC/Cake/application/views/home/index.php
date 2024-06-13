@@ -6,48 +6,6 @@
 <div class="slider" style="margin-top: 100px;">
     <img src="<?php echo base_url('/') ?>/public/img/title.png" alt="" style="width: 100%;">
 </div>
-<div class="popular container">
-    <div class="popular_container ">
-        <p>Popular on the Cake&Cream</p>
-    </div>
-    <div class="popular_big">
-        <div class="popular_item">
-            <img src="https://shofi-grocery.vercel.app/images/category/5/category-3.jpg" alt="">
-            <div class="popular_small">
-                <h3>Bánh kem</h3>
-                <span>3 items</span>
-            </div>
-        </div>
-        <div class="popular_item">
-            <img src="https://shofi-grocery.vercel.app/images/category/5/category-2.jpg" alt="">
-            <div class="popular_small">
-                <h3>Bánh kem</h3>
-                <span>3 items</span>
-            </div>
-        </div>
-        <div class="popular_item">
-            <img src="https://shofi-grocery.vercel.app/images/category/5/category-1.jpg" alt="">
-            <div class="popular_small">
-                <h3>Bánh kem</h3>
-                <span>3 items</span>
-            </div>
-        </div>
-        <div class="popular_item">
-            <img src="https://shofi-grocery.vercel.app/images/category/5/category-4.jpg" alt="">
-            <div class="popular_small">
-                <h3>Bánh kem</h3>
-                <span>3 items</span>
-            </div>
-        </div>
-        <div class="popular_item">
-            <img src="https://shofi-grocery.vercel.app/images/category/5/category-5.jpg" alt="">
-            <div class="popular_small">
-                <h3>Bánh kem</h3>
-                <span>3 items</span>
-            </div>
-        </div>
-    </div>
-</div>
 <main class="newsanpham mt-5">
     <div class="newsanpham_container container">
         <p class="newsanpham_head mb-4">New Products</p>

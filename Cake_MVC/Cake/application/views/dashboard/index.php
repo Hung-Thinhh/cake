@@ -1,4 +1,4 @@
-<main style="margin-top: 58px">
+<main style="margin-top: 100px">
     <div class="container pt-4">
       <!-- Section: Main chart -->
       <section class="mb-4">
