@@ -1,4 +1,4 @@
-<main class="" style="margin: 68px;">
+<main class="" style="margin: 100px;">
     <?php
     $message = $this->session->flashdata('message');
     if ($message) {
@@ -72,3 +72,4 @@
         </tbody>
     </table>
 </main>
+<script src="<?php echo base_url('/') ?>/MDB/js/mdb.umd.min.js"></script>

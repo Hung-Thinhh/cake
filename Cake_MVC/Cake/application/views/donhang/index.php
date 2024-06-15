@@ -1,4 +1,4 @@
-<main class="" style="margin: 68px;">
+<main class="" style="margin: 115px;">
     <?php
     $message = $this->session->flashdata('message');
     if ($message) {
@@ -167,3 +167,4 @@
                 })
             </script>
 </main>
+<script src="<?php echo base_url('/') ?>/MDB/js/mdb.umd.min.js"></script>

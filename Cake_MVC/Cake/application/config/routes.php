@@ -114,3 +114,4 @@ $route['profile']['GET'] = 'profile/index';
 $route['editprofile']['POST'] = 'profile/edit';
 $route['myOrders']['GET'] = 'profile/order';
 $route['changepass']['GET'] = 'profile/changepass';
+$route['changepass']['POST'] = 'profile/changePassword';

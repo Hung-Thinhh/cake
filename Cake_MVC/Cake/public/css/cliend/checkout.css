@@ -139,7 +139,7 @@ textarea {
 
 }
 .tp-order-info-list ul li.tp-order-info-list-shipping span label:before {
-    background-color: #678e61;
+    background-color: #ff80ab;
     border-radius: 50%;
     content: "";
     height: 8px;
@@ -156,7 +156,7 @@ textarea {
     visibility: visible;
 }
 .tp-order-info-list ul li.tp-order-info-list-shipping span label span {
-    color: #678e61;
+    color: #ff80ab;
 }
 .tp-order-info-list ul li.tp-order-info-list-shipping span label:after {
     border: 1px solid #bcbcbc;
@@ -180,7 +180,7 @@ textarea {
     font-weight: 500;
 }
 .tp-checkout-btn {
-    background-color: #678e61;
+    background-color: #ff80ab;
     color: #fff;
     display: inline-block;
     font-size: 16px;

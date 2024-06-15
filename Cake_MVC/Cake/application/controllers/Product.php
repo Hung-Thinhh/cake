@@ -43,26 +43,46 @@ class Product extends CI_Controller
         $this->form_validation->set_rules('mota', 'mota', 'required', ['required' => 'error']);
 
         if ($this->form_validation->run()) {
-            $data = [
-                'ten_sp' => $this->input->post('name'),
-                'gia' => $this->input->post('gia'),
-                'id_loai' => $this->input->post('id_loai'),
-                'mota' => $this->input->post('mota'),
+            $ori_filename = $_FILES['image']['name'];
+            $new_name = time() . "" . str_replace(' ', '-', $ori_filename);
+            $config = [
+                'upload_path' => './public/img/img',
+                'allowed_types' => 'gif|jpg|png|jpeg',
+                'file_name' => $new_name,
             ];
-            $result = $this->ProductModel->createProduct($data);
-
-            if ($result) {
-                $this->session->set_flashdata('message', 'Update successful');
-                redirect(base_url('product'));
+            $this->load->library('upload', $config);
+            if (!$this->upload->do_upload('image')) {
+                $error = array('error' => $this->upload->display_errors());
+                $this->session->set_flashdata('message', 'Không thể tải ảnh lên !!');
+                $this->load->view('dashboard/header');
+                $result['loai'] = $this->ProductModel->getCategory();
+                $this->load->view('product/create', $result);
             } else {
-                $this->session->set_flashdata('error', 'Update error' );
-                redirect(base_url('product'));
+                $product_filename = $this->upload->data('file_name');
+                $data = [
+                    'ten_sp' => $this->input->post('name'),
+                    'gia' => $this->input->post('gia'),
+                    'id_loai' => $this->input->post('id_loai'),
+                    'mota' => $this->input->post('mota'),
+                    'anh' => $product_filename
+
+                ];
+                $result = $this->ProductModel->createProduct($data);
+
+                if ($result) {
+                    $this->session->set_flashdata('message', 'Update successful');
+                    redirect(base_url('product'));
+                } else {
+                    $this->session->set_flashdata('error', 'Update error');
+                    redirect(base_url('product'));
+                }
             }
         } else {
-            $this->index();
+            $this->session->set_flashdata('message', 'Không được bỏ trống thông tin!');
+            redirect(base_url('product/create'));
         }
     }
-   
+
     public function update($id)
     {
         $this->load->library('form_validation');
@@ -72,20 +92,62 @@ class Product extends CI_Controller
         $this->form_validation->set_rules('id_loai', 'id_loai', 'required', ['required' => 'error']);
 
         if ($this->form_validation->run()) {
-            $data = [
-                'ten_sp' => $this->input->post('name'),
-                'gia' => $this->input->post('gia'),
-                'id_loai' => $this->input->post('id_loai'),
-                'mota' => $this->input->post('mota'),
-            ];
-            $result = $this->ProductModel->updateProduct($id, $data);
+            if (!empty($this->input->post('image'))) {
 
-            if ($result) {
-                $this->session->set_flashdata('message', 'Update successful');
-                redirect(base_url('product'));
-            } else {
-                $this->session->set_flashdata('error', 'Update error' );
-                redirect(base_url('product/edit/'.$id));
+
+                $ori_filename = $_FILES['image']['name'];
+                $new_name = time() . "" . str_replace(' ', '-', $ori_filename);
+                $config = [
+                    'upload_path' => './public/img/img',
+                    'allowed_types' => 'gif|jpg|png|jpeg',
+                    'file_name' => $new_name,
+                ];
+                $this->load->library('upload', $config);
+                if (!$this->upload->do_upload('image')) {
+                    $error = array('error' => $this->upload->display_errors());
+                    $this->session->set_flashdata('message', 'Không thể tải ảnh lên !!');
+                    $this->load->view('dashboard/header');
+                    $result['loai'] = $this->ProductModel->getCategory();
+                    $this->load->view('product/create', $result);
+                } else {
+                    $product_filename = $this->upload->data('file_name');
+                    $data = [
+                        'ten_sp' => $this->input->post('name'),
+                        'gia' => $this->input->post('gia'),
+                        'id_loai' => $this->input->post('id_loai'),
+                        'mota' => $this->input->post('mota'),
+                        'anh' => $product_filename
+
+                    ];
+                    $result =  $this->ProductModel->updateProduct($id, $data);
+
+                    if ($result) {
+                        $this->session->set_flashdata('message', 'Update successful');
+                        redirect(base_url('product'));
+                    } else {
+                        $this->session->set_flashdata('error', 'Update error');
+                        redirect(base_url('product'));
+                    }
+                }
+            }
+             else {
+
+
+                $data = [
+                    'ten_sp' => $this->input->post('name'),
+                    'gia' => $this->input->post('gia'),
+                    'id_loai' => $this->input->post('id_loai'),
+                    'mota' => $this->input->post('mota'),
+                ];
+                $result = $this->ProductModel->updateProduct($id, $data);
+
+                if ($result) {
+                    $this->session->set_flashdata('message', 'Update successful');
+                    redirect(base_url('product'));
+                } else {
+                    $this->session->set_flashdata('error', 'Update error');
+                    redirect(base_url('product/edit/' . $id));
+                }
             }
         } else {
             $this->index();
@@ -93,44 +155,44 @@ class Product extends CI_Controller
     }
     public function ban($id)
     {
-       
-           
-            $result = $this->ProductModel->banProduct($id);
 
-            if ($result) {
-                $response = array(
-                    'status' => 'success',
-                    'message' => 'Ban successfully'
-                );
-                echo json_encode($response);
-            } else {
-                $response = array(
-                    'status' => 'error',
-                    'message' => 'Ban error'
-                );
-                echo json_encode($response);
-            }
-        
+
+        $result = $this->ProductModel->banProduct($id);
+
+        if ($result) {
+            $response = array(
+                'status' => 'success',
+                'message' => 'Ban successfully'
+            );
+            echo json_encode($response);
+        } else {
+            $response = array(
+                'status' => 'error',
+                'message' => 'Ban error'
+            );
+            echo json_encode($response);
+        }
+
     }
     public function unban($id)
     {
-       
-           
-            $result = $this->ProductModel->unbanProduct($id);
 
-            if ($result) {
-                $response = array(
-                    'status' => 'success',
-                    'message' => 'Unban successfully'
-                );
-                echo json_encode($response);
-            } else {
-                $response = array(
-                    'status' => 'error',
-                    'message' => 'Unban error'
-                );
-                echo json_encode($response);
-            }
-        
+
+        $result = $this->ProductModel->unbanProduct($id);
+
+        if ($result) {
+            $response = array(
+                'status' => 'success',
+                'message' => 'Unban successfully'
+            );
+            echo json_encode($response);
+        } else {
+            $response = array(
+                'status' => 'error',
+                'message' => 'Unban error'
+            );
+            echo json_encode($response);
+        }
+
     }
 }

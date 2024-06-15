@@ -1,4 +1,4 @@
-<main class="" style="margin: 68px auto; width: 50%;">
+<main class="" style="margin: 125px auto; width: 60%;">
     <form class="row g-3 align-items-center p-3 my-5" style="box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;" action="<?php echo base_url('product/create') ?>" method="POST" enctype="multipart/form-data">
 
         <!-- 2 column grid layout with text inputs for the first and last names -->
@@ -17,6 +17,12 @@
                 </div>
             </div>
         </div>
+        <div class="col-sm-12">
+                <div class="" data-mdb-input-init>
+                    <label class="form-label" for="form12">Ảnh</label>
+                    <input type="file" name="image" id="form12" class="form-control" />
+                </div>
+            </div>
 
         <!-- Message input -->
         <div data-mdb-input-init class=" mb-4">
@@ -40,3 +46,4 @@
         <button style="background-color:#fddee6; color:black" data-mdb-ripple-init type="submit" class="btn btn-primary btn-block mb-4">Create</button>
     </form>
 </main>
+<script src="<?php echo base_url('/') ?>/MDB/js/mdb.umd.min.js"></script>

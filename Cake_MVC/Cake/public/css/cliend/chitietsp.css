@@ -414,7 +414,7 @@ textarea {
     z-index: 1;
 }
 .tp-product-details-review-btn {
-    background-color:#678e61;
+    background-color:#ff4282;
     color: #fff;
     font-size: 16px;
     font-weight: 500;
@@ -442,8 +442,8 @@ textarea {
     width: 38px;
 }
 .tp-product-details-social a:hover {
-    background-color: #678e61;
-    border-color: #678e61;
+    background-color: #ff4282;
+    border-color: #ff4282;
     color: #fff;
 }
 .mb-15 {

@@ -59,7 +59,6 @@ class loai extends CI_Controller
         $this->load->view('dashboard/header');
 
         $this->load->view('loai/create');
-        $this->load->view('template/footer');
     }
     public function create()
     {

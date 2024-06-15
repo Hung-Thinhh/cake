@@ -1,4 +1,4 @@
-<div class="px-5 py-3" style=" margin: 68px auto; width:60%; box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;">
+<div class="px-5 py-3" style=" margin: 140px auto; width:60%; box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;">
     
 <div>
         <span>Ngày đặt hàng :</span>
@@ -45,3 +45,4 @@
     </table>
 
 </div>
+<script src="<?php echo base_url('/') ?>/MDB/js/mdb.umd.min.js"></script>
