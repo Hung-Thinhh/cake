@@ -185,8 +185,8 @@ img {
                                 <span><?php echo $this->session->userdata('user')['username']; ?></span>
                             </a>
                             <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownMenuLink">
-                                <li><a class="dropdown-item" href="/profile">My profile</a></li>
-                                <li><a class="dropdown-item" href="#">Settings</a></li>
+                                <li><a class="dropdown-item" href="<?php echo base_url('profile') ?>">My profile</a></li>
+                                <li><a class="dropdown-item" href="<?php echo base_url('profile/changepass') ?>">Change Password</a></li>
                                 <li><a class="dropdown-item" href="<?php echo base_url('logout') ?>">Logout</a></li>
                             </ul>
                         </div>

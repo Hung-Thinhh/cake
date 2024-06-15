@@ -7,7 +7,7 @@
     position: relative;
 }
 .tp-feature-icon-5 span {
-    color: #678e61;
+    color: #ff80ab;
     font-size: 22px;
     margin-right: 10px;
 }
@@ -104,7 +104,7 @@ section img, svg {
     color: #000;
 }
 .tp-btn-green {
-    background-color: #678e61;
+    background-color: #ff80ab;
     border-radius: 24px;
     color: #fff;
     display: inline-block;
@@ -118,7 +118,7 @@ section img, svg {
 
 
 .tp-btn-green:hover {
-    background-color: #42603d;
+    background-color: #ff4282;
     color: #fff;
 }
 .tp-product-side-banner-thumb img {
@@ -189,7 +189,7 @@ section img, svg {
     font-size: 12px!important;
 }
 .tp-product-sm-item-5:hover {
-    border-color: #678e61;
+    border-color: #ff80ab;
 }
 .tp-product-sm-item-5:hover .tp-product-sm-thumb-5 img {
     transform: scale(1.1);

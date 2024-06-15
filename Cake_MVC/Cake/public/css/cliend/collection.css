@@ -72,7 +72,7 @@
     cursor: pointer;
 }
 .price__slider .slider-connect {
-    background-color: #678e61;
+    background-color: #ff80ab;
 }
 .slider-horizontal .slider-origin {
     height: 0;
@@ -86,7 +86,7 @@
     cursor: grab;
 }
 .price__slider .slider-handle {
-    background-color: #678e61;
+    background-color: #ff80ab;
     border: 0;
     border-radius: 0;
     box-shadow: none;
@@ -165,8 +165,8 @@
     z-index: -1;
 }
 .tp-shop-widget-checkbox ul li input:checked+label:after {
-    background-color: #678e61;
-    border-color: #678e61;
+    background-color: #ff80ab;
+    border-color: #ff80ab;
 }
 .tp-shop-widget-checkbox ul li input:checked+label::before{
     opacity: 1;
@@ -221,33 +221,33 @@
     width: 6px;
 }
 .tp-shop-widget-categories ul li a:hover:after {
-    background-color: #678e61;
+    background-color: #ff80ab;
 }
 .tp-shop-widget-categories ul li a.active:after {
-    background-color: #678e61;
+    background-color: #ff80ab;
 }
 .tp-shop-widget-categories ul li a.active span {
-    background-color: #678e61;
-    border-color: #678e61;
+    background-color: #ff80ab;
+    border-color: #ff80ab;
     color: #fff;
 }
 .tp-shop-widget-categories ul li a:hover span {
-    background-color: #678e61;
-    border-color: #678e61;
+    background-color: #ff80ab;
+    border-color: #ff80ab;
     color: #fff;
 }
 .tp-shop-widget-categories ul li a.active {
-    color: #678e61;
+    color: #ff80ab;
 }
 .tp-shop-widget-categories ul li a:hover {
-    color: #678e61;
+    color: #ff80ab;
 }
 .tp-btn, .tp-btn:hover {
     color: #fff;
 }
 
 .tp-btn {
-    background-color: #678e61;
+    background-color: #ff80ab;
     border-radius: 24px;
     display: inline-block;
     font-size: 16px;
@@ -255,7 +255,7 @@
     padding: 9px 48px;
 }
 .tp-btn:hover {
-    background-color: #42603d;
+    background-color: #ff4282;
 }
 
 

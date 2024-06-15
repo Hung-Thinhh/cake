@@ -8,7 +8,7 @@
             <div class="row">
                 <div class="col-xxl-12">
                     <div class="breadcrumb__content p-relative z-index-1 false">
-                        <h3 class="breadcrumb__title">Shop Grid</h3>
+                        <h3 class="breadcrumb__title">Cửa Hàng</h3>
                     </div>
                 </div>
             </div>

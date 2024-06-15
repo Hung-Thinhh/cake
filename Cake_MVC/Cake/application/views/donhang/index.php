@@ -167,3 +167,4 @@
                 })
             </script>
 </main>
+<script src="<?php echo base_url('/') ?>/MDB/js/mdb.umd.min.js"></script>

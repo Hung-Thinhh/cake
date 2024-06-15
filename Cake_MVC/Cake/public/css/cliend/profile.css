@@ -148,7 +148,7 @@
     color: #fff;
 }
 .tp-btn {
-    background-color: #678e61;
+    background-color: #ff80ab;
     border-radius: 24px;
     display: inline-block;
     font-size: 16px;
@@ -240,9 +240,9 @@
 .profile__ticket table tbody>tr:first-child {
     background-color: transparent;
 }
-.profile__ticket table tbody>tr th[scope=row] {
-    color: #678e61;
-}
+/* .profile__ticket table tbody>tr th[scope=row] {
+    color: #ff80ab;
+} */
 .profile__ticket table tbody>tr td[data-info="status pending"] {
     color: #6364db;
 }

@@ -19,14 +19,12 @@ class User extends CI_Controller
         $result['user'] = $this->UserModel->getUser();
         $this->load->view('user/index', $result);
         $this->load->view('user/create');
-        $this->load->view('template/footer');
     }
     public function edit($id)
     {
         $this->load->view('dashboard/header');
         $result['user'] = $this->UserModel->getUserById($id);
         $this->load->view('user/edit', $result);
-        $this->load->view('template/footer');
     }
     public function update($id)
     {

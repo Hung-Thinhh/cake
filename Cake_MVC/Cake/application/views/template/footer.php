@@ -41,45 +41,45 @@
                     <div class="col-xl-4 col-lg-3 col-md-4 col-sm-6">
                         <div class="tp-footer-widget footer-col-1 mb-50">
                             <div class="tp-footer-widget-content">
-                                <p class="tp-footer-desc"> We are a team of designers and developers that create high quality WordPress </p>
+                                <p class="tp-footer-desc">Tiệm bánh Cake&Cream là một tiệm bánh nhỏ nằm ở trung tâm thành phố Cần Thơ. Tiệm được thành lập bởi những người đam mê làm bánh, với sự kỹ lưỡng trong cách làm bánh và sự tận tâm với nghệ thuật ẩm thực. Tiệm bánh Cake&Cream cam kết mang đến cho khách hàng những món bánh ngọt tuyệt vời với hương vị tuyệt hảo và trải nghiệm mua sắm thú vị.</p>
                             </div>
                         </div>
                     </div>
                     <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6">
                         <div class="tp-footer-widget footer-col-2 mb-50">
-                            <h4 class="tp-footer-widget-title">My Account</h4>
+                            <h4 class="tp-footer-widget-title">Tài khoản của tôi</h4>
                             <div class="tp-footer-widget-content">
                                 <ul>
-                                    <li><a href="#">Track Orders</a></li>
-                                    <li><a href="#">Shipping</a></li>
-                                    <li><a href="#">Wishlist</a></li>
-                                    <li><a href="#">My Account</a></li>
-                                    <li><a href="#">Order History</a></li>
-                                    <li><a href="#">Returns</a></li>
+                                    <li><a href="#">Theo dõi đơn hàng</a></li>
+                                    <li><a href="#">Đang chuyển hàng</a></li>
+                                    <li><a href="#">Danh sách yêu thích</a></li>
+                                    <li><a href="#">Tài khoản của tôi</a></li>
+                                    <li><a href="#">Lịch sử đơn hàng</a></li>
+                                    <li><a href="#">Trả lại</a></li>
                                 </ul>
                             </div>
                         </div>
                     </div>
                     <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6">
                         <div class="tp-footer-widget footer-col-3 mb-50">
-                            <h4 class="tp-footer-widget-title">Infomation</h4>
+                            <h4 class="tp-footer-widget-title">Thông tin</h4>
                             <div class="tp-footer-widget-content">
                                 <ul>
-                                    <li><a href="#">Our Story</a></li>
-                                    <li><a href="#">Careers</a></li>
-                                    <li><a href="#">Privacy Policy</a></li>
-                                    <li><a href="#">Terms &amp; Conditions</a></li>
-                                    <li><a href="#">Latest News</a></li>
-                                    <li><a href="#">Contact Us</a></li>
+                                    <li><a href="#">Câu chuyện của chúng tôi</a></li>
+                                    <li><a href="#">Nghề nghiệp</a></li>
+                                    <li><a href="#">Chính sách bảo mật</a></li>
+                                    <li><a href="#">Điều khoản và điều kiện</a></li>
+                                    <li><a href="#">Tin mới nhất</a></li>
+                                    <li><a href="#">Liên hệ chung tôi</a></li>
                                 </ul>
                             </div>
                         </div>
                     </div>
                     <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6">
                         <div class="tp-footer-widget footer-col-4 mb-50">
-                            <h4 class="tp-footer-widget-title">Talk To Us</h4>
+                            <h4 class="tp-footer-widget-title">Nói với chúng tôi</h4>
                             <div class="tp-footer-widget-content">
-                                <div class="tp-footer-talk mb-20"><span>Got Questions? Call us</span>
+                                <div class="tp-footer-talk mb-20"><span>Có câu hỏi nào không? Gọi cho chúng tôi</span>
                                     <h4><a href="tel:670-413-90-762">+8412345678</a></h4>
                                 </div>
                                 <div class="tp-footer-contact">

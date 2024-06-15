@@ -17,7 +17,6 @@ class DashboardAdmin extends CI_Controller
 
         $this->load->view('dashboard/header');
         $this->load->view('dashboard/index');
-        $this->load->view('template/footer');
     }
     public function logout(){
         $this->session->unset_userdata('user');

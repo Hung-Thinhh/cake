@@ -184,7 +184,7 @@
                     <input required="" class="input" type="text" name="username" id="email" placeholder="E-mail">
                     <input required="" class="input" type="password" name="password" id="password"
                         placeholder="Password">
-                    <span class="forgot-password"><a href="#">Forgot Password ?</a></span>
+                    <!-- <span class="forgot-password"><a href="#">Forgot Password ?</a></span> -->
                     <input class="login-button" type="submit" value="Sign In">
 
                 </form>

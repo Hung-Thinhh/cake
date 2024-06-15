@@ -1,6 +1,6 @@
 <link rel="stylesheet" href="<?php echo base_url('/') ?>public/css/cliend/profile.css">
 
-<main class="" style="margin: 68px;">
+<main class="" style="margin: 140px;">
 <div class="profile__info">
                                 <h3 class="profile__info-title">Personal Details</h3>
                                 <div class="profile__info-content">
@@ -78,3 +78,4 @@
                                 </div>
                             </div>
 </main>
+<script src="<?php echo base_url('/') ?>/MDB/js/mdb.umd.min.js"></script>

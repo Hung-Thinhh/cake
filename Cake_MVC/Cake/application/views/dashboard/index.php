@@ -411,3 +411,4 @@
   <!-- <script type="text/javascript" src="https://mdbootstrap.com/api/snippets/static/download/MDB5-Free_7.2.0/js/mdb.umd.min.js"></script> -->
   <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/chart.js@2.9.4/dist/Chart.min.js"></script>
   <script src="public/js/dashboard/home.js"></script>
+  <script src="<?php echo base_url('/') ?>/MDB/js/mdb.umd.min.js"></script>

@@ -101,7 +101,7 @@
                   </a>
                   <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownMenuLink">
                     <li><a class="dropdown-item" href="<?php echo base_url('profile') ?>">My profile</a></li>
-                    <li><a class="dropdown-item" href="#">Settings</a></li>
+                    <li><a class="dropdown-item" href="<?php echo base_url('profile/changepass') ?>">Change Password</a></li>
                     <?php if($this->session->userdata('user')['quyen'] == '0'){?>
 
                       <li><a class="dropdown-item" href="<?php echo base_url('dashboard') ?>">Admin</a></li>
@@ -129,7 +129,6 @@
                 </p>
 
                 <div class="right_auth">
-                  <span class="">Hello</span>
                   <a href="/login" class="dangnhap">Đăng nhập</a>
                 </div>
               </div>
