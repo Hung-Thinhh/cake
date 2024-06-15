@@ -9,14 +9,11 @@
                                             <div class="col-xxl-6 col-md-6">
                                                 <div class="profile__input-box">
                                                     <div class="profile__input">
-                                                        <input type="text" class="Enter your username" value="<?php echo $user->ten ?>" name="username"><span><svg width="17" height="19" viewBox="0 0 17 19" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                                <path d="M9 9C11.2091 9 13 7.20914 13 5C13 2.79086 11.2091 1 9 1C6.79086 1 5 2.79086 5 5C5 7.20914 6.79086 9 9 9Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
-                                                                <path d="M15.5 17.6C15.5 14.504 12.3626 12 8.5 12C4.63737 12 1.5 14.504 1.5 17.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
-                                                            </svg></span>
+                                                   User: <?php echo $user->ten ?>
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-xxl-6 col-md-6">
+                                            <div class="col-xxl-12 col-md-12">
                                                 <div class="profile__input-box">
                                                     <div class="profile__input"><input type="email" name="email" value="<?php echo   $user->email ?>" placeholder="Enter your email"><span><svg width="18" height="16" viewBox="0 0 18 16" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                                 <path d="M1 5C1 2.2 2.6 1 5 1H13C15.4 1 17 2.2 17 5V10.6C17 13.4 15.4 14.6 13 14.6H5" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>

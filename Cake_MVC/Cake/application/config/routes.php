@@ -115,3 +115,6 @@ $route['editprofile']['POST'] = 'profile/edit';
 $route['myOrders']['GET'] = 'profile/order';
 $route['changepass']['GET'] = 'profile/changepass';
 $route['changepass']['POST'] = 'profile/changePassword';
+
+//thontin
+$route['thongtin']['GET'] = 'thongtin/index';

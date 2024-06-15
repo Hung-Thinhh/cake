@@ -50,7 +50,7 @@ img {
                 <div class="list-group list-group-flush mx-3 mt-4">
                     <a href="/dashboard" class="list-group-item list-group-item-action py-2 <?php echo $this->uri->segment(1) == 'dashboard' ? 'active':''?>"
                         data-mdb-ripple-init="" aria-current="true">
-                        <i class="fas fa-tachometer-alt fa-fw me-3"></i><span>Main dashboard</span>
+                        <i class="fas fa-tachometer-alt fa-fw me-3"></i><span>Trang Chủ</span>
                     </a>
                     <a href="/product" class="list-group-item list-group-item-action py-2 <?php echo $this->uri->segment(1) == 'product' ? 'active':''?>" data-mdb-ripple-init=""
                                     aria-current="true">
@@ -134,16 +134,16 @@ img {
           </a>
         </div>
                 <!-- Search form -->
-                <form class="d-none d-md-flex input-group w-auto my-auto">
+                <!-- <form class="d-none d-md-flex input-group w-auto my-auto">
                     <input autocomplete="off" type="search" class="form-control rounded"
                         placeholder='' style="min-width: 225px" />
                     <span class="input-group-text border-0"><i class="fas fa-search"></i></span>
-                </form>
+                </form> -->
 
                 <!-- Right links -->
                 <ul class="navbar-nav ms-auto d-flex flex-row">
                     <!-- Notification dropdown -->
-                    <li class="nav-item dropdown">
+                    <!-- <li class="nav-item dropdown">
                         <a class="nav-link me-3 me-lg-0 dropdown-toggle hidden-arrow" href="#"
                             id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                             <i class="fas fa-bell"></i>
@@ -156,7 +156,7 @@ img {
                                 <a class="dropdown-item" href="#">Something else</a>
                             </li>
                         </ul>
-                    </li>
+                    </li> -->
 
 
                     <!-- <li class="nav-item">

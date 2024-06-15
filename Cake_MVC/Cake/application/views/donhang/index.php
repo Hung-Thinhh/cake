@@ -16,7 +16,7 @@
                 <th>NGÀY ĐẶT HÀNG</th>
                 <!-- <th>ĐỊA CHỈ</th> -->
                 <th>SĐT</th>
-                <!-- <th>TÌNH TRẠNG</th> -->
+                <th>TÌNH TRẠNG</th>
                 <!-- <th>ID_SP</th> -->
                 <th>ACTIONS</th>
             </tr>
@@ -49,9 +49,9 @@
                     <td>
                         <p class="fw-normal mb-1"><?php echo $pro->SDT ?></p>
                     </td>
-                    <!-- <td>
+                    <td>
                         <p class="fw-normal mb-1"><?php echo $pro->tinhtrang ?></p>
-                    </td> -->
+                    </td>
                     <!-- <td>
                         <p class="fw-normal mb-1"><?php echo $pro->id_sp?></p>
                     </td> -->
@@ -60,7 +60,7 @@
                     </td> -->
                     <!-- <td>Senior</td> -->
                     <td>
-                        <?php if($pro->tinhtrang == 'chờ duyệt'){?>
+                        <?php if($pro->tinhtrang == 'Chờ duyệt'||$pro->tinhtrang == 'chờ duyệt'){?>
                         <button type="button" class="btn btn-link btn-sm btn-rounded">
                             <a href="<?php echo base_url('donhang/edit/' . $pro->id) ?>">Xem</a>
                         </button>

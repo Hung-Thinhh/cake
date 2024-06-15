@@ -7,7 +7,9 @@
     ?>
 
     
-    <button style="background-color:#fddee6; color:black" class="btn btn-primary mt-3"><a href="<?php echo base_url('loai/create') ?>"  class="nav-link">Create Loai</a></button>
+    <button style="background-color:#fddee6; color:black" class="btn btn-primary mt-3">
+    <a href="<?php echo base_url('loai/create') ?>"  class="nav-link">Create Loai</a>
+</button>
 
     <table class="table align-middle mb-0 bg-white">
         <thead class="bg-light">

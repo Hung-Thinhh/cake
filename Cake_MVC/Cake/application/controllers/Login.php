@@ -71,6 +71,10 @@ class Login extends CI_Controller
         $this->form_validation->set_rules('password', 'Password', 'required', ['required' => 'error']);
         $this->form_validation->set_rules('sdt', 'sdt', 'required', ['required' => 'error']);
         $this->form_validation->set_rules('password', 'Password', 'required|min_length[6]', ['required' => 'error']);
+        $this->form_validation->set_rules('password2', 'Confirm New Password', 'required|matches[password]', [
+            'required' => 'The confirm new password field is required',
+            'matches' => 'The confirm new password does not match the new password'
+        ]);
         $username = $this->input->post('username');
         $password =password_hash($this->input->post('password'), PASSWORD_DEFAULT); 
         $sdt = $this->input->post('sdt');
@@ -81,13 +85,17 @@ class Login extends CI_Controller
                 $this->session->set_flashdata('password_value', $password);
                 $this->session->set_flashdata('sdt_value', $sdt);
                 redirect(base_url('dangky'));
+            
             } elseif (!$this->LoginModel->is_phone_unique($sdt)) {
                 $this->session->set_flashdata('error', 'Số điện thoại đã được sử dụng !');
                 $this->session->set_flashdata('username_value',  $username);
                 $this->session->set_flashdata('password_value', $password);
                 $this->session->set_flashdata('sdt_value', $sdt);
                 redirect(base_url('dangky'));
-            } else {
+            }
+            
+            
+             else {
                 // Tạo người dùng mới
                 $data = array(
                     'ten' => $username,
@@ -117,7 +125,7 @@ class Login extends CI_Controller
             $this->session->set_flashdata('username_value',  $username);
             $this->session->set_flashdata('password_value', $password);
             $this->session->set_flashdata('sdt_value', $sdt);
-            $this->session->set_flashdata('error', 'Mật khẩu phải có ít nhất 6 ký tự !');
+            $this->session->set_flashdata('error', 'Oops, đã có lỗi !');
             redirect(base_url('dangky'));
             // $this->index();
         }

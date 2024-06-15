@@ -179,18 +179,20 @@
         ?>
         <section>
             <div class="container-wrap mx-auto my-5">
-                <div class="heading">Sign In</div>
+                <div class="heading">Sign Up</div>
                 <form class="form" action="<?php echo base_url('dangky-user') ?>" method="POST">
-                    <input required="" class="input" type="text" name="username" id="email" placeholder="Username">
-                    <input required="" class="input" type="text" name="sdt" id="email" placeholder="Số điện thoại">
+                    <input required="" class="input" type="text" name="username" id="email" placeholder="Username" value="<?php echo $this->session->flashdata('username_value') ?>">
+                    <input required="" class="input" type="text" name="sdt" id="email" placeholder="Phone Numbers" value="<?php echo $this->session->flashdata('sdt_value') ?>">
                     <input required="" class="input" type="password" name="password" id="password"
                         placeholder="Password">
+                        <input required="" class="input" type="password" name="password2" id="password"
+                        placeholder="Re-password">
                     <!-- <span class="forgot-password"><a href="#">Forgot Password ?</a></span> -->
-                    <input class="login-button" type="submit" value="Sign In">
+                    <input class="login-button" type="submit" value="Sign Up">
 
                 </form>
                 <div class="social-account-container">
-                    <span class="title">Đã có tài khoản?</span><span class="agreement"><a href="/login">Login</a></span>
+                    <span class="title">Đã có tài khoản?</span><span class="agreement"><a href="/login">Sign In</a></span>
                    
                 </div>
             </div>

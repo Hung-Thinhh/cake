@@ -28,7 +28,7 @@
                                                 <label>Full name
                                                     <span>*</span>
                                                 </label>
-                                                <input placeholder="Full Name" type="text" id="fullname">
+                                                <input placeholder="Full Name" type="text" id="fullname" value="<?php echo isset( $Info->hoten) ?$Info->hoten:"" ?>">
                                             </div>
                                         </div>
 
@@ -36,13 +36,13 @@
                                         <div class="col-md-12">
                                             <div class="tp-checkout-input">
                                                 <label>Phone <span>*</span></label>
-                                                <input placeholder="Phone" type="tel" id="phone">
+                                                <input placeholder="Phone" type="tel" id="phone" value="<?php echo isset($Info->SDT)?$Info->SDT:"" ?>">
                                             </div>
                                         </div>
                                         <div class="col-md-12">
                                             <div class="tp-checkout-input">
                                                 <label>Address <span>*</span></label>
-                                                <input placeholder="Address" type="text" id="address">
+                                                <input placeholder="Address" type="text" id="address" value="<?php echo isset($Info) ?$Info->diachi:"" ?>">
                                             </div>
                                         </div>
 
