@@ -7,7 +7,7 @@
     ?>
 
     
-    <button class="btn btn-primary mt-3"><a href="<?php echo base_url('loai/create') ?>" class="nav-link">Create Loai</a></button>
+    <button style="background-color:#fddee6; color:black" class="btn btn-primary mt-3"><a href="<?php echo base_url('loai/create') ?>"  class="nav-link">Create Loai</a></button>
 
     <table class="table align-middle mb-0 bg-white">
         <thead class="bg-light">
@@ -40,7 +40,7 @@
                     </td> -->
                     <!-- <td>Senior</td> -->
                     <td>
-                        <button type="button" class="btn btn-primary">
+                        <button style="background-color:#fddee6; color:black" type="button" class="btn btn-primary">
                             <a class="nav-link" href="<?php echo base_url('loai/edit/' . $pro->id) ?>">Edit</a>
                         </button>
                         <!-- Button trigger modal -->

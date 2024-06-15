@@ -109,7 +109,7 @@
                                     <div class="tp-checkout-option"><input id="read_all" type="checkbox"><label
                                             for="read_all">I have read and agree to the website.</label></div>
                                 </div> -->
-                            <div class="tp-checkout-btn-wrapper"><button type="submit" class="tp-checkout-btn w-100">Place Order</button></div>
+                            <div class="tp-checkout-btn-wrapper"><button style="background-color:#fddee6; color:black"type="submit" class="tp-checkout-btn w-100">Place Order</button></div>
                         </div>
                     </div>
                 </div>

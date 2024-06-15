@@ -37,6 +37,6 @@
 
 
         <!-- Submit button -->
-        <button data-mdb-ripple-init type="submit" class="btn btn-primary btn-block mb-4">Create</button>
+        <button style="background-color:#fddee6; color:black" data-mdb-ripple-init type="submit" class="btn btn-primary btn-block mb-4">Create</button>
     </form>
 </main>

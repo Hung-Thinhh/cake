@@ -177,7 +177,7 @@
                                             </div>
 
                                             <div class="col-xxl-12">
-                                                <div class="profile__btn"><button type="submit" class="tp-btn">Update Profile</button></div>
+                                                <div  class="profile__btn"><button style="background-color:#fddee6; color:black" type="submit" class="tp-btn">Update Profile</button></div>
                                             </div>
                                         </div>
                                     </form>

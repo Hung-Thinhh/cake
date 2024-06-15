@@ -65,10 +65,10 @@
                             <a href="<?php echo base_url('donhang/edit/' . $pro->id) ?>">Xem</a>
                         </button>
                         <!-- Button trigger modal -->
-                        <button type="button" class="btn btn-primary duyet" id="<?php echo $pro->id?>">
+                        <button style="background-color:#fddee6; color:black" type="button" class="btn btn-primary duyet" id="<?php echo $pro->id?>">
                            Duyệt
                         </button>
-                        <button type="button" class="btn btn-primary kduyet" id="<?php echo $pro->id?>">
+                        <button style="background-color:#fddee6; color:black" type="button" class="btn btn-primary kduyet" id="<?php echo $pro->id?>">
                            Từ chối
                         </button>
                         <?php }else{?>

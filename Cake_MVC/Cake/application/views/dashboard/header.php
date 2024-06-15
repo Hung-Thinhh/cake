@@ -36,7 +36,7 @@
                     </a>
                     <a href="/product" class="list-group-item list-group-item-action py-2 <?php echo $this->uri->segment(1) == 'product' ? 'active':''?>" data-mdb-ripple-init=""
                                     aria-current="true">
-                                    <i class="fas fa-tachometer-alt fa-fw me-3"></i><span>Product</span>
+                                    <i class="fas fa-tachometer-alt fa-fw me-3"></i><span>Sản Phẩm</span>
                                 </a>
                     <!-- <div class="accordion-item">
                         <h2 class="accordion-header" id="headingTwo">
@@ -76,7 +76,7 @@
                     </a> -->
                     <a href="/donhang" class="list-group-item list-group-item-action py-2 ripple-surface <?php echo $this->uri->segment(1) == 'donhang' ? 'active':''?>"
                         data-mdb-ripple-init="" style="min-width: 208px;"><i
-                            class="fas fa-chart-bar fa-fw me-3"></i><span>Orders</span>
+                            class="fas fa-chart-bar fa-fw me-3"></i><span>Đơn Hàng</span>
                         <div class="ripple-wave active"
                             style="left: -119.906px; top: -147.906px; height: 329.812px; width: 329.812px; transition-delay: 0s, 250ms; transition-duration: 500ms, 250ms;">
                         </div>
@@ -93,7 +93,7 @@
                     <a href="#" class="list-group-item list-group-item-action py-2" data-mdb-ripple-init="" style=""><i
                             class="fas fa-calendar fa-fw me-3"></i><span>Calendar</span></a> -->
                     <a href="user" class="list-group-item list-group-item-action py-2 <?php echo $this->uri->segment(1) == 'user' ? 'active':''?>" data-mdb-ripple-init="" style=""><i
-                            class="fas fa-users fa-fw me-3"></i><span>Users</span></a>
+                            class="fas fa-users fa-fw me-3"></i><span>Người dùng</span></a>
                     <!-- <a href="#" class="list-group-item list-group-item-action py-2" data-mdb-ripple-init="" style=""><i
                             class="fas fa-money-bill fa-fw me-3"></i><span>Sales</span></a> -->
                 </div>

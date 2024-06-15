@@ -51,8 +51,8 @@
                                                 <div class="tp-profile-input-title"><label for="con_new_pass">Confirm Password</label></div>
                                             </div>
                                         </div>
-                                        <div class="col-xxl-6 col-md-6">
-                                            <div class="profile__btn"><button type="submit" class="tp-btn">Update</button></div>
+                                        <div  class="col-xxl-6 col-md-6">
+                                            <div class="profile__btn"><button type="submit" style="background-color:#fddee6;  color:black" class="tp-btn">Update</button></div>
                                         </div>
                                     </div>
                                 </form>

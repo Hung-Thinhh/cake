@@ -20,7 +20,7 @@
             </div>
         </div>
     </div>
-    <button class="btn btn-primary mt-3"><a href="<?php echo base_url('product/create') ?>" class="nav-link">Create product</a></button>
+    <button style="background-color:#fddee6; color:black" class="btn btn-primary mt-3"><a href="<?php echo base_url('product/create') ?>" class="nav-link">Create product</a></button>
     <table class="table align-middle mb-0 bg-white mt-5">
         <thead class="bg-light">
             <tr>
@@ -61,13 +61,13 @@
                         </button>
                         <!-- Button trigger modal -->
                         <?php if ($pro->trangthai == '0') { ?>
-                            <button type="button" class="btn btn-primary ban" id="<?php echo $pro->id ?>">
+                            <button style="background-color:#fddee6; color:black" type="button" class="btn btn-primary ban" id="<?php echo $pro->id ?>">
                                 Ban
                             </button>
                         <?php
                         } else {
                         ?>
-                            <button type="button" class="btn btn-primary unban" id="<?php echo $pro->id ?>">
+                            <button style="background-color:#fddee6; color:black" type="button" class="btn btn-primary unban" id="<?php echo $pro->id ?>">
                                 Unban
                             </button>
                         <?php
