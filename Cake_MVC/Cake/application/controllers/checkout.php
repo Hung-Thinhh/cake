@@ -16,9 +16,10 @@ class Checkout extends CI_Controller
 
     public function index()
     {
-
+        $id=$this->session->userdata('user')['id'];
+        $result['Info'] = $this->CheckoutModel->Getinfo($id);
         $this->load->view('template/header');
-        $this->load->view('checkout/index');
+        $this->load->view('checkout/index', $result);
         $this->load->view('template/footer');
     }
     public function succsess()
@@ -37,7 +38,7 @@ class Checkout extends CI_Controller
             'diachi' => $this->input->post('diachi'),
             'id_kh' => $idUser,
             'SDT' => $this->input->post('sdt'),
-            'tinhtrang' => 'chờ duyệt',
+            'tinhtrang' => 'Chờ duyệt',
             'Tongtien' => $this->input->post('tongcong'),
             'hoten' => $this->input->post('hoten'),
             'Ngaydathang' => date('Y-m-d H:i:s')

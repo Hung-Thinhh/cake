@@ -50,14 +50,9 @@
             </div> -->
           </div>
           <div class="menu_item">
-            <a href="index.php?blocks=thongtin">Tin tức & Khuyến mãi</a>
+            <a href="<?php echo base_url('thongtin')?>">Thông Tin Cửa Hàng</a>
           </div>
-          <div class="menu_item">
-            <a href="index.php?blocks=thongtin">Liên hệ</a>
-          </div>
-          <div class="menu_item">
-            <a href="index.php?blocks=thongtin">Tuyển dụng</a>
-          </div>
+        
         </div>
         <div class="col-xxl-4 d-none d-xxl-block">
           <div class="tp-header-search-5">

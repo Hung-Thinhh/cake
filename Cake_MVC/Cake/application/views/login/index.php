@@ -189,7 +189,7 @@
 
                 </form>
                 <div class="social-account-container">
-                    <span class="title">Chưa có tài khoản?</span><span class="agreement"><a href="/dangky">Đăng ký</a></span>
+                    <span class="title">Chưa có tài khoản?</span><span class="agreement"><a href="/dangky">Sign Up</a></span>
                    
                 </div>
             </div>

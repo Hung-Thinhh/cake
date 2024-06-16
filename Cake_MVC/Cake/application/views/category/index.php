@@ -55,13 +55,13 @@
                                             if ($mota == $this->uri->segment(3)) {
                                                 // echo $tenloai;
                                         ?>
-                                                <li><a class="pointer active" href="<?php echo base_url('/').'category/'.$idloai.'/'.$mota.'/'?>"><?php echo $tenloai ?> <span>5</span></a></li>
+                                                <li><a class="pointer active" href="<?php echo base_url('/').'category/'.$idloai.'/'.$mota.'/'?>"><?php echo $tenloai ?> <span>></span></a></li>
 
 
                                             <?php
                                             } else {
                                             ?>
-                                                <li><a class="pointer" href="<?php echo base_url('/').'category/'.$idloai.'/'.$mota?>"><?php echo $tenloai ?> <span>5</span></a></li>
+                                                <li><a class="pointer" href="<?php echo base_url('/').'category/'.$idloai.'/'.$mota?>"><?php echo $tenloai ?> <span>></span></a></li>
 
                                         <?php
                                             }
@@ -105,8 +105,7 @@
                                                         <li class="option selected focus" role="menuitem">Default Sorting</li>
                                                         <li class="option" role="menuitem">Low to Hight</li>
                                                         <li class="option" role="menuitem">High to Low</li>
-                                                        <li class="option" role="menuitem">New Added</li>
-                                                        <li class="option" role="menuitem">On Sale</li>
+                                                        
                                                     </ul>
                                                 </div>
 

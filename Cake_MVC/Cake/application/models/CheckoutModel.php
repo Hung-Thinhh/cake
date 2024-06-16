@@ -24,4 +24,13 @@ class CheckoutModel extends CI_Model
             return false;
         }
     }
+    public function Getinfo($id)
+    {    $query = $this->db->get_where('dondathang', ['id_kh' => $id]);
+        if ($query->num_rows() > 0) {
+            return $query->row();
+        } else {
+            // Xử lý khi không có dữ liệu
+            return $id;
+        }
+    }
 }

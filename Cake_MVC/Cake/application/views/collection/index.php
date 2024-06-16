@@ -93,8 +93,7 @@
                                                         <li class="option selected focus" role="menuitem">Default Sorting</li>
                                                         <li class="option" role="menuitem">Low to Hight</li>
                                                         <li class="option" role="menuitem">High to Low</li>
-                                                        <li class="option" role="menuitem">New Added</li>
-                                                        <li class="option" role="menuitem">On Sale</li>
+                                                        
                                                     </ul>
                                                 </div>
 

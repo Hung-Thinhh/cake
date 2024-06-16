@@ -31,8 +31,12 @@ class loai extends CI_Controller
         $this->form_validation->set_rules('name', 'name', 'required', ['required' => 'error']);
 
         if ($this->form_validation->run()) {
+            $chuoi = $this->input->post('name');
+            $chuoi = str_replace(array(' ', 'á', 'à', 'ả', 'ã', 'ạ', 'â', 'ấ', 'ầ', 'ẩ', 'ẫ', 'ậ', 'ă', 'ắ', 'ằ', 'ẳ', 'ẵ', 'ặ', 'đ', 'é', 'è', 'ẻ', 'ẽ', 'ẹ', 'ê', 'ế', 'ề', 'ể', 'ễ', 'ệ', 'í', 'ì', 'ỉ', 'ĩ', 'ị', 'ó', 'ò', 'ỏ', 'õ', 'ọ', 'ô', 'ố', 'ồ', 'ổ', 'ỗ', 'ộ', 'ơ', 'ớ', 'ờ', 'ở', 'ỡ', 'ợ', 'ú', 'ù', 'ủ', 'ũ', 'ụ', 'ư', 'ứ', 'ừ', 'ử', 'ữ', 'ự', 'ý', 'ỳ', 'ỷ', 'ỹ', 'ỵ'), array('', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'd', 'e', 'e', 'e', 'e', 'e', 'e', 'e', 'e', 'e', 'e', 'e', 'i', 'i', 'i', 'i', 'i', 'o', 'o', 'o', 'o', 'o', 'o', 'o', 'o', 'o', 'o', 'o', 'o', 'u', 'u', 'u', 'u', 'u', 'u', 'u', 'u', 'u', 'u', 'y', 'y', 'y', 'y', 'y'), strtolower($chuoi));
+
             $data = [
                 'ten_loai' => $this->input->post('name'),
+                "mota" => $chuoi
             ];
             $result = $this->LoaiModel->updateLoai($id, $data);
 
@@ -40,8 +44,8 @@ class loai extends CI_Controller
                 $this->session->set_flashdata('message', 'Update successful');
                 redirect(base_url('loai'));
             } else {
-                $this->session->set_flashdata('error', 'Update error' );
-                redirect(base_url('loai/edit/'.$id));
+                $this->session->set_flashdata('error', 'Update error');
+                redirect(base_url('loai/edit/' . $id));
             }
         } else {
             $this->index();
@@ -64,11 +68,14 @@ class loai extends CI_Controller
     {
         $this->load->library('form_validation');
         $this->form_validation->set_rules('name', 'name', 'required', ['required' => 'error']);
-      
+
         if ($this->form_validation->run()) {
+            $chuoi = $this->input->post('name');
+            $chuoi = str_replace(array(' ', 'á', 'à', 'ả', 'ã', 'ạ', 'â', 'ấ', 'ầ', 'ẩ', 'ẫ', 'ậ', 'ă', 'ắ', 'ằ', 'ẳ', 'ẵ', 'ặ', 'đ', 'é', 'è', 'ẻ', 'ẽ', 'ẹ', 'ê', 'ế', 'ề', 'ể', 'ễ', 'ệ', 'í', 'ì', 'ỉ', 'ĩ', 'ị', 'ó', 'ò', 'ỏ', 'õ', 'ọ', 'ô', 'ố', 'ồ', 'ổ', 'ỗ', 'ộ', 'ơ', 'ớ', 'ờ', 'ở', 'ỡ', 'ợ', 'ú', 'ù', 'ủ', 'ũ', 'ụ', 'ư', 'ứ', 'ừ', 'ử', 'ữ', 'ự', 'ý', 'ỳ', 'ỷ', 'ỹ', 'ỵ'), array('', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'a', 'd', 'e', 'e', 'e', 'e', 'e', 'e', 'e', 'e', 'e', 'e', 'e', 'i', 'i', 'i', 'i', 'i', 'o', 'o', 'o', 'o', 'o', 'o', 'o', 'o', 'o', 'o', 'o', 'o', 'u', 'u', 'u', 'u', 'u', 'u', 'u', 'u', 'u', 'u', 'y', 'y', 'y', 'y', 'y'), strtolower($chuoi));
+
             $data = [
                 'ten_loai' => $this->input->post('name'),
-              
+                "mota" => $chuoi
             ];
             $result = $this->LoaiModel->createLoai($data);
 
@@ -76,7 +83,7 @@ class loai extends CI_Controller
                 $this->session->set_flashdata('message', 'Update successful');
                 redirect(base_url('/loai'));
             } else {
-                $this->session->set_flashdata('error', 'Update error' );
+                $this->session->set_flashdata('error', 'Update error');
                 redirect(base_url('/loai'));
             }
         } else {

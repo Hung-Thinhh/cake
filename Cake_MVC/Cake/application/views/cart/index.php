@@ -101,7 +101,7 @@
     <?php } else { ?>
         <section class="tp-cart-area pb-120 mb-5">
             <h3>Bạn chưa có sản phẩm nào</h3>
-            <a href="/" class="tp-cart-checkout-btn back mt-3">Tiếp tục mua sắm</a>
+            <a href="/" style="background-color:#fddee6; color:black" class="tp-cart-checkout-btn back mt-3">Tiếp tục mua sắm</a>
         </section>
     <?php
     }

@@ -50,11 +50,11 @@ img {
                 <div class="list-group list-group-flush mx-3 mt-4">
                     <a href="/dashboard" class="list-group-item list-group-item-action py-2 <?php echo $this->uri->segment(1) == 'dashboard' ? 'active':''?>"
                         data-mdb-ripple-init="" aria-current="true">
-                        <i class="fas fa-tachometer-alt fa-fw me-3"></i><span>Main dashboard</span>
+                        <i class="fas fa-tachometer-alt fa-fw me-3"></i><span>Trang Chủ</span>
                     </a>
                     <a href="/product" class="list-group-item list-group-item-action py-2 <?php echo $this->uri->segment(1) == 'product' ? 'active':''?>" data-mdb-ripple-init=""
                                     aria-current="true">
-                                    <i class="fas fa-tachometer-alt fa-fw me-3"></i><span>Product</span>
+                                    <i class="fas fa-tachometer-alt fa-fw me-3"></i><span>Sản Phẩm</span>
                                 </a>
                     <!-- <div class="accordion-item">
                         <h2 class="accordion-header" id="headingTwo">
@@ -94,7 +94,7 @@ img {
                     </a> -->
                     <a href="/donhang" class="list-group-item list-group-item-action py-2 ripple-surface <?php echo $this->uri->segment(1) == 'donhang' ? 'active':''?>"
                         data-mdb-ripple-init="" style="min-width: 208px;"><i
-                            class="fas fa-chart-bar fa-fw me-3"></i><span>Orders</span>
+                            class="fas fa-chart-bar fa-fw me-3"></i><span>Đơn Hàng</span>
                         <div class="ripple-wave active"
                             style="left: -119.906px; top: -147.906px; height: 329.812px; width: 329.812px; transition-delay: 0s, 250ms; transition-duration: 500ms, 250ms;">
                         </div>
@@ -111,7 +111,7 @@ img {
                     <a href="#" class="list-group-item list-group-item-action py-2" data-mdb-ripple-init="" style=""><i
                             class="fas fa-calendar fa-fw me-3"></i><span>Calendar</span></a> -->
                     <a href="user" class="list-group-item list-group-item-action py-2 <?php echo $this->uri->segment(1) == 'user' ? 'active':''?>" data-mdb-ripple-init="" style=""><i
-                            class="fas fa-users fa-fw me-3"></i><span>Users</span></a>
+                            class="fas fa-users fa-fw me-3"></i><span>Người dùng</span></a>
                     <!-- <a href="#" class="list-group-item list-group-item-action py-2" data-mdb-ripple-init="" style=""><i
                             class="fas fa-money-bill fa-fw me-3"></i><span>Sales</span></a> -->
                 </div>
@@ -134,16 +134,16 @@ img {
           </a>
         </div>
                 <!-- Search form -->
-                <form class="d-none d-md-flex input-group w-auto my-auto">
+                <!-- <form class="d-none d-md-flex input-group w-auto my-auto">
                     <input autocomplete="off" type="search" class="form-control rounded"
                         placeholder='' style="min-width: 225px" />
                     <span class="input-group-text border-0"><i class="fas fa-search"></i></span>
-                </form>
+                </form> -->
 
                 <!-- Right links -->
                 <ul class="navbar-nav ms-auto d-flex flex-row">
                     <!-- Notification dropdown -->
-                    <li class="nav-item dropdown">
+                    <!-- <li class="nav-item dropdown">
                         <a class="nav-link me-3 me-lg-0 dropdown-toggle hidden-arrow" href="#"
                             id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                             <i class="fas fa-bell"></i>
@@ -156,7 +156,7 @@ img {
                                 <a class="dropdown-item" href="#">Something else</a>
                             </li>
                         </ul>
-                    </li>
+                    </li> -->
 
 
                     <!-- <li class="nav-item">
