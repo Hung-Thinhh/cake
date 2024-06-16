@@ -35,7 +35,7 @@
                                     <path d="M16 7.49976L1 7.49976" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
                                     <path d="M9.9502 1.47541L16.0002 7.49941L9.9502 13.5244" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
                                 </svg></a></div>
-                        <div class="tp-product-side-banner-thumb"><img src="https://shofi-grocery.vercel.app/images/product/side/side-1.png" alt=""></div>
+                        <div class="tp-product-side-banner-thumb"><img src="http://localhost:3000//public/img/img/banh6.png" alt=""></div>
                     </div>
                 </div>
             </div>

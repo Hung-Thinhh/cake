@@ -94,7 +94,7 @@
 }
 section img, svg {
     vertical-align: middle !important;
-    width: auto !important;
+    width: 90%;
 }
 .tp-product-side-banner-title {
     font-size: 30px;
