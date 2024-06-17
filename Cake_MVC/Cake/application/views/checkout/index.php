@@ -42,7 +42,7 @@
                                         <div class="col-md-12">
                                             <div class="tp-checkout-input">
                                                 <label>Address <span>*</span></label>
-                                                <input placeholder="Address" type="text" id="address" value="<?php echo isset($Info) ?$Info->diachi:"" ?>">
+                                                <input placeholder="Address" type="text" id="address" value="<?php echo isset($Info->diachi) ?$Info->diachi:"" ?>">
                                             </div>
                                         </div>
 
