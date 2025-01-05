@@ -2,12 +2,14 @@
 # Cake
 
 ## Project Description
-Cake is a project built primarily with PHP, SCSS, JavaScript, and CSS. This project aims to provide a robust and scalable solution for [insert purpose or goal of the project].
+Cake is a web application designed for selling cakes online. Built primarily with PHP, SCSS, JavaScript, and CSS, this project aims to provide a robust and user-friendly platform for customers to browse, order, and purchase cakes. The website features a variety of cakes, user accounts, a shopping cart, and a secure checkout process.
 
 ## Features
-- Feature 1: [Description of feature 1]
-- Feature 2: [Description of feature 2]
-- Feature 3: [Description of feature 3]
+- **User Authentication**: Secure login and registration system for users.
+- **Product Management**: Admin interface to manage cake listings, prices, and availability.
+- **Shopping Cart**: Users can add cakes to their cart and proceed to checkout.
+- **Order Tracking**: Users can track the status of their orders.
+- **Responsive Design**: Optimized for both desktop and mobile devices.
 
 ## Installation
 To get started with Cake, follow these steps:
@@ -20,15 +22,12 @@ To get started with Cake, follow these steps:
    ```sh
    cd Cake
    ```
-3. Install dependencies:
-   ```sh
-   [Insert installation command]
-   ```
+
 
 ## Usage
 To run the project, use the following command:
 ```sh
-[Insert usage command]
+php -S localhost:3000
 ```
 
 ## Contributing
